@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -6450,16 +6450,6 @@
         "userAdded": false
       },
       {
-        "file": "sounds/apalonbeats-chill-chill-music-597085.mp3",
-        "kind": "audio",
-        "metadata": "",
-        "name": "sounds/apalonbeats-chill-chill-music-597085.mp3",
-        "preloadAsMusic": false,
-        "preloadAsSound": false,
-        "preloadInCache": false,
-        "userAdded": false
-      },
-      {
         "file": "assets/NewSprite17.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
@@ -6608,6 +6598,184 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Cắt9",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng bật đèn.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng bật đèn.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng bật lò sưởi.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng bật lò sưởi.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng cào đất.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng cào đất.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng lá rơi và cầm vào lá.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng lá rơi và cầm vào lá.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/lá rụng.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/lá rụng.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/âm thnah sổ tay.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/âm thnah sổ tay.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/âm thnah túi hạt giống.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/âm thnah túi hạt giống.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng sâu xuất hiện.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng sâu xuất hiện.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/bị trí kêu.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/bị trí kêu.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng intro.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng intro.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/tiếng đổ phân bón.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/tiếng đổ phân bón.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "cat-keo_uHth1e8I.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "cat-keo_uHth1e8I.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "level 1-5/sổ tay level 1-5-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 1-5/sổ tay level 1-5-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sổ tay level 1-3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sổ tay level 1-4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Sổ tay chăm hoa đáng yêu-Photoroom2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Sổ tay chăm hoa đáng yêu-Photoroom2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sổ tay level 6-10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sổ tay level 6-10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/Sunflower Growing Guide Panels-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/Sunflower Growing Guide Panels-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sổ tay level 6-8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sổ tay level 6-9.png",
         "smoothed": true,
         "userAdded": false
       }
@@ -11927,7 +12095,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "Sổ tay chăm hoa đáng yêu-Photoroom",
+                  "image": "Sổ tay chăm hoa đáng yêu-Photoroom2.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11943,20 +12111,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 14,
-                        "y": 15
+                        "x": 11,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 15
+                        "x": 163,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 237
+                        "x": 163,
+                        "y": 179
                       },
                       {
-                        "x": 14,
-                        "y": 237
+                        "x": 11,
+                        "y": 179
                       }
                     ]
                   ]
@@ -11976,7 +12144,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "sổ tay level 1-4",
+                  "image": "sổ tay level 1-4.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11992,20 +12160,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 14,
-                        "y": 15
+                        "x": 11,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 15
+                        "x": 163,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 237
+                        "x": 163,
+                        "y": 179
                       },
                       {
-                        "x": 14,
-                        "y": 237
+                        "x": 11,
+                        "y": 179
                       }
                     ]
                   ]
@@ -12025,7 +12193,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "sổ tay level 6-9",
+                  "image": "sổ tay level 6-9.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12041,20 +12209,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 14,
-                        "y": 15
+                        "x": 11,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 15
+                        "x": 163,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 237
+                        "x": 163,
+                        "y": 179
                       },
                       {
-                        "x": 14,
-                        "y": 237
+                        "x": 11,
+                        "y": 179
                       }
                     ]
                   ]
@@ -12090,20 +12258,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 14,
-                        "y": 15
+                        "x": 11,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 15
+                        "x": 163,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 237
+                        "x": 163,
+                        "y": 179
                       },
                       {
-                        "x": 14,
-                        "y": 237
+                        "x": 11,
+                        "y": 179
                       }
                     ]
                   ]
@@ -12139,20 +12307,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 14,
-                        "y": 15
+                        "x": 11,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 15
+                        "x": 163,
+                        "y": 11
                       },
                       {
-                        "x": 216,
-                        "y": 237
+                        "x": 163,
+                        "y": 179
                       },
                       {
-                        "x": 14,
-                        "y": 237
+                        "x": 11,
+                        "y": 179
                       }
                     ]
                   ]
@@ -15729,6 +15897,50 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Text_GĐ1",
+      "persistentUuid": "079a95a3-add7-4a42-a3c9-060db9bea9a4",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "Nước: Thấp\n\nLò sưởi: Trung bình",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 20,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "Nước: Thấp\n\nLò sưởi: Trung bình",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 20,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -15870,9 +16082,6 @@
         "objectName": "La_heo4"
       },
       {
-        "objectName": "book"
-      },
-      {
         "objectName": "Text_Book"
       },
       {
@@ -15931,6 +16140,12 @@
       },
       {
         "objectName": "Canh_heo2"
+      },
+      {
+        "objectName": "book"
+      },
+      {
+        "objectName": "Text_GĐ1"
       }
     ]
   },
@@ -15985,7 +16200,7 @@
         {
           "persistentUuid": "f079fc5d-dd37-4376-9c13-d0d3c9fdebff",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
@@ -16030,7 +16245,7 @@
         {
           "persistentUuid": "4a538006-0eef-479c-9807-d6b898358a73",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "9e75fb2b-99b6-4ae8-bdc8-9e1ebf2c97dc",
@@ -16274,7 +16489,8 @@
         "zoomFactor": 0.5290357402156843,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -17057,7 +17273,7 @@
               },
               "parameters": [
                 "",
-                "sounds/apalonbeats-chill-chill-music-597085.mp3",
+                "sounds/tiếng intro.mp3",
                 "yes",
                 "70",
                 ""
@@ -19086,7 +19302,8 @@
         "zoomFactor": 0.7370816317994044,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -19398,6 +19615,238 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "name": "Book",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "book",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thnah sổ tay.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "book",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeTimeScale"
+                  },
+                  "parameters": [
+                    "",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "161",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "book",
+                    "Animation",
+                    "=",
+                    "\"sổ tay level 1-5\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_GĐ1",
+                    "414",
+                    "303",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "-5",
+                    "=",
+                    "209"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "book",
+                    "Animation",
+                    "=",
+                    "\"Sổ tay chăm hoa đáng yêu-Photoroom\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "Text_GĐ1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "folded": true,
           "name": "thắng",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -23584,7 +24033,8 @@
         "zoomFactor": 0.6672773998329993,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -23803,6 +24253,249 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "name": "Book",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "book",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thnah sổ tay.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "book",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeTimeScale"
+                  },
+                  "parameters": [
+                    "",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "161",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "book",
+                    "Animation",
+                    "=",
+                    "\"sổ tay level 6-10\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_GĐ1",
+                    "414",
+                    "325",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "Text",
+                    "=",
+                    "\"Nước Thấp\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "-5",
+                    "=",
+                    "209"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "book",
+                    "Animation",
+                    "=",
+                    "\"Sổ tay chăm hoa đáng yêu-Photoroom\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "Text_GĐ1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "folded": true,
           "name": "thắng",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -27502,7 +28195,8 @@
         "zoomFactor": 0.8141881203709929,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -40395,6 +41089,7 @@
               "colorG": 176,
               "colorR": 74,
               "creationTime": 0,
+              "folded": true,
               "name": "Light Object",
               "source": "",
               "type": "BuiltinCommonInstructions::Group",
@@ -40498,271 +41193,6 @@
           "colorR": 74,
           "creationTime": 0,
           "folded": true,
-          "name": "Book",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "book",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "MouseButtonFromTextReleased"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Left\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "True",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "inverted": true,
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "book",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "MouseButtonFromTextReleased"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Left\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "False",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "161",
-                    "=",
-                    "30"
-                  ]
-                }
-              ],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Var_Level_Now",
-                        "<=",
-                        "5"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "book",
-                        "Animation",
-                        "=",
-                        "\"sổ tay level 1-5\""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Var_Level_Now",
-                        ">=",
-                        "6"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Var_Level_Now",
-                        "<=",
-                        "10"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "book",
-                        "Animation",
-                        "=",
-                        "\"sổ tay level 6-10\""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "Var_Level_Now",
-                        ">=",
-                        "11"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "book",
-                        "Animation",
-                        "=",
-                        "\"sổ tay level 11-15\""
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "book",
-                    "Animation",
-                    "=",
-                    "\"Sổ tay chăm hoa đáng yêu-Photoroom\""
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "folded": true,
           "name": "nước",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -40801,6 +41231,18 @@
                     "Var_number_nc",
                     "+",
                     "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
                   ]
                 }
               ],
@@ -41511,6 +41953,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng cào đất.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "Tween::TweenBehavior::AddObjectPositionTween2"
                   },
                   "parameters": [
@@ -41882,6 +42336,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -41975,6 +42441,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -42066,6 +42544,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -42198,6 +42688,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thnah túi hạt giống.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "SetXY"
@@ -46012,7 +46514,20 @@
                   "parameters": []
                 }
               ],
-              "actions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng bật lò sưởi.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                }
+              ],
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -46284,7 +46799,20 @@
                   "parameters": []
                 }
               ],
-              "actions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng bật đèn.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                }
+              ],
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -46940,6 +47468,15 @@
                     "",
                     "\"Sau_xuat_hien\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "1"
+                  ]
                 }
               ]
             }
@@ -47074,6 +47611,19 @@
                   "parameters": [
                     "",
                     "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng sâu xuất hiện.mp3",
+                    "1",
+                    "",
+                    "500",
+                    ""
                   ]
                 }
               ]
@@ -47578,6 +48128,53 @@
                         "=",
                         "Var_Keo_HomeY"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "keo",
+                        "Animation",
+                        "=",
+                        "\"kéo\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CollisionNP"
+                      },
+                      "parameters": [
+                        "hoa_huong_duong",
+                        "keo",
+                        "",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "keo",
+                        "Animation",
+                        "=",
+                        "\"Cắt\""
+                      ]
                     }
                   ]
                 },
@@ -47676,6 +48273,18 @@
                         "50",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "150",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -47712,6 +48321,18 @@
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "150",
+                        ""
                       ]
                     }
                   ]
@@ -47750,6 +48371,18 @@
                         "50",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "150",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -47787,6 +48420,18 @@
                         "50",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "150",
+                        ""
+                      ]
                     }
                   ]
                 }
@@ -47816,6 +48461,12 @@
                         "",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
                     }
                   ],
                   "actions": [
@@ -47836,6 +48487,18 @@
                         "Draggable",
                         "yes"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/tiếng lá rơi và cầm vào lá.mp3",
+                        "",
+                        "500",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -47853,6 +48516,12 @@
                         "",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
                     }
                   ],
                   "actions": [
@@ -47873,6 +48542,18 @@
                         "Draggable",
                         "yes"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/tiếng lá rơi và cầm vào lá.mp3",
+                        "",
+                        "500",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -47890,6 +48571,12 @@
                         "",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
                     }
                   ],
                   "actions": [
@@ -47910,6 +48597,18 @@
                         "Draggable",
                         "yes"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/tiếng lá rơi và cầm vào lá.mp3",
+                        "",
+                        "500",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -47927,6 +48626,12 @@
                         "",
                         ""
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
                     }
                   ],
                   "actions": [
@@ -47946,6 +48651,18 @@
                         "La_heo4",
                         "Draggable",
                         "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/tiếng lá rơi và cầm vào lá.mp3",
+                        "",
+                        "500",
+                        ""
                       ]
                     }
                   ]
@@ -48397,6 +49114,19 @@
                     "Animation",
                     "=",
                     "\"héo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/bị trí kêu.mp3",
+                    "2",
+                    "",
+                    "150",
+                    ""
                   ]
                 }
               ]
@@ -48969,6 +49699,15 @@
                     "Animation",
                     "=",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "2"
                   ]
                 }
               ]
@@ -49826,6 +50565,18 @@
                         "280",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "250",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -49863,6 +50614,18 @@
                         "280",
                         "1"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "250",
+                        ""
+                      ]
                     }
                   ]
                 },
@@ -49899,6 +50662,18 @@
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "cat-keo_uHth1e8I.mp3",
+                        "",
+                        "250",
+                        ""
                       ]
                     }
                   ]
@@ -50083,6 +50858,18 @@
                   "actions": [
                     {
                       "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/lá rụng.mp3",
+                        "",
+                        "250",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "ActivateBehavior"
                       },
                       "parameters": [
@@ -50163,6 +50950,18 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/lá rụng.mp3",
+                        "",
+                        "250",
+                        ""
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -50245,6 +51044,18 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/lá rụng.mp3",
+                        "",
+                        "250",
+                        ""
+                      ]
+                    },
                     {
                       "type": {
                         "value": "ActivateBehavior"
@@ -50306,507 +51117,6 @@
                 }
               ],
               "parameters": []
-            }
-          ],
-          "parameters": []
-        }
-      ]
-    },
-    {
-      "associatedLayout": "Level7",
-      "name": "Sâu nhưng là Bọ",
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Comment",
-          "color": {
-            "b": 0,
-            "g": 0,
-            "r": 0,
-            "textB": 0,
-            "textG": 0,
-            "textR": 0
-          },
-          "comment": "[DEPRECATED] Đã chuẩn hóa sang External Event 'Bọ' (Cây Ngũ sắc - chau). Toàn bộ Level đã chuyển sang liên kết 'Bọ'."
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "disabled": true,
-          "name": "nhíp",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "inverted": true,
-                    "value": "DraggableBehavior::Dragged"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Draggable"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "=",
-                    "Var_Nhip_HomeX",
-                    "=",
-                    "Var_Nhip_HomeY"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Var_Gap",
-                    "False"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "CollisionNP"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Bo_level5",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "inverted": true,
-                    "value": "CollisionNP"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "Thung_rac",
-                    "",
-                    "",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Var_Gap",
-                    "True",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Var_Gap",
-                    "True",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "=",
-                    "Nhip.CenterX()",
-                    "=",
-                    "Nhip.CenterY()"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "CollisionNP"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "Thung_rac",
-                    "",
-                    "",
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Var_Gap",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "Tween",
-                    "\"vut\"",
-                    "Thung_rac.CenterX()",
-                    "Thung_rac.CenterY()",
-                    "\"linear\"",
-                    "0.3",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "Tween",
-                    "\"rac\"",
-                    "0.3",
-                    "\"linear\"",
-                    "0.3",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Wait"
-                  },
-                  "parameters": [
-                    "0.3"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Delete"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "RemoveTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Bo_xuat_hien\""
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "disabled": true,
-          "name": "sâu",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "SceneJustBegins"
-                  },
-                  "parameters": [
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ResetTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Tao_SauNhungLaBo\""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "CompareTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Tao_SauNhungLaBo\"",
-                    ">=",
-                    "8"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ResetTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Tao_SauNhungLaBo\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Bo_level5",
-                    "chau.X() + 40",
-                    "chau.Y() + 30",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "=",
-                    "30"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ResetTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Bo_xuat_hien\""
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "disabled": true,
-          "name": "Thua",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Lose",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "CompareTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Bo_xuat_hien\"",
-                    ">=",
-                    "3"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "Lose",
-                    "=",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "RemoveTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Bo_xuat_hien\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Lose\"",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "nut_bam_",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "nut_bam_",
-                    "Text",
-                    "=",
-                    "\"CHƠI LẠI\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "Text",
-                    "=",
-                    "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "Text",
-                    "=",
-                    "\"Bọ làm hại cây.\""
-                  ]
-                }
-              ]
             }
           ],
           "parameters": []
@@ -54687,899 +54997,6 @@
       ]
     },
     {
-      "associatedLayout": "Level10",
-      "name": "Cắt cành",
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Comment",
-          "color": {
-            "b": 0,
-            "g": 0,
-            "r": 0,
-            "textB": 0,
-            "textG": 0,
-            "textR": 0
-          },
-          "comment": "[DEPRECATED] Trước đây là bản sao của 'Lá úa' (dùng nhầm cho Level19). Level19 đã chuyển sang External Event 'Cành tăm' (Cây Hải đường - chau_phu3)."
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "disabled": true,
-          "name": "lá úa",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "SceneJustBegins"
-                  },
-                  "parameters": [
-                    ""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ActivateBehavior"
-                  },
-                  "parameters": [
-                    "La_heo",
-                    "Draggable",
-                    "no"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ActivateBehavior"
-                  },
-                  "parameters": [
-                    "La_heo2",
-                    "Draggable",
-                    "no"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ActivateBehavior"
-                  },
-                  "parameters": [
-                    "La_heo3",
-                    "Draggable",
-                    "no"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ActivateBehavior"
-                  },
-                  "parameters": [
-                    "La_heo4",
-                    "Draggable",
-                    "no"
-                  ]
-                }
-              ]
-            },
-            {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "name": "Xuất hiện",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "SceneJustBegins"
-                      },
-                      "parameters": [
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Wait"
-                      },
-                      "parameters": [
-                        "35"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "La_heo",
-                        "Var_MainPot_X + 3",
-                        "Var_MainPot_Y - 51",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "=",
-                        "30"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetAngle"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "=",
-                        "15\n"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "La_heo2",
-                        "Var_MainPot_X + 53",
-                        "Var_MainPot_Y - 29",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "=",
-                        "30"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "La_heo3",
-                        "Var_MainPot_X + 10",
-                        "Var_MainPot_Y - 16",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "=",
-                        "30"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "La_heo4",
-                        "Var_MainPot_X + 58",
-                        "Var_MainPot_Y - 61",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "=",
-                        "30"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetAngle"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "=",
-                        "343"
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
-            },
-            {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "name": "Cắt lá",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "IsCursorOnObject"
-                      },
-                      "parameters": [
-                        "keo",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "MouseButtonFromTextReleased"
-                      },
-                      "parameters": [
-                        "",
-                        "\"Left\""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetXY"
-                      },
-                      "parameters": [
-                        "keo",
-                        "=",
-                        "Var_Keo_HomeX",
-                        "=",
-                        "Var_Keo_HomeY"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "inverted": true,
-                        "value": "PosY"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "<=",
-                        "Var_MainPot_Y - 60"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "hoa_huong_duong",
-                        "Animation",
-                        "=",
-                        "\"nụ k lá\""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "keo",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AddForceTowardPosition"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "Var_MainPot_X - 15",
-                        "Line_La_Roi.Y() + 20",
-                        "50",
-                        "1"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "keo",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AddForceTowardPosition"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "Var_MainPot_X + 60",
-                        "Line_La_Roi.Y() + 20",
-                        "50",
-                        "1"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "keo",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AddForceTowardPosition"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "Var_MainPot_X + 10",
-                        "Line_La_Roi.Y() + 20",
-                        "50",
-                        "1"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "keo",
-                        "",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "AddForceTowardPosition"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "Var_MainPot_X + 85",
-                        "Line_La_Roi.Y() + 20",
-                        "50",
-                        "1"
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
-            },
-            {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "name": "Kéo lá",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "Line_La_Roi",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "ClearForces"
-                      },
-                      "parameters": [
-                        "La_heo"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "Draggable",
-                        "yes"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "Line_La_Roi",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "ClearForces"
-                      },
-                      "parameters": [
-                        "La_heo2"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "Draggable",
-                        "yes"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "Line_La_Roi",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "ClearForces"
-                      },
-                      "parameters": [
-                        "La_heo3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "Draggable",
-                        "yes"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "Line_La_Roi",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "ClearForces"
-                      },
-                      "parameters": [
-                        "La_heo4"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ActivateBehavior"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "Draggable",
-                        "yes"
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
-            },
-            {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "name": "Vứt lá",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "Thung_rac",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "Tween",
-                        "\"vut\"",
-                        "Thung_rac.CenterX()",
-                        "Thung_rac.CenterY()",
-                        "\"linear\"",
-                        "0.3",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectScaleTween3"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        "Tween",
-                        "\"la\"",
-                        "0.2",
-                        "\"linear\"",
-                        "0.3",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Wait"
-                      },
-                      "parameters": [
-                        "0.3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "La_heo",
-                        ""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "Thung_rac",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "Tween",
-                        "\"vut\"",
-                        "Thung_rac.CenterX()",
-                        "Thung_rac.CenterY()",
-                        "\"linear\"",
-                        "0.3",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectScaleTween3"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        "Tween",
-                        "\"la\"",
-                        "0.2",
-                        "\"linear\"",
-                        "0.3",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Wait"
-                      },
-                      "parameters": [
-                        "0.3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "La_heo2",
-                        ""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "Thung_rac",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "Tween",
-                        "\"vut\"",
-                        "Thung_rac.CenterX()",
-                        "Thung_rac.CenterY()",
-                        "\"linear\"",
-                        "0.3",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectScaleTween3"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        "Tween",
-                        "\"la\"",
-                        "0.2",
-                        "\"linear\"",
-                        "0.3",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Wait"
-                      },
-                      "parameters": [
-                        "0.3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "La_heo3",
-                        ""
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "CollisionNP"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "Thung_rac",
-                        "",
-                        "",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "Tween",
-                        "\"vut\"",
-                        "Thung_rac.CenterX()",
-                        "Thung_rac.CenterY()",
-                        "\"linear\"",
-                        "0.3",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Tween::TweenBehavior::AddObjectScaleTween3"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        "Tween",
-                        "\"la\"",
-                        "0.2",
-                        "\"linear\"",
-                        "0.3",
-                        "",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Wait"
-                      },
-                      "parameters": [
-                        "0.3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Delete"
-                      },
-                      "parameters": [
-                        "La_heo4",
-                        ""
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
-            }
-          ],
-          "parameters": []
-        }
-      ]
-    },
-    {
       "associatedLayout": "Level19",
       "name": "Cành tăm",
       "events": [
@@ -56622,22 +56039,19 @@
         "itemName": "Rệp"
       },
       {
-        "itemName": "Sâu nhưng là Bọ"
-      },
-      {
         "itemName": "Sâu nhưng là Cành vươn"
       },
       {
         "itemName": "Bọ"
       },
       {
+        "itemName": "Rệp sáp"
+      },
+      {
         "itemName": "Lá úa"
       },
       {
         "itemName": "Lá đốm đen"
-      },
-      {
-        "itemName": "Cắt cành"
       },
       {
         "itemName": "Cành tăm"
@@ -56650,9 +56064,6 @@
       },
       {
         "itemName": "Mạng nhện"
-      },
-      {
-        "itemName": "Rệp sáp"
       }
     ]
   },
@@ -82203,23 +81614,6 @@
         },
         {
           "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 188,
-          "keepRatio": true,
-          "layer": "",
-          "name": "book",
-          "persistentUuid": "a963621f-87f9-4552-a6f8-e95dbce27320",
-          "width": 172,
-          "x": -5,
-          "y": 209,
-          "zOrder": 50,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
           "customSize": false,
           "height": 0,
           "keepRatio": true,
@@ -82442,6 +81836,22 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "book",
+          "persistentUuid": "954b441b-c5db-4260-8970-b7ac9123f1b5",
+          "width": 0,
+          "x": -5,
+          "y": 209,
+          "zOrder": 52,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "editionSettings": {
@@ -82459,7 +81869,8 @@
         "zoomFactor": 0.7619362677197613,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     },
     {
