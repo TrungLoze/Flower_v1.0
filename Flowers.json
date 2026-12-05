@@ -6424,6 +6424,192 @@
         "name": "ios-icon-20.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "Pixel-Art Garden Level Slot.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Pixel-Art Garden Level Slot.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Pixel-Art Garden Level Slot.png2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Pixel-Art Garden Level Slot.png2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Pixel-Art Garden Level Slot.png3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "Pixel-Art Garden Level Slot.png3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/apalonbeats-chill-chill-music-597085.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/apalonbeats-chill-chill-music-597085.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite17",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_07.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_07.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_08.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_08.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "gif kéo/keo_09.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "gif kéo/keo_09.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Cắt9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Cắt9",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -8077,6 +8263,847 @@
                 {
                   "hasCustomCollisionMask": true,
                   "image": "assets/kéo2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cắt",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.1,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt2",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt3",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt4",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt5",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt6",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt7",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt8",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 17.5,
+                        "y": 58.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 82.5
+                      },
+                      {
+                        "x": 4,
+                        "y": 68
+                      },
+                      {
+                        "x": 21,
+                        "y": 42
+                      },
+                      {
+                        "x": 26.5,
+                        "y": 22
+                      },
+                      {
+                        "x": 20.5,
+                        "y": 13
+                      },
+                      {
+                        "x": 23.5,
+                        "y": 3
+                      },
+                      {
+                        "x": 32,
+                        "y": 0
+                      },
+                      {
+                        "x": 38,
+                        "y": 4
+                      },
+                      {
+                        "x": 38.5,
+                        "y": 14
+                      },
+                      {
+                        "x": 46,
+                        "y": 7.5
+                      },
+                      {
+                        "x": 55,
+                        "y": 10
+                      },
+                      {
+                        "x": 57,
+                        "y": 17.5
+                      },
+                      {
+                        "x": 55.5,
+                        "y": 25.5
+                      },
+                      {
+                        "x": 41,
+                        "y": 28
+                      },
+                      {
+                        "x": 30,
+                        "y": 43
+                      },
+                      {
+                        "x": 19,
+                        "y": 78
+                      },
+                      {
+                        "x": 11.5,
+                        "y": 87
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Cắt9",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11253,7 +12280,7 @@
       ]
     },
     {
-      "adaptCollisionMaskAutomatically": true,
+      "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
       "name": "hoa_ngu_sac1",
       "persistentUuid": "7993bddb-de6b-4466-aca2-274b0e0bc483",
@@ -11281,7 +12308,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "6-10/hạt4",
                   "points": [],
                   "originPoint": {
@@ -11295,26 +12322,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11330,7 +12338,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "6-10/hạt mầm ngũ sắc2",
                   "points": [],
                   "originPoint": {
@@ -11344,26 +12352,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11379,7 +12368,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "6-10/GĐ 2 ngũ sắc3",
                   "points": [],
                   "originPoint": {
@@ -11393,26 +12382,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11428,7 +12398,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "6-10/GĐ14",
                   "points": [],
                   "originPoint": {
@@ -11442,26 +12412,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11477,7 +12428,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "6-10/gđ5",
                   "points": [],
                   "originPoint": {
@@ -11491,26 +12442,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11526,7 +12458,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "đã cắt1",
                   "points": [],
                   "originPoint": {
@@ -11540,26 +12472,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11575,7 +12488,7 @@
               "timeBetweenFrames": 0.08,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "level 6-level 10/gđ9",
                   "points": [],
                   "originPoint": {
@@ -11589,26 +12502,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -11624,7 +12518,7 @@
               "timeBetweenFrames": 2,
               "sprites": [
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "héo17",
                   "points": [],
                   "originPoint": {
@@ -11638,29 +12532,10 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 },
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "héo18",
                   "points": [],
                   "originPoint": {
@@ -11674,29 +12549,10 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 },
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "héo19",
                   "points": [],
                   "originPoint": {
@@ -11710,29 +12566,10 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 },
                 {
-                  "hasCustomCollisionMask": true,
+                  "hasCustomCollisionMask": false,
                   "image": "héo20",
                   "points": [],
                   "originPoint": {
@@ -11746,26 +12583,7 @@
                     "x": 0,
                     "y": 0
                   },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 0
-                      },
-                      {
-                        "x": 13,
-                        "y": 14
-                      },
-                      {
-                        "x": 0,
-                        "y": 14
-                      }
-                    ]
-                  ]
+                  "customCollisionMask": []
                 }
               ]
             }
@@ -15182,7 +16000,7 @@
         {
           "persistentUuid": "611ff565-8fb3-4408-8fba-76e129a09294",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "27410ce1-9e05-46f6-823f-3e4323cf0daa",
@@ -15212,7 +16030,7 @@
         {
           "persistentUuid": "4a538006-0eef-479c-9807-d6b898358a73",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "9e75fb2b-99b6-4ae8-bdc8-9e1ebf2c97dc",
@@ -15237,7 +16055,7 @@
         {
           "persistentUuid": "a8632730-5ab9-4a52-b1fc-1e71966c7ffa",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "9e924d80-21ce-4544-98e5-d533975955e6",
@@ -15262,7 +16080,7 @@
         {
           "persistentUuid": "2974d4dd-bfc0-4fcd-b6fb-4d10b09f13f7",
           "type": "number",
-          "value": 1
+          "value": 0
         }
       ]
     },
@@ -15433,8 +16251,8 @@
     {
       "b": 255,
       "disableInputWhenNotFocused": true,
-      "mangledName": "IntroScene",
-      "name": "IntroScene",
+      "mangledName": "Main_32Menu",
+      "name": "Main Menu",
       "r": 247,
       "renderer3DWorldScale": 100,
       "standardSortMethod": true,
@@ -15453,7 +16271,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 0.5290357402156843,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -15467,284 +16285,11 @@
           "depth": 0,
           "height": 720,
           "layer": "",
-          "name": "Back_intro",
-          "persistentUuid": "bd1b81b1-a333-4a81-8f6c-63ef08ccf740",
-          "width": 1280,
-          "x": 0,
-          "y": -2,
-          "zOrder": 1,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        }
-      ],
-      "objects": [
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
-          "name": "Back_intro",
-          "persistentUuid": "782c71ea-f966-45fd-b6bd-e6379b25b265",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": [
-            {
-              "name": "",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Object/Background sence intro.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 0,
-                            "y": 0
-                          },
-                          {
-                            "x": 1672,
-                            "y": 0
-                          },
-                          {
-                            "x": 1672,
-                            "y": 941
-                          },
-                          {
-                            "x": 0,
-                            "y": 941
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "objectsFolderStructure": {
-        "folderName": "__ROOT",
-        "children": [
-          {
-            "objectName": "Back_intro"
-          }
-        ]
-      },
-      "events": [
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "IsCursorOnObject"
-              },
-              "parameters": [
-                "Back_intro",
-                "",
-                "",
-                ""
-              ]
-            },
-            {
-              "type": {
-                "value": "MouseButtonFromTextReleased"
-              },
-              "parameters": [
-                "",
-                "\"Left\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "Scene"
-              },
-              "parameters": [
-                "",
-                "\"SelectLevel\"",
-                ""
-              ]
-            }
-          ]
-        }
-      ],
-      "layers": [
-        {
-          "ambientLightColorB": 200,
-          "ambientLightColorG": 200,
-          "ambientLightColorR": 200,
-          "camera2DPlaneMaxDrawingDistance": 5000,
-          "camera3DFarPlaneDistance": 10000,
-          "camera3DFieldOfView": 45,
-          "camera3DNearPlaneDistance": 3,
-          "cameraType": "",
-          "followBaseLayerCamera": false,
-          "isLightingLayer": false,
-          "isLocked": false,
-          "name": "",
-          "renderingType": "",
-          "visibility": true,
-          "cameras": [
-            {
-              "defaultSize": true,
-              "defaultViewport": true,
-              "height": 0,
-              "viewportBottom": 1,
-              "viewportLeft": 0,
-              "viewportRight": 1,
-              "viewportTop": 0,
-              "width": 0
-            }
-          ],
-          "effects": [
-            {
-              "effectType": "Scene3D::HemisphereLight",
-              "name": "3D Ambient Hemisphere Light",
-              "doubleParameters": {
-                "elevation": 40,
-                "intensity": 0.33,
-                "rotation": 300
-              },
-              "stringParameters": {
-                "groundColor": "127;127;127",
-                "skyColor": "255;255;255",
-                "top": "Z+"
-              },
-              "booleanParameters": {}
-            },
-            {
-              "effectType": "Scene3D::DirectionalLight",
-              "name": "3D Sun Light",
-              "doubleParameters": {
-                "distanceFromCamera": 1500,
-                "elevation": 40,
-                "frustumSize": 4000,
-                "intensity": 0.75,
-                "minimumShadowBias": 0,
-                "rotation": 300
-              },
-              "stringParameters": {
-                "color": "255;255;255",
-                "shadowQuality": "medium",
-                "top": "Z+"
-              },
-              "booleanParameters": {
-                "isCastingShadow": true
-              }
-            }
-          ]
-        }
-      ],
-      "behaviorsSharedData": [
-        {
-          "name": "Animation",
-          "type": "AnimatableCapability::AnimatableBehavior"
-        },
-        {
-          "name": "AutoTyping",
-          "type": "AutoTyping::AutoTyping"
-        },
-        {
-          "name": "ButtonFSM",
-          "type": "ButtonStates::ButtonFSM"
-        },
-        {
-          "name": "Effect",
-          "type": "EffectCapability::EffectBehavior"
-        },
-        {
-          "name": "Flash",
-          "type": "Flash::Flash"
-        },
-        {
-          "name": "Flippable",
-          "type": "FlippableCapability::FlippableBehavior"
-        },
-        {
-          "name": "Opacity",
-          "type": "OpacityCapability::OpacityBehavior"
-        },
-        {
-          "name": "Resizable",
-          "type": "ResizableCapability::ResizableBehavior"
-        },
-        {
-          "name": "Scale",
-          "type": "ScalableCapability::ScalableBehavior"
-        },
-        {
-          "name": "Text",
-          "type": "TextContainerCapability::TextContainerBehavior"
-        },
-        {
-          "name": "Tween",
-          "type": "Tween::TweenBehavior"
-        }
-      ]
-    },
-    {
-      "b": 255,
-      "disableInputWhenNotFocused": true,
-      "mangledName": "SelectLevel",
-      "name": "SelectLevel",
-      "r": 247,
-      "renderer3DWorldScale": 100,
-      "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
-      "title": "",
-      "v": 249,
-      "uiSettings": {
-        "grid": false,
-        "gridType": "rectangular",
-        "gridWidth": 32,
-        "gridHeight": 32,
-        "gridDepth": 32,
-        "gridOffsetX": 0,
-        "gridOffsetY": 0,
-        "gridOffsetZ": 0,
-        "gridColor": 10401023,
-        "gridAlpha": 0.8,
-        "snap": false,
-        "zoomFactor": 0.8700232859857289,
-        "windowMask": false,
-        "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
-      },
-      "objectsGroups": [],
-      "variables": [],
-      "instances": [
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 720,
-          "layer": "",
-          "locked": true,
           "name": "BackGroud",
           "persistentUuid": "fad2c68d-cc71-46a6-aea7-2c7538b9950a",
           "width": 1280,
-          "x": 1,
-          "y": 0,
+          "x": 1282,
+          "y": 3,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -15759,9 +16304,9 @@
           "layer": "",
           "name": "LevelButton",
           "persistentUuid": "fb41eedf-41ef-4a53-8b2d-2c714ee3e2d5",
-          "width": 310,
-          "x": 487,
-          "y": 455,
+          "width": 70,
+          "x": 1881,
+          "y": 465,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15783,8 +16328,8 @@
           "name": "LevelButton",
           "persistentUuid": "e57d94f8-c22a-40a3-8f11-78efbfa0f297",
           "width": 64,
-          "x": 610,
-          "y": 160,
+          "x": 1891,
+          "y": 163,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15806,8 +16351,8 @@
           "name": "LevelButton",
           "persistentUuid": "1cb4168a-8473-4bc9-ab84-b52aa555ef82",
           "width": 64,
-          "x": 530,
-          "y": 160,
+          "x": 1811,
+          "y": 163,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15829,8 +16374,8 @@
           "name": "LevelButton",
           "persistentUuid": "d2556bfb-75c6-422f-bf24-c2174744ceaf",
           "width": 64,
-          "x": 690,
-          "y": 160,
+          "x": 1971,
+          "y": 163,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15852,8 +16397,8 @@
           "name": "LevelButton",
           "persistentUuid": "ca4ad392-fc45-41a5-b0fd-6d689fa82a41",
           "width": 64,
-          "x": 530,
-          "y": 230,
+          "x": 1811,
+          "y": 233,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15875,8 +16420,8 @@
           "name": "LevelButton",
           "persistentUuid": "793e81a1-e710-4f6d-a7cc-04d32f2759c1",
           "width": 64,
-          "x": 610,
-          "y": 230,
+          "x": 1891,
+          "y": 233,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15898,8 +16443,8 @@
           "name": "LevelButton",
           "persistentUuid": "4ad44c7c-9391-48bc-b712-16fac33c4c25",
           "width": 64,
-          "x": 450,
-          "y": 230,
+          "x": 1731,
+          "y": 233,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15921,8 +16466,8 @@
           "name": "LevelButton",
           "persistentUuid": "d3a801a1-54c7-4df1-a2c9-102e16d76581",
           "width": 64,
-          "x": 770,
-          "y": 160,
+          "x": 2051,
+          "y": 163,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15944,8 +16489,8 @@
           "name": "LevelButton",
           "persistentUuid": "1f077186-1886-4865-a906-82e395e012e5",
           "width": 64,
-          "x": 450,
-          "y": 160,
+          "x": 1731,
+          "y": 163,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15967,8 +16512,8 @@
           "name": "LevelButton",
           "persistentUuid": "a0f82a75-8c9a-4a8e-a9a8-004f76762cf6",
           "width": 64,
-          "x": 770,
-          "y": 230,
+          "x": 2051,
+          "y": 233,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -15990,8 +16535,8 @@
           "name": "LevelButton",
           "persistentUuid": "dcb3e8de-92f4-466c-bec7-ed7666bbabbc",
           "width": 64,
-          "x": 690,
-          "y": 230,
+          "x": 1971,
+          "y": 233,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16013,8 +16558,8 @@
           "name": "LevelButton",
           "persistentUuid": "3970045e-27a9-48db-9eba-0cc6e8e7ff8a",
           "width": 64,
-          "x": 450,
-          "y": 300,
+          "x": 1731,
+          "y": 303,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16036,8 +16581,8 @@
           "name": "LevelButton",
           "persistentUuid": "74461973-084f-4af1-9e55-4dc7d5508182",
           "width": 64,
-          "x": 530,
-          "y": 300,
+          "x": 1811,
+          "y": 303,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16059,8 +16604,8 @@
           "name": "LevelButton",
           "persistentUuid": "9c4f88de-b37f-4aaf-bf17-782e562f16e2",
           "width": 64,
-          "x": 610,
-          "y": 300,
+          "x": 1891,
+          "y": 303,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16082,8 +16627,8 @@
           "name": "LevelButton",
           "persistentUuid": "afdcd443-5b4b-4a06-8cfe-aa5bda6ede9f",
           "width": 64,
-          "x": 690,
-          "y": 300,
+          "x": 1971,
+          "y": 303,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16105,8 +16650,8 @@
           "name": "LevelButton",
           "persistentUuid": "f38ebfca-5991-4362-a6b5-9f536b9afd6c",
           "width": 64,
-          "x": 770,
-          "y": 300,
+          "x": 2051,
+          "y": 303,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16128,8 +16673,8 @@
           "name": "LevelButton",
           "persistentUuid": "bca896a6-2be6-42e4-9c67-1e72fbeb07ef",
           "width": 64,
-          "x": 449,
-          "y": 373,
+          "x": 1730,
+          "y": 376,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16151,8 +16696,8 @@
           "name": "LevelButton",
           "persistentUuid": "d869faa1-2b67-4d21-896a-483164157d01",
           "width": 64,
-          "x": 529,
-          "y": 373,
+          "x": 1810,
+          "y": 376,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16174,8 +16719,8 @@
           "name": "LevelButton",
           "persistentUuid": "c5ca78aa-be3b-4f59-a4db-c8d75bdf0e2f",
           "width": 64,
-          "x": 609,
-          "y": 373,
+          "x": 1890,
+          "y": 376,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16197,8 +16742,8 @@
           "name": "LevelButton",
           "persistentUuid": "38924521-576f-419c-b93a-440c65aa2e3a",
           "width": 64,
-          "x": 689,
-          "y": 373,
+          "x": 1970,
+          "y": 376,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16220,8 +16765,8 @@
           "name": "LevelButton",
           "persistentUuid": "1568a4d1-2769-43ce-b2af-a24018994a7d",
           "width": 64,
-          "x": 769,
-          "y": 373,
+          "x": 2050,
+          "y": 376,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -16232,6 +16777,39 @@
               "value": 20
             }
           ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 720.382775119,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Back_intro",
+          "persistentUuid": "2419a010-2c32-42d9-8a73-7533cab1cc57",
+          "width": 1280,
+          "x": 0,
+          "y": 0,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Back",
+          "persistentUuid": "cad934fe-d98b-45b2-af1e-3c4e7e8e712e",
+          "width": 0,
+          "x": 1305,
+          "y": 29,
+          "zOrder": 5,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -16302,7 +16880,7 @@
           "name": "LevelButton",
           "persistentUuid": "33f7e1ce-91f3-40bd-993c-8bcabd6de377",
           "type": "PanelSpriteButton::PanelSpriteButton",
-          "variant": "Small Green Button",
+          "variant": "Flower Button",
           "variables": [
             {
               "name": "Var_Number",
@@ -16317,6 +16895,129 @@
             "LabelText": "0",
             "PressedLabelOffsetY": 2
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Back_intro",
+          "persistentUuid": "1e67b646-b3bf-4cae-b63c-c2fa7a31d622",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Object/Background sence intro.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1672,
+                            "y": 0
+                          },
+                          {
+                            "x": 1672,
+                            "y": 941
+                          },
+                          {
+                            "x": 0,
+                            "y": 941
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Back",
+          "persistentUuid": "36046a19-ccfe-4ece-a7ff-23892e5f492d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "NewSprite",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "NewSprite17",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 32,
+                            "y": 30
+                          },
+                          {
+                            "x": 33,
+                            "y": 30
+                          },
+                          {
+                            "x": 33,
+                            "y": 32
+                          },
+                          {
+                            "x": 32,
+                            "y": 32
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -16326,7 +17027,13 @@
             "objectName": "BackGroud"
           },
           {
+            "objectName": "Back_intro"
+          },
+          {
             "objectName": "LevelButton"
+          },
+          {
+            "objectName": "Back"
           }
         ]
       },
@@ -16343,7 +17050,20 @@
               ]
             }
           ],
-          "actions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "PlayMusic"
+              },
+              "parameters": [
+                "",
+                "sounds/apalonbeats-chill-chill-music-597085.mp3",
+                "yes",
+                "70",
+                ""
+              ]
+            }
+          ],
           "events": [
             {
               "type": "BuiltinCommonInstructions::ForEach",
@@ -16449,6 +17169,100 @@
                 "",
                 "\"Level\"+Var_Level_Now",
                 ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "CLICK"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Back_intro",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Tween::TweenCameraPosition2"
+              },
+              "parameters": [
+                "",
+                "\"Camera tween\"",
+                "BackGroud.CenterX()",
+                "BackGroud.CenterY()",
+                "",
+                "\"easeOutQuad\"",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Back",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Tween::TweenCameraPosition2"
+              },
+              "parameters": [
+                "",
+                "\"Camera tween\"",
+                "Back_intro.CenterX()",
+                "Back_intro.CenterY()",
+                "",
+                "\"easeInQuad\"",
+                "1"
               ]
             }
           ]
@@ -17180,7 +17994,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"SelectLevel\"",
+                    "\"Main Menu\"",
                     ""
                   ]
                 }
@@ -18050,7 +18864,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"SelectLevel\"",
+                    "\"Main Menu\"",
                     ""
                   ]
                 }
@@ -38592,10 +39406,7 @@
     "folderName": "__ROOT",
     "children": [
       {
-        "itemName": "IntroScene"
-      },
-      {
-        "itemName": "SelectLevel"
+        "itemName": "Main Menu"
       },
       {
         "itemName": "Level0"
@@ -39559,7 +40370,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"SelectLevel\"",
+                    "\"Main Menu\"",
                     ""
                   ]
                 }
@@ -41749,7 +42560,7 @@
                       },
                       "parameters": [
                         "",
-                        "\"SelectLevel\"",
+                        "\"Main Menu\"",
                         ""
                       ]
                     }
@@ -48930,6 +49741,53 @@
                         "Var_Keo_HomeX",
                         "=",
                         "Var_Keo_HomeY"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "keo",
+                        "Animation",
+                        "=",
+                        "\"kéo\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "CollisionNP"
+                      },
+                      "parameters": [
+                        "hoa_ngu_sac1",
+                        "keo",
+                        "",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "keo",
+                        "Animation",
+                        "=",
+                        "\"Cắt\""
                       ]
                     }
                   ]
@@ -74713,6 +75571,355 @@
             ]
           },
           "variants": [
+            {
+              "areaMaxX": 128,
+              "areaMaxY": 48,
+              "areaMaxZ": 64,
+              "areaMinX": 0,
+              "areaMinY": 0,
+              "areaMinZ": 0,
+              "name": "Flower Button",
+              "objects": [
+                {
+                  "assetStoreId": "",
+                  "bold": false,
+                  "italic": false,
+                  "name": "Label",
+                  "persistentUuid": "31c73a3b-774b-43fd-9c77-7f2a688fe519",
+                  "smoothed": true,
+                  "type": "TextObject::Text",
+                  "underlined": false,
+                  "variables": [],
+                  "effects": [],
+                  "behaviors": [
+                    {
+                      "name": "Anchor",
+                      "type": "AnchorBehavior::AnchorBehavior",
+                      "bottomEdgeAnchor": 4,
+                      "topEdgeAnchor": 4,
+                      "leftEdgeAnchor": 1,
+                      "relativeToOriginalWindowSize": true,
+                      "rightEdgeAnchor": 2,
+                      "useLegacyBottomAndRightAnchors": false
+                    },
+                    {
+                      "name": "TextStyleState",
+                      "type": "PanelSpriteButton::TextStyleState",
+                      "ShouldEnableOutlineOnHover": false,
+                      "HoverColor": "",
+                      "ShouldEnableShadowOnHover": false,
+                      "HoverFontSize": 0,
+                      "IsHovered": false,
+                      "IdleFontSize": 0,
+                      "IdleColor": ""
+                    }
+                  ],
+                  "string": "Text",
+                  "font": "",
+                  "textAlignment": "center",
+                  "characterSize": 20,
+                  "color": {
+                    "b": 0,
+                    "g": 0,
+                    "r": 0
+                  },
+                  "content": {
+                    "bold": false,
+                    "isOutlineEnabled": false,
+                    "isShadowEnabled": false,
+                    "italic": false,
+                    "outlineColor": "255;255;255",
+                    "outlineThickness": 2,
+                    "shadowAngle": 90,
+                    "shadowBlurRadius": 2,
+                    "shadowColor": "0;0;0",
+                    "shadowDistance": 4,
+                    "shadowOpacity": 127,
+                    "smoothed": true,
+                    "underlined": false,
+                    "text": "Text",
+                    "font": "",
+                    "textAlignment": "center",
+                    "verticalTextAlignment": "center",
+                    "characterSize": 20,
+                    "lineHeight": 0,
+                    "color": "0;0;0"
+                  }
+                },
+                {
+                  "assetStoreId": "",
+                  "bottomMargin": 5,
+                  "height": 32,
+                  "leftMargin": 3,
+                  "name": "Idle",
+                  "persistentUuid": "02619e5c-ea6e-467e-829a-ea0f0b67c6db",
+                  "rightMargin": 3,
+                  "texture": "Pixel-Art Garden Level Slot.png3",
+                  "tiled": false,
+                  "topMargin": 3,
+                  "type": "PanelSpriteObject::PanelSprite",
+                  "width": 32,
+                  "variables": [
+                    {
+                      "folded": true,
+                      "name": "State",
+                      "persistentUuid": "e6f4030b-fc5d-4d45-ac61-101489e326b3",
+                      "type": "string",
+                      "value": "Idle"
+                    }
+                  ],
+                  "effects": [],
+                  "behaviors": [
+                    {
+                      "name": "Anchor",
+                      "type": "AnchorBehavior::AnchorBehavior",
+                      "bottomEdgeAnchor": 2,
+                      "leftEdgeAnchor": 1,
+                      "relativeToOriginalWindowSize": true,
+                      "rightEdgeAnchor": 2,
+                      "topEdgeAnchor": 1,
+                      "useLegacyBottomAndRightAnchors": false
+                    },
+                    {
+                      "name": "ButtonFSM",
+                      "type": "PanelSpriteButton::ButtonFSM",
+                      "ShouldCheckHovering": true
+                    }
+                  ]
+                },
+                {
+                  "assetStoreId": "",
+                  "bottomMargin": 5,
+                  "height": 32,
+                  "leftMargin": 3,
+                  "name": "Hovered",
+                  "persistentUuid": "59320561-3d48-4aeb-b269-d8180f5c4739",
+                  "rightMargin": 3,
+                  "texture": "Pixel-Art Garden Level Slot.png3",
+                  "tiled": false,
+                  "topMargin": 3,
+                  "type": "PanelSpriteObject::PanelSprite",
+                  "width": 32,
+                  "variables": [],
+                  "effects": [],
+                  "behaviors": [
+                    {
+                      "name": "Anchor",
+                      "type": "AnchorBehavior::AnchorBehavior",
+                      "bottomEdgeAnchor": 2,
+                      "leftEdgeAnchor": 1,
+                      "relativeToOriginalWindowSize": true,
+                      "rightEdgeAnchor": 2,
+                      "topEdgeAnchor": 1,
+                      "useLegacyBottomAndRightAnchors": false
+                    },
+                    {
+                      "name": "Tween",
+                      "type": "Tween::TweenBehavior"
+                    }
+                  ]
+                },
+                {
+                  "assetStoreId": "",
+                  "bottomMargin": 3,
+                  "height": 32,
+                  "leftMargin": 3,
+                  "name": "Pressed",
+                  "persistentUuid": "89aadcc0-ed40-4b1c-b2ba-3a9bec7a1400",
+                  "rightMargin": 3,
+                  "texture": "Pixel-Art Garden Level Slot.png3",
+                  "tiled": false,
+                  "topMargin": 3,
+                  "type": "PanelSpriteObject::PanelSprite",
+                  "width": 32,
+                  "variables": [],
+                  "effects": [],
+                  "behaviors": [
+                    {
+                      "name": "Anchor",
+                      "type": "AnchorBehavior::AnchorBehavior",
+                      "bottomEdgeAnchor": 2,
+                      "leftEdgeAnchor": 1,
+                      "relativeToOriginalWindowSize": true,
+                      "rightEdgeAnchor": 2,
+                      "topEdgeAnchor": 1,
+                      "useLegacyBottomAndRightAnchors": false
+                    }
+                  ]
+                },
+                {
+                  "assetStoreId": "",
+                  "name": "BitmapLabel",
+                  "persistentUuid": "bdf5c24c-1352-4a55-aeaa-60bbac501d1f",
+                  "type": "BitmapText::BitmapTextObject",
+                  "variables": [],
+                  "effects": [],
+                  "behaviors": [
+                    {
+                      "name": "Anchor",
+                      "type": "AnchorBehavior::AnchorBehavior",
+                      "bottomEdgeAnchor": 4,
+                      "topEdgeAnchor": 4,
+                      "leftEdgeAnchor": 1,
+                      "relativeToOriginalWindowSize": true,
+                      "rightEdgeAnchor": 2,
+                      "useLegacyBottomAndRightAnchors": false
+                    },
+                    {
+                      "name": "BitmapTextStyleState",
+                      "type": "PanelSpriteButton::BitmapTextStyleState",
+                      "HoverColor": "",
+                      "HoverPrefix": "",
+                      "HoverSuffix": "",
+                      "IsHovered": false,
+                      "IdleText": "",
+                      "IdleColor": ""
+                    }
+                  ],
+                  "content": {
+                    "text": "Button",
+                    "opacity": 255,
+                    "scale": 1,
+                    "fontSize": 20,
+                    "tint": "255;255;255",
+                    "bitmapFontResourceName": "assets\\8BitOperatorPlus8Regular_Edited.fnt",
+                    "textureAtlasResourceName": "assets\\8BitOperatorPlus8Regular_Edited.png",
+                    "align": "center",
+                    "verticalTextAlignment": "center"
+                  }
+                }
+              ],
+              "objectsFolderStructure": {
+                "folderName": "__ROOT",
+                "children": [
+                  {
+                    "objectName": "Label"
+                  },
+                  {
+                    "objectName": "BitmapLabel"
+                  },
+                  {
+                    "objectName": "Idle"
+                  },
+                  {
+                    "objectName": "Hovered"
+                  },
+                  {
+                    "objectName": "Pressed"
+                  }
+                ]
+              },
+              "objectsGroups": [
+                {
+                  "name": "Background",
+                  "objects": [
+                    {
+                      "name": "Idle"
+                    },
+                    {
+                      "name": "Hovered"
+                    },
+                    {
+                      "name": "Pressed"
+                    }
+                  ]
+                },
+                {
+                  "name": "Labels",
+                  "objects": [
+                    {
+                      "name": "Label"
+                    },
+                    {
+                      "name": "BitmapLabel"
+                    }
+                  ]
+                }
+              ],
+              "layers": [
+                {
+                  "ambientLightColorB": 200,
+                  "ambientLightColorG": 200,
+                  "ambientLightColorR": 200,
+                  "camera2DPlaneMaxDrawingDistance": 5000,
+                  "camera3DFarPlaneDistance": 10000,
+                  "camera3DFieldOfView": 45,
+                  "camera3DNearPlaneDistance": 3,
+                  "cameraType": "",
+                  "followBaseLayerCamera": false,
+                  "isLightingLayer": false,
+                  "isLocked": false,
+                  "name": "",
+                  "renderingType": "",
+                  "visibility": true,
+                  "cameras": [
+                    {
+                      "defaultSize": true,
+                      "defaultViewport": true,
+                      "height": 0,
+                      "viewportBottom": 1,
+                      "viewportLeft": 0,
+                      "viewportRight": 1,
+                      "viewportTop": 0,
+                      "width": 0
+                    }
+                  ],
+                  "effects": []
+                }
+              ],
+              "instances": [
+                {
+                  "angle": 0,
+                  "customSize": true,
+                  "depth": 1,
+                  "height": 48,
+                  "layer": "",
+                  "name": "Idle",
+                  "persistentUuid": "24882334-eec8-403e-8bf1-70fc928a46e6",
+                  "width": 128,
+                  "x": 0,
+                  "y": 0,
+                  "zOrder": 1,
+                  "numberProperties": [],
+                  "stringProperties": [],
+                  "initialVariables": []
+                },
+                {
+                  "angle": 0,
+                  "customSize": true,
+                  "depth": 1,
+                  "height": 48,
+                  "keepRatio": true,
+                  "layer": "",
+                  "name": "BitmapLabel",
+                  "persistentUuid": "c3c3200d-dec4-4ac4-9dc5-4715d8989830",
+                  "width": 128,
+                  "x": 5,
+                  "y": 26,
+                  "zOrder": 2,
+                  "numberProperties": [],
+                  "stringProperties": [],
+                  "initialVariables": []
+                }
+              ],
+              "editionSettings": {
+                "grid": false,
+                "gridType": "rectangular",
+                "gridWidth": 32,
+                "gridHeight": 32,
+                "gridDepth": 32,
+                "gridOffsetX": 0,
+                "gridOffsetY": 0,
+                "gridOffsetZ": 0,
+                "gridColor": 10401023,
+                "gridAlpha": 0.8,
+                "snap": false,
+                "zoomFactor": 5.46875,
+                "windowMask": false,
+                "selectedLayer": "",
+                "gameEditorMode": "instances-editor"
+              }
+            },
             {
               "areaMaxX": 128,
               "areaMaxY": 48,
