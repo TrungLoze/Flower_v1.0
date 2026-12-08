@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -7178,6 +7178,238 @@
         "name": "gd4 bị bọ9",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ .png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_010.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_010.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_11.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_011.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_011.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_012.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_012.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_013.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_013.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_12.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_014.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_014.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_015.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_015.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_13.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ14.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ15.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ16.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ16.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ17.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ17.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ18.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ18.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ19.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ19.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -13027,7 +13259,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ ",
+                  "image": "gd4 bị bọ10.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13044,7 +13276,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ1",
+                  "image": "gd4 bị bọ11.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13061,7 +13293,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ2",
+                  "image": "gd4 bị bọ12.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13078,7 +13310,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ3",
+                  "image": "gd4 bị bọ13.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13095,7 +13327,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ4",
+                  "image": "gd4 bị bọ14.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13112,7 +13344,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ5",
+                  "image": "gd4 bị bọ15.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13129,7 +13361,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ6",
+                  "image": "gd4 bị bọ16.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13146,7 +13378,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ7",
+                  "image": "gd4 bị bọ17.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13163,7 +13395,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ8",
+                  "image": "gd4 bị bọ18.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13180,7 +13412,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gd4 bị bọ9",
+                  "image": "gd4 bị bọ19.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -20918,7 +21150,8 @@
         "zoomFactor": 1.3841198046306862,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -22512,7 +22745,8 @@
         "zoomFactor": 1.4790395861757406,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -23406,7 +23640,8 @@
         "zoomFactor": 0.43357743047023867,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -23508,7 +23743,7 @@
           "include": {
             "includeConfig": 0
           },
-          "target": "Bọ"
+          "target": "Bọlv5"
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -23673,6 +23908,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "Bọ Level5",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -23680,16 +23916,6 @@
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "chau",
-                    "Var_Active",
-                    "True"
-                  ]
-                },
                 {
                   "type": {
                     "value": "BooleanVariable"
@@ -23709,6 +23935,12 @@
                     "True",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -23719,52 +23951,8 @@
                   "parameters": [
                     "",
                     "Bo_level5",
-                    "chau.X() - 9",
-                    "chau.Y() - 21",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "=",
-                    "30"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Bo_level5",
                     "chau.X() + 51",
                     "chau.Y() - 19",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Bo_level5",
-                    "=",
-                    "30"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Bo_level5",
-                    "chau.X() - 19",
-                    "chau.Y() - 94",
                     ""
                   ]
                 },
@@ -23790,11 +23978,38 @@
                 },
                 {
                   "type": {
-                    "value": "ResetTimer"
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"gđ4 bị bọ \""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "=",
+                    "808",
+                    "=",
+                    "366"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
                   },
                   "parameters": [
                     "",
-                    "\"Bo_level5\""
+                    "sounds/bị trí kêu.mp3",
+                    "2",
+                    "",
+                    "150",
+                    ""
                   ]
                 }
               ]
@@ -23814,23 +24029,22 @@
                 },
                 {
                   "type": {
-                    "value": "BooleanObjectVariable"
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
                   },
                   "parameters": [
-                    "chau",
-                    "Var_Active",
-                    "True"
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"gđ4 bị bọ \""
                   ]
                 },
                 {
                   "type": {
-                    "value": "CompareTimer"
+                    "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
                   },
                   "parameters": [
-                    "",
-                    "\"Bo_level5\"",
-                    ">=",
-                    "10"
+                    "hoa_ngu_sac1",
+                    "Animation"
                   ]
                 },
                 {
@@ -23840,8 +24054,8 @@
                   "parameters": [
                     "",
                     "Bo_level5",
-                    ">",
-                    "0"
+                    ">=",
+                    "1"
                   ]
                 },
                 {
@@ -23860,6 +24074,15 @@
                     "Lose",
                     "=",
                     "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "2"
                   ]
                 },
                 {
@@ -24089,16 +24312,6 @@
                     "value": "BuiltinCommonInstructions::Once"
                   },
                   "parameters": []
-                },
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_DaTaoBo",
-                    "False",
-                    ""
-                  ]
                 }
               ],
               "actions": [
@@ -24108,6 +24321,16 @@
                   },
                   "parameters": [
                     "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Win_Level_5",
+                    "True",
+                    ""
                   ]
                 },
                 {
@@ -24147,43 +24370,99 @@
                 },
                 {
                   "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "hoa_ngu_sac1",
-                    "Animation",
-                    "=",
-                    "\"6-10/gđ6\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "hoa_ngu_sac1",
-                    "=",
-                    "844",
-                    "=",
-                    "372"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "Wait"
                   },
                   "parameters": [
                     "1"
                   ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
                 },
                 {
                   "type": {
-                    "value": "SetBooleanVariable"
+                    "value": "BooleanVariable"
                   },
                   "parameters": [
-                    "Var_Win_Level_5",
+                    "Var_DaTaoBo",
                     "True",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Bo_level5",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"gd4 bị bọ \""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Sprite"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Hoi_Phuc\"",
+                    ">=",
+                    "1.5"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeSprite"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "-",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Hoi_Phuc\""
                   ]
                 }
               ]
@@ -24234,12 +24513,42 @@
                 },
                 {
                   "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"gd4 bị bọ \""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Sprite"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinCommonInstructions::Once"
                   },
                   "parameters": []
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Hoi_Phuc\""
+                  ]
+                },
                 {
                   "type": {
                     "value": "SetNumberVariable"
@@ -24267,6 +24576,72 @@
                     "Var_Win_Level_5",
                     "False",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "NewParticlesEmitter",
+                    "Var_MainPot_X + 46",
+                    "Var_MainPot_Y - 30",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "NewParticlesEmitter2",
+                    "Var_MainPot_X + 46",
+                    "Var_MainPot_Y - 10",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"6-10/gđ6\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "=",
+                    "835",
+                    "=",
+                    "388"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Flash::Flash::Flash"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Flash",
+                    "0.5",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "1"
                   ]
                 },
                 {
@@ -24399,6 +24774,11 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": []
             }
           ],
           "parameters": []
@@ -56598,6 +56978,825 @@
           "parameters": []
         }
       ]
+    },
+    {
+      "associatedLayout": "Level5",
+      "name": "Bọlv5",
+      "events": [
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "Tạo bọ",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Level_Now",
+                    "!=",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Bo\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Level_Now",
+                    "!=",
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Bo\"",
+                    ">=",
+                    "8"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Bo_level5",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_DaTaoBo",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Bo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Bo_level5",
+                    "chau.X() + 40",
+                    "chau.Y() + 30",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_DaTaoBo",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Bo_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"gd4 bị bọ \""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "=",
+                    "808",
+                    "=",
+                    "366"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/bị trí kêu.mp3",
+                    "2",
+                    "",
+                    "150",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "Thua",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::Name"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    "\"gd4 bị bọ \""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Bo_level5",
+                    ">=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Bo_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Win_Level_5",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ActivateBehavior"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Lose\"",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "nut_bam_",
+                    "539",
+                    "555",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "nut_bam_",
+                    "=",
+                    "103"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "nut_bam_",
+                    "Text",
+                    "=",
+                    "\"CHƠI LẠI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "text_tren",
+                    "500",
+                    "125",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "text_tren",
+                    "=",
+                    "103"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "text_tren",
+                    "Text",
+                    "=",
+                    "\"THUA CUỘC\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "loi_thoai",
+                    "388",
+                    "187",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "=",
+                    "103"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "Text",
+                    "=",
+                    "\"Bọ làm hại cây.\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "nhíp",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau",
+                    "Var_Active",
+                    "True"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "=",
+                    "Var_Nhip_HomeX",
+                    "=",
+                    "Var_Nhip_HomeY"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_Gap_bo",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_Gap_bo",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_vut_bo",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Bo_level5",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_Gap_bo",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::PauseAnimation"
+                  },
+                  "parameters": [
+                    "hoa_ngu_sac1",
+                    "Animation",
+                    "=",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_Gap_bo",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_vut_bo",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "=",
+                    "Nhip.CenterX()",
+                    "=",
+                    "Nhip.CenterY()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_vut_bo",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_vut_bo",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Var_Gap_bo",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionTween2"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Tween",
+                    "\"vut\"",
+                    "Thung_rac.CenterX()",
+                    "Thung_rac.CenterY()",
+                    "\"linear\"",
+                    "0.3",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    "Tween",
+                    "\"rac\"",
+                    "0.3",
+                    "\"linear\"",
+                    "0.3",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Bo_level5",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Bo_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Hoi_Phuc\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
     }
   ],
   "externalEventsFolderStructure": {
@@ -56626,6 +57825,9 @@
       },
       {
         "itemName": "Bọ"
+      },
+      {
+        "itemName": "Bọlv5"
       },
       {
         "itemName": "Rệp sáp"
@@ -82452,7 +83654,8 @@
         "zoomFactor": 0.7619362677197613,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     },
     {
