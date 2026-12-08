@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 287,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -6778,6 +6778,406 @@
         "name": "sổ tay level 6-9.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "lát cắt mới.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lát cắt mới.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt-thiếu nc4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt-thiếu nc4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lc bth.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lc bth.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt-đủ.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt-đủ",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lát cắt mới2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lát cắt mới2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt-thiếu nc5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt-thiếu nc5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_07.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_07.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_08.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_08.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_09.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_09.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo21.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo21.png\"}",
+        "name": "héo21",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo22.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo22.png\"}",
+        "name": "héo22",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo23.png\"}",
+        "name": "héo23",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo24.png\"}",
+        "name": "héo24",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo25.png\"}",
+        "name": "héo25",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo26.png\"}",
+        "name": "héo26",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo27.png\"}",
+        "name": "héo27",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo28.png\"}",
+        "name": "héo28",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo29.png\"}",
+        "name": "héo29",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo30.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/héo30.png\"}",
+        "name": "héo30",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo31.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo31",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo32.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo32",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo33.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo33",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo34.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo34",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_07.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_07.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_08.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_08.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_09.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_09.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_nu_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_nu_10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ .png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ ",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ1.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ1",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ7",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ8",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/gd4 bị bọ9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gd4 bị bọ9",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -7768,7 +8168,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "hạt-thiếu nc",
+                  "image": "hạt-thiếu nc4",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -7788,11 +8188,11 @@
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 100
                       },
                       {
@@ -7817,7 +8217,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "đủ",
+                  "image": "hạt-đủ",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -7837,11 +8237,11 @@
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 100
                       },
                       {
@@ -7886,11 +8286,11 @@
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 100
                       },
                       {
@@ -12617,6 +13017,189 @@
           ]
         },
         {
+          "name": "gd4 bị bọ ",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 1.5,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ ",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ1",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ2",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ3",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ4",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ5",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ6",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ7",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ8",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "gd4 bị bọ9",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "đã cắt ",
           "useMultipleDirections": false,
           "directions": [
@@ -12687,7 +13270,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo17",
+                  "image": "héo31",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12704,7 +13287,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo18",
+                  "image": "héo32",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12721,7 +13304,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo19",
+                  "image": "héo33",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12738,7 +13321,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo20",
+                  "image": "héo34",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13138,7 +13721,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "assets/lát cắt-thiếu nc (1)2.png",
+                  "image": "hạt-thiếu nc5",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13158,11 +13741,11 @@
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 0
                       },
                       {
-                        "x": 92,
+                        "x": 95,
                         "y": 100
                       },
                       {
@@ -19501,7 +20084,7 @@
                 "hoa_ngu_sac1",
                 "Animation",
                 "=",
-                "\"6-10/hạt\""
+                "\"hạt\""
               ]
             },
             {
@@ -19963,7 +20546,7 @@
                     "hoa_ngu_sac1",
                     "Animation",
                     "=",
-                    "\"6-10/hạt mầm ngũ sắc\""
+                    "\"mầm\""
                   ]
                 },
                 {
@@ -20550,7 +21133,7 @@
                 "hoa_ngu_sac1",
                 "Animation",
                 "=",
-                "\"6-10/hạt mầm ngũ sắc\""
+                "\"mầm\""
               ]
             },
             {
@@ -20804,7 +21387,7 @@
                     "hoa_ngu_sac1",
                     "Animation",
                     "=",
-                    "\"6-10/GĐ 2 ngũ sắc\""
+                    "\"cây \""
                   ]
                 },
                 {
@@ -21381,7 +21964,7 @@
                 "hoa_ngu_sac1",
                 "Animation",
                 "=",
-                "\"6-10/GĐ 2 ngũ sắc\""
+                "\"cây \""
               ]
             },
             {
@@ -22820,7 +23403,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.8416428125373125,
+        "zoomFactor": 0.43357743047023867,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -23034,8 +23617,8 @@
               "parameters": [
                 "",
                 "hoa_ngu_sac1",
-                "891",
-                "509",
+                "838",
+                "377",
                 ""
               ]
             },
@@ -23067,9 +23650,9 @@
               "parameters": [
                 "hoa_ngu_sac1",
                 "=",
-                "847",
+                "838",
                 "=",
-                "373"
+                "377"
               ]
             },
             {
@@ -81869,8 +82452,7 @@
         "zoomFactor": 0.7619362677197613,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor",
-        "editorMode": "2d-editor"
+        "gameEditorMode": "instances-editor"
       }
     },
     {
