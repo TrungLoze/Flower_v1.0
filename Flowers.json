@@ -15913,7 +15913,7 @@
       "string": "Nước: Thấp\n\nLò sưởi: Trung bình",
       "font": "",
       "textAlignment": "left",
-      "characterSize": 20,
+      "characterSize": 18,
       "color": {
         "b": 0,
         "g": 0,
@@ -15937,7 +15937,183 @@
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 20,
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Text_GĐ2",
+      "persistentUuid": "7e42eeac-33d2-4ef9-9f54-360f27cf4e3c",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Text_GĐ3",
+      "persistentUuid": "6f1f70ef-ea12-4f56-940c-5dd78bd581b3",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Text_GĐ4",
+      "persistentUuid": "c320804b-910a-441a-a4c4-9630e7d59983",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
+        "lineHeight": 0,
+        "color": "0;0;0"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "Text_GĐ5",
+      "persistentUuid": "a37b240a-c96b-4d29-b3cb-d515f4cfcde6",
+      "smoothed": true,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "string": "",
+      "font": "",
+      "textAlignment": "left",
+      "characterSize": 18,
+      "color": {
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": false,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "255;255;255",
+        "outlineThickness": 2,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": true,
+        "underlined": false,
+        "text": "",
+        "font": "",
+        "textAlignment": "left",
+        "verticalTextAlignment": "top",
+        "characterSize": 18,
         "lineHeight": 0,
         "color": "0;0;0"
       }
@@ -16460,6 +16636,439 @@
       "persistentUuid": "d1d19c41-972e-44e8-8906-ca0918e01ef1",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "Var_Book_Stage",
+      "persistentUuid": "ee82dd31-d42b-4764-b3da-58bae359db9d",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "BookData",
+      "persistentUuid": "2ea52691-56ca-4121-9726-741fce8fff0f",
+      "type": "structure",
+      "children": [
+        {
+          "name": "1",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 414
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 290
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Nước: Thấp\nLò sưởi: Trung bình"
+            }
+          ]
+        },
+        {
+          "name": "2",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 414
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 480
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Nước: Thấp\nĐèn: Trung bình\nLò sưởi: Trung bình"
+            }
+          ]
+        },
+        {
+          "name": "3",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 900
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 195
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Phân: Hữu cơ\nNước: Thấp\nLò sưởi: Tắt"
+            }
+          ]
+        },
+        {
+          "name": "4",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 900
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 360
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Nước: Cao\nĐèn: Thấp"
+            }
+          ]
+        },
+        {
+          "name": "5",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 900
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 515
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Phân: Vô cơ\nĐèn: Trung bình\nLò sưởi: Cao"
+            }
+          ]
+        },
+        {
+          "name": "6",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 414
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 300
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "L6 - Đánh Thức Hạt:\nNước: Thấp\nĐèn: Thấp"
+            }
+          ]
+        },
+        {
+          "name": "7",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 414
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 490
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "L7 - Đón Nắng:\nNước: Cao\nĐèn: Thấp · Lò: Thấp"
+            }
+          ]
+        },
+        {
+          "name": "8",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 900
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 190
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "L8 - Kết Nụ:\nNước: TB · Đèn: TB\nPhân: Vô cơ · Lò: Tắt"
+            }
+          ]
+        },
+        {
+          "name": "9",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 900
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 360
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "L9 - Bảo Vệ Nụ:\nNước: Cao · Đèn: Cao\nLò: TB · Phân: HC + VC"
+            }
+          ]
+        },
+        {
+          "name": "10",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 900
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 515
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "L10 - Nở Hoa:\nNước: Cao · Đèn: Cao\nLò: TB · Phân: Vô cơ"
+            }
+          ]
+        },
+        {
+          "name": "11",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 400
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 255
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Đánh Thức Mầm Hồng\nNước: Thấp\nĐèn: Thấp"
+            }
+          ]
+        },
+        {
+          "name": "12",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 400
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 445
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Nuôi Dưỡng Lá Non\nNước: Thấp · Đèn: TB\nLò sưởi: Thấp"
+            }
+          ]
+        },
+        {
+          "name": "13",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 835
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 215
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Tạo Tán Hoa Hồng\nPhân: Hữu cơ\nĐèn: Trung bình"
+            }
+          ]
+        },
+        {
+          "name": "14",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 835
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 355
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Bảo Vệ Nụ Hồng\nPhân: Vô cơ + Hữu cơ\nĐèn: TB · Lò sưởi: Tắt"
+            }
+          ]
+        },
+        {
+          "name": "15",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 835
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 505
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Bung Nở & Thu Hoạch\nPhân: Vô cơ · Nước: TB\nĐèn: Cao · Lò sưởi: TB"
+            }
+          ]
+        },
+        {
+          "name": "16",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 400
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 255
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Đánh Thức Hạt Hải Đường\nNước: Trung bình\nĐèn: Thấp · Lò sưởi: Thấp"
+            }
+          ]
+        },
+        {
+          "name": "17",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 400
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 445
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Mầm Non Ưa Bóng\nNước: TB · Đèn: Thấp\nLò: Thấp · Phân: Vô cơ"
+            }
+          ]
+        },
+        {
+          "name": "18",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 835
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 215
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Nuôi Thân & Tỉa Cành\nPhân: Hữu cơ · Nước: TB\nĐèn: Thấp · Lò sưởi: Cao"
+            }
+          ]
+        },
+        {
+          "name": "19",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 835
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 355
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Tỉa Nụ Phụ & Kích Nụ\nPhân: Vi sinh · Nước: Cao\nĐèn: TB · Lò sưởi: Tắt"
+            }
+          ]
+        },
+        {
+          "name": "20",
+          "type": "structure",
+          "children": [
+            {
+              "name": "x",
+              "type": "number",
+              "value": 835
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "value": 505
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hải Đường Đỏ Thắm\nPhân: Vô cơ + Vi sinh\nNước: Cao · Đèn: Thấp"
+            }
+          ]
+        }
+      ]
     }
   ],
   "layouts": [
@@ -19609,237 +20218,6 @@
               ]
             }
           ]
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "name": "Book",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "book",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "MouseButtonFromTextReleased"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Left\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlaySound"
-                  },
-                  "parameters": [
-                    "",
-                    "sounds/âm thnah sổ tay.mp3",
-                    "",
-                    "500",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "inverted": true,
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "book",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "MouseButtonFromTextReleased"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Left\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "False",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ChangeTimeScale"
-                  },
-                  "parameters": [
-                    "",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "161",
-                    "=",
-                    "30"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "book",
-                    "Animation",
-                    "=",
-                    "\"sổ tay level 1-5\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Text_GĐ1",
-                    "414",
-                    "303",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "=",
-                    "100"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "book",
-                    "Animation",
-                    "=",
-                    "\"Sổ tay chăm hoa đáng yêu-Photoroom\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Delete"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "Text_GĐ1"
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
         },
         {
           "colorB": 228,
@@ -24247,248 +24625,6 @@
               ]
             }
           ]
-        },
-        {
-          "colorB": 228,
-          "colorG": 176,
-          "colorR": 74,
-          "creationTime": 0,
-          "name": "Book",
-          "source": "",
-          "type": "BuiltinCommonInstructions::Group",
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "book",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "MouseButtonFromTextReleased"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Left\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlaySound"
-                  },
-                  "parameters": [
-                    "",
-                    "sounds/âm thnah sổ tay.mp3",
-                    "",
-                    "500",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "inverted": true,
-                    "value": "IsCursorOnObject"
-                  },
-                  "parameters": [
-                    "book",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "MouseButtonFromTextReleased"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Left\""
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetBooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "False",
-                    ""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "True",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ChangeTimeScale"
-                  },
-                  "parameters": [
-                    "",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "161",
-                    "=",
-                    "30"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "book",
-                    "Animation",
-                    "=",
-                    "\"sổ tay level 6-10\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Text_GĐ1",
-                    "414",
-                    "325",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "=",
-                    "100"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "Text",
-                    "=",
-                    "\"Nước Thấp\""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanVariable"
-                  },
-                  "parameters": [
-                    "Var_Book",
-                    "False",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "book",
-                    "Animation",
-                    "=",
-                    "\"Sổ tay chăm hoa đáng yêu-Photoroom\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Delete"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "Text_GĐ1"
-                  ]
-                }
-              ]
-            }
-          ],
-          "parameters": []
         },
         {
           "colorB": 228,
@@ -43978,6 +44114,13 @@
             }
           ],
           "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Book"
         }
       ]
     },
@@ -56015,6 +56158,1049 @@
           "parameters": []
         }
       ]
+    },
+    {
+      "name": "Book",
+      "associatedLayout": "Level1",
+      "events": [
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Book",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "book",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thnah sổ tay.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": true
+                  },
+                  "parameters": [
+                    "book",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeTimeScale"
+                  },
+                  "parameters": [
+                    "",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "161",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "95"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Book_Stage",
+                    "=",
+                    "mod(Var_Level_Now - 1, 5) + 1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        ">=",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        "<=",
+                        "5"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "book",
+                        "Animation",
+                        "=",
+                        "\"sổ tay level 1-5\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        ">=",
+                        "6"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        "<=",
+                        "10"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "book",
+                        "Animation",
+                        "=",
+                        "\"sổ tay level 6-10\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        ">=",
+                        "11"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        "<=",
+                        "15"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "book",
+                        "Animation",
+                        "=",
+                        "\"sổ tay level 11-15\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        ">=",
+                        "16"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Level_Now",
+                        "<=",
+                        "20"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                      },
+                      "parameters": [
+                        "book",
+                        "Animation",
+                        "=",
+                        "\"sổ tay level 16-20\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        ">",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ1",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 1)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 1)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ1",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ1",
+                        "Text",
+                        "=",
+                        "\"✓ \" + BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 1)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ1",
+                        "\"110;85;60\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        "=",
+                        "1"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ1",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 1)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 1)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ1",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ1",
+                        "Text",
+                        "=",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 1)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ1",
+                        "\"0;0;0\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        ">",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ2",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 2)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 2)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ2",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ2",
+                        "Text",
+                        "=",
+                        "\"✓ \" + BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 2)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ2",
+                        "\"110;85;60\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        "=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ2",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 2)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 2)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ2",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ2",
+                        "Text",
+                        "=",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 2)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ2",
+                        "\"0;0;0\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        ">",
+                        "3"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ3",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 3)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 3)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ3",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ3",
+                        "Text",
+                        "=",
+                        "\"✓ \" + BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 3)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ3",
+                        "\"110;85;60\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        "=",
+                        "3"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ3",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 3)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 3)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ3",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ3",
+                        "Text",
+                        "=",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 3)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ3",
+                        "\"0;0;0\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        ">",
+                        "4"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ4",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 4)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 4)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ4",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ4",
+                        "Text",
+                        "=",
+                        "\"✓ \" + BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 4)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ4",
+                        "\"110;85;60\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        "=",
+                        "4"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ4",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 4)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 4)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ4",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ4",
+                        "Text",
+                        "=",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 4)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ4",
+                        "\"0;0;0\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        ">",
+                        "5"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ5",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 5)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 5)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ5",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ5",
+                        "Text",
+                        "=",
+                        "\"✓ \" + BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 5)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ5",
+                        "\"110;85;60\""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberVariable"
+                      },
+                      "parameters": [
+                        "Var_Book_Stage",
+                        "=",
+                        "5"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "Text_GĐ5",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 5)].x",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 5)].y",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "Text_GĐ5",
+                        "=",
+                        "100"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "Text_GĐ5",
+                        "Text",
+                        "=",
+                        "BookData[ToString(floor((Var_Level_Now - 1) / 5) * 5 + 5)].text"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetColor"
+                      },
+                      "parameters": [
+                        "Text_GĐ5",
+                        "\"0;0;0\""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeTimeScale"
+                  },
+                  "parameters": [
+                    "",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "-5",
+                    "=",
+                    "209"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "52"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "book",
+                    "Animation",
+                    "=",
+                    "\"Sổ tay chăm hoa đáng yêu-Photoroom\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "Text_GĐ1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ2",
+                    "Text_GĐ2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ3",
+                    "Text_GĐ3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ4",
+                    "Text_GĐ4"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_GĐ5",
+                    "Text_GĐ5"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
     }
   ],
   "externalEventsFolderStructure": {
@@ -56064,6 +57250,9 @@
       },
       {
         "itemName": "Mạng nhện"
+      },
+      {
+        "itemName": "Book"
       }
     ]
   },
