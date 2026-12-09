@@ -62,7 +62,7 @@
       "backgroundColor": 0,
       "backgroundFadeInDuration": 0.2,
       "backgroundImageResourceName": "Object/Background sence intro.png",
-      "gdevelopLogoStyle": "light",
+      "gdevelopLogoStyle": "dark",
       "logoAndProgressFadeInDuration": 0.2,
       "logoAndProgressLogoFadeInDelay": 0,
       "minDuration": 1.5,
@@ -71,7 +71,7 @@
       "progressBarMaxWidth": 200,
       "progressBarMinWidth": 40,
       "progressBarWidthPercent": 30,
-      "showGDevelopSplash": true,
+      "showGDevelopSplash": false,
       "showProgressBar": true
     },
     "watermark": {
@@ -6776,6 +6776,14 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "sổ tay level 6-9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "logo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "logo.png",
         "smoothed": true,
         "userAdded": false
       }
