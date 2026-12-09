@@ -25740,7 +25740,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -25917,7 +25916,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Cây cũ",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -26345,7 +26343,8 @@
         "zoomFactor": 0.8993607583666636,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [
         {
