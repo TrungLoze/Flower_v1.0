@@ -7882,6 +7882,182 @@
         "name": "lớn3.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "nen.jpeg",
+        "kind": "image",
+        "metadata": "",
+        "name": "nen.jpeg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nenn.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nenn.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nn.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nn.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nnnn.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nnnn.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "n.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "n.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_hong_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_hong_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_hong_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_hong_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_hong_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_hong_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_hong_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_hong_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_hong_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_hong_05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "1ed25fd7-5e52-4699-8571-38a2904e9431.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "1ed25fd7-5e52-4699-8571-38a2904e9431.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "hoa_hong_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "hoa_hong_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nn2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nn2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "p.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "p.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hong_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hong_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hong_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hong_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hong_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hong_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hong_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hong_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/1ed25fd7-5e52-4699-8571-38a2904e9431.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/1ed25fd7-5e52-4699-8571-38a2904e9431.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hong_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hong_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "g.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "g.webp",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -8166,7 +8342,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "Backgroud",
+      "name": "Background",
       "persistentUuid": "1b46432a-cd5e-486f-accd-41a821bb7e7c",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -15580,7 +15756,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/1",
+                  "image": "level 11--15/6.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15600,16 +15776,16 @@
                         "y": 0
                       },
                       {
-                        "x": 12,
+                        "x": 22,
                         "y": 0
                       },
                       {
-                        "x": 12,
-                        "y": 12
+                        "x": 22,
+                        "y": 23
                       },
                       {
                         "x": 0,
-                        "y": 12
+                        "y": 23
                       }
                     ]
                   ]
@@ -15629,7 +15805,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/2",
+                  "image": "11-15/hoa_hong_02.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15649,16 +15825,16 @@
                         "y": 0
                       },
                       {
-                        "x": 12,
+                        "x": 22,
                         "y": 0
                       },
                       {
-                        "x": 12,
-                        "y": 12
+                        "x": 22,
+                        "y": 23
                       },
                       {
                         "x": 0,
-                        "y": 12
+                        "y": 23
                       }
                     ]
                   ]
@@ -15678,7 +15854,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "cây non",
+                  "image": "11-15/hoa_hong_03.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15698,16 +15874,16 @@
                         "y": 0
                       },
                       {
-                        "x": 12,
+                        "x": 22,
                         "y": 0
                       },
                       {
-                        "x": 12,
-                        "y": 12
+                        "x": 22,
+                        "y": 23
                       },
                       {
                         "x": 0,
-                        "y": 12
+                        "y": 23
                       }
                     ]
                   ]
@@ -15727,7 +15903,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/6",
+                  "image": "11-15/hoa_hong_04.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15747,65 +15923,16 @@
                         "y": 0
                       },
                       {
-                        "x": 12,
+                        "x": 22,
                         "y": 0
                       },
                       {
-                        "x": 12,
-                        "y": 12
+                        "x": 22,
+                        "y": 23
                       },
                       {
                         "x": 0,
-                        "y": 12
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "level 11--15/gđ4",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "metadata": "{\"pskl\":{}}",
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "level 11--15/gđ4",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 12,
-                        "y": 0
-                      },
-                      {
-                        "x": 12,
-                        "y": 12
-                      },
-                      {
-                        "x": 0,
-                        "y": 12
+                        "y": 23
                       }
                     ]
                   ]
@@ -15825,7 +15952,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/8",
+                  "image": "11-15/1ed25fd7-5e52-4699-8571-38a2904e9431.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15845,16 +15972,16 @@
                         "y": 0
                       },
                       {
-                        "x": 12,
+                        "x": 22,
                         "y": 0
                       },
                       {
-                        "x": 12,
-                        "y": 12
+                        "x": 22,
+                        "y": 23
                       },
                       {
                         "x": 0,
-                        "y": 12
+                        "y": 23
                       }
                     ]
                   ]
@@ -15874,7 +16001,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/6 ",
+                  "image": "11-15/hoa_hong_06.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15894,16 +16021,16 @@
                         "y": 0
                       },
                       {
-                        "x": 12,
+                        "x": 22,
                         "y": 0
                       },
                       {
-                        "x": 12,
-                        "y": 12
+                        "x": 22,
+                        "y": 23
                       },
                       {
                         "x": 0,
-                        "y": 12
+                        "y": 23
                       }
                     ]
                   ]
@@ -17661,7 +17788,7 @@
         "objectName": "day_den"
       },
       {
-        "objectName": "Backgroud"
+        "objectName": "Background"
       },
       {
         "objectName": "hoa_hong"
@@ -21323,6 +21450,16 @@
               "parameters": [
                 "huu_co",
                 "Draggable",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ActivateBehavior"
+              },
+              "parameters": [
+                "day_den",
+                "ButtonFSM",
                 ""
               ]
             }
@@ -54003,7 +54140,7 @@
                                 "value": "ChangeColor"
                               },
                               "parameters": [
-                                "Backgroud",
+                                "Background",
                                 "\"247;236;213\""
                               ]
                             },
@@ -54501,7 +54638,7 @@
                         "value": "ChangeColor"
                       },
                       "parameters": [
-                        "Backgroud",
+                        "Background",
                         "\"255;255;255\""
                       ]
                     }
@@ -54550,7 +54687,7 @@
                         "value": "ChangeColor"
                       },
                       "parameters": [
-                        "Backgroud",
+                        "Background",
                         "\"248;207;117\""
                       ]
                     }
@@ -54599,7 +54736,7 @@
                         "value": "ChangeColor"
                       },
                       "parameters": [
-                        "Backgroud",
+                        "Background",
                         "\"250;222;160\""
                       ]
                     }
@@ -54648,7 +54785,7 @@
                         "value": "ChangeColor"
                       },
                       "parameters": [
-                        "Backgroud",
+                        "Background",
                         "\"247;236;213\""
                       ]
                     }
@@ -90221,7 +90358,7 @@
           "height": 720,
           "layer": "Layer_BG",
           "locked": true,
-          "name": "Backgroud",
+          "name": "Background",
           "persistentUuid": "3cd4f6d9-31f1-4b73-86ef-fa716f43361e",
           "width": 1280,
           "x": 0,
@@ -90602,7 +90739,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.7619362677197613,
+        "zoomFactor": 0.4481978045410365,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -90762,7 +90899,7 @@
           "height": 720,
           "layer": "Layer_BG",
           "locked": true,
-          "name": "Backgroud",
+          "name": "Background",
           "persistentUuid": "3cd4f6d9-31f1-4b73-86ef-fa716f43361e",
           "width": 1280,
           "x": 0,
