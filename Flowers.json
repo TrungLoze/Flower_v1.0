@@ -17035,12 +17035,12 @@
         {
           "persistentUuid": "27410ce1-9e05-46f6-823f-3e4323cf0daa",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a59ae763-755a-48a2-abcd-05d24a37740e",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "0ea8fec6-ab18-4515-947a-69ae4ffd1d6f",
@@ -23908,7 +23908,6 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
-          "folded": true,
           "name": "Bọ Level5",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -23984,7 +23983,7 @@
                     "hoa_ngu_sac1",
                     "Animation",
                     "=",
-                    "\"gđ4 bị bọ \""
+                    "\"gd4 bị bọ \""
                   ]
                 },
                 {
@@ -24035,7 +24034,7 @@
                     "hoa_ngu_sac1",
                     "Animation",
                     "=",
-                    "\"gđ4 bị bọ \""
+                    "\"gd4 bị bọ \""
                   ]
                 },
                 {
@@ -56996,16 +56995,6 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Var_Level_Now",
-                    "!=",
-                    "5"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
@@ -57038,16 +57027,6 @@
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Var_Level_Now",
-                    "!=",
-                    "5"
-                  ]
-                },
                 {
                   "type": {
                     "value": "BooleanObjectVariable"
