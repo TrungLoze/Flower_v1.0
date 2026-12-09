@@ -7410,6 +7410,166 @@
         "name": "gd4 bị bọ19.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "mam_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thừa nước.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thừa nước.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thừa nước2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thừa nước2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thừa nước3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thừa nước3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thừa nước4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thừa nước4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thừa nước5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thừa nước5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_07.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_07.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_08.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_08.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_09.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_09.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "mam_010.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mam_010.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thiếu nc.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thiếu nc.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thiếu nc2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thiếu nc2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thiếu nc3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thiếu nc3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thiếu nc4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thiếu nc4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mầm thiếu nc5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "mầm thiếu nc5.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -13140,6 +13300,202 @@
                 {
                   "hasCustomCollisionMask": false,
                   "image": "6-10/hạt mầm ngũ sắc2",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mầm thừa nước",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 1,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thừa nước.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thừa nước2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thừa nước3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thừa nước4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thừa nước5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mầm thiếu nc",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 1,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thiếu nc.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thiếu nc2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thiếu nc3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thiếu nc4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": []
+                },
+                {
+                  "hasCustomCollisionMask": false,
+                  "image": "mầm thiếu nc5.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -32526,7 +32882,8 @@
         "zoomFactor": 0.6455105703311497,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
