@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -62,7 +62,7 @@
       "backgroundColor": 0,
       "backgroundFadeInDuration": 0.2,
       "backgroundImageResourceName": "Object/Background sence intro.png",
-      "gdevelopLogoStyle": "dark",
+      "gdevelopLogoStyle": "light",
       "logoAndProgressFadeInDuration": 0.2,
       "logoAndProgressLogoFadeInDelay": 0,
       "minDuration": 1.5,
@@ -71,7 +71,7 @@
       "progressBarMaxWidth": 200,
       "progressBarMinWidth": 40,
       "progressBarWidthPercent": 30,
-      "showGDevelopSplash": false,
+      "showGDevelopSplash": true,
       "showProgressBar": true
     },
     "watermark": {
@@ -6780,14 +6780,6 @@
         "userAdded": false
       },
       {
-        "file": "logo.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "logo.png",
-        "smoothed": true,
-        "userAdded": false
-      },
-      {
         "file": "lát cắt mới.png",
         "kind": "image",
         "metadata": "",
@@ -7696,6 +7688,198 @@
         "kind": "image",
         "metadata": "",
         "name": "mam_015.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "tắt.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "tắt.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/tắt5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "tắt2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nhỏ.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nhỏ.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nhỏ5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nhỏ.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "vừa.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "vừa.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vừa4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "vừa.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lớn.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lớn.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/lớn8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "lớn.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_suoi_0.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"lo_suoi_0.png\",\"extension\":\".png\"}",
+        "name": "lo_suoi_0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_suoi_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_suoi_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_suoi_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_suoi_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_suoi_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_suoi_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/tắt6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "tắt3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nhỏ6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nhỏ2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vừa5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "vừa2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/lớn9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "lớn2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_moi_0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_moi_0.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/tắt7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "tắt4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_moi_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_moi_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nhỏ7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nhỏ3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_moi_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_moi_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/vừa6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "vừa3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lo_moi_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lo_moi_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/lớn10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "lớn3.png",
         "smoothed": true,
         "userAdded": false
       }
@@ -11917,7 +12101,7 @@
       ],
       "animations": [
         {
-          "name": "tắt",
+          "name": "tắt",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -11927,7 +12111,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "tắt4",
+                  "image": "tắt4.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11943,20 +12127,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 0,
-                        "y": 0
+                        "x": 5,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 0
+                        "x": 221,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 300
+                        "x": 221,
+                        "y": 290
                       },
                       {
-                        "x": 0,
-                        "y": 300
+                        "x": 5,
+                        "y": 290
                       }
                     ]
                   ]
@@ -11976,7 +12160,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "nhỏ4",
+                  "image": "nhỏ3.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11992,20 +12176,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 0,
-                        "y": 0
+                        "x": 5,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 0
+                        "x": 221,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 300
+                        "x": 221,
+                        "y": 290
                       },
                       {
-                        "x": 0,
-                        "y": 300
+                        "x": 5,
+                        "y": 290
                       }
                     ]
                   ]
@@ -12025,7 +12209,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "vừa3",
+                  "image": "vừa3.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12041,20 +12225,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 0,
-                        "y": 0
+                        "x": 5,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 0
+                        "x": 221,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 300
+                        "x": 221,
+                        "y": 290
                       },
                       {
-                        "x": 0,
-                        "y": 300
+                        "x": 5,
+                        "y": 290
                       }
                     ]
                   ]
@@ -12074,7 +12258,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "lớn7",
+                  "image": "lớn3.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12090,20 +12274,20 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 0,
-                        "y": 0
+                        "x": 5,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 0
+                        "x": 221,
+                        "y": 16
                       },
                       {
-                        "x": 245,
-                        "y": 300
+                        "x": 221,
+                        "y": 290
                       },
                       {
-                        "x": 0,
-                        "y": 300
+                        "x": 5,
+                        "y": 290
                       }
                     ]
                   ]
@@ -17462,123 +17646,6 @@
         "lineHeight": 0,
         "color": "0;0;0"
       }
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "về_home",
-      "persistentUuid": "232aa1e1-6912-435e-b0df-88ba10bc9a78",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [
-        {
-          "name": "ButtonFSM",
-          "type": "ButtonStates::ButtonFSM",
-          "ShouldCheckHovering": true,
-          "State": "Idle",
-          "TouchId": 0,
-          "TouchIsInside": false,
-          "MouseIsInside": false,
-          "Index": 0
-        }
-      ],
-      "animations": [
-        {
-          "name": "khung2",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "metadata": "{\"pskl\":{}}",
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "khung3",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 310,
-                        "y": 0
-                      },
-                      {
-                        "x": 310,
-                        "y": 77
-                      },
-                      {
-                        "x": 0,
-                        "y": 77
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "assetStoreId": "",
-      "bold": false,
-      "italic": false,
-      "name": "về_home2",
-      "persistentUuid": "d5730561-a35f-4c14-bcc3-0565880d7188",
-      "smoothed": true,
-      "type": "TextObject::Text",
-      "underlined": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "string": "Home",
-      "font": "",
-      "textAlignment": "left",
-      "characterSize": 35,
-      "color": {
-        "b": 255,
-        "g": 255,
-        "r": 255
-      },
-      "content": {
-        "bold": false,
-        "isOutlineEnabled": true,
-        "isShadowEnabled": false,
-        "italic": false,
-        "outlineColor": "255;255;255",
-        "outlineThickness": 2,
-        "shadowAngle": 90,
-        "shadowBlurRadius": 2,
-        "shadowColor": "0;0;0",
-        "shadowDistance": 4,
-        "shadowOpacity": 127,
-        "smoothed": true,
-        "underlined": false,
-        "text": "Home",
-        "font": "",
-        "textAlignment": "left",
-        "verticalTextAlignment": "top",
-        "characterSize": 35,
-        "lineHeight": 0,
-        "color": "255;255;255"
-      }
     }
   ],
   "objectsFolderStructure": {
@@ -17684,9 +17751,6 @@
         "objectName": "text_tren"
       },
       {
-        "objectName": "về_home2"
-      },
-      {
         "objectName": "loi_thoai"
       },
       {
@@ -17694,9 +17758,6 @@
       },
       {
         "objectName": "khung_duoi"
-      },
-      {
-        "objectName": "về_home"
       },
       {
         "objectName": "lò"
@@ -24391,6 +24452,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -24648,15 +24710,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "ChangeTimeScale"
-                  },
-                  "parameters": [
-                    "",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "SetXY"
                   },
                   "parameters": [
@@ -24724,6 +24777,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "thắng",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -50696,6 +50750,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -90042,6 +90097,40 @@
       "eventsBasedObjects": []
     }
   ],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "ButtonStates"
+          },
+          {
+            "itemName": "PanelSpriteSlider"
+          },
+          {
+            "itemName": "PanelSpriteContinuousBar"
+          },
+          {
+            "itemName": "PanelSpriteButton"
+          },
+          {
+            "itemName": "Flash"
+          },
+          {
+            "itemName": "DraggablePhysics"
+          },
+          {
+            "itemName": "AutoTyping"
+          }
+        ]
+      }
+    ]
+  },
   "externalLayouts": [
     {
       "associatedLayout": "Level6",
@@ -90551,34 +90640,16 @@
         },
         {
           "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 77,
+          "customSize": false,
+          "height": 0,
           "keepRatio": true,
           "layer": "",
           "name": "khung_duoi",
           "persistentUuid": "6d05eeca-256d-40c2-82d0-101f2ffb7649",
-          "width": 157,
-          "x": 717,
-          "y": 542,
+          "width": 0,
+          "x": 479,
+          "y": 546,
           "zOrder": 103,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 77,
-          "keepRatio": true,
-          "layer": "",
-          "name": "về_home",
-          "persistentUuid": "82984a50-f375-472b-b865-3f101a6a2d9e",
-          "width": 178,
-          "x": 354,
-          "y": 549,
-          "zOrder": 104,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -90599,8 +90670,7 @@
         "zoomFactor": 0.546875,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor",
-        "editorMode": "2d-editor"
+        "gameEditorMode": "instances-editor"
       }
     },
     {
