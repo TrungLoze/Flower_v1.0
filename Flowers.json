@@ -8058,6 +8058,46 @@
         "name": "g.webp",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "level 1-5/ngũ sắc.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 1-5/ngũ sắc.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/sổ hướng dương.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/sổ hướng dương.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa hồng.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa hồng.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 16-20/hải đường.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 16-20/hải đường.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/tắt5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "tắt5.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -12287,7 +12327,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "tắt4.png",
+                  "image": "tắt5.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13424,7 +13464,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "sổ tay level 1-4.png",
+                  "image": "level 1-5/ngũ sắc.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13473,7 +13513,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "sổ tay level 6-9.png",
+                  "image": "level 6-10/sổ hướng dương.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13522,7 +13562,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "sổ tay level 11-13",
+                  "image": "11-15/hoa hồng.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -13571,7 +13611,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "sổ tay level 16-20",
+                  "image": "level 16-20/hải đường.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -17654,7 +17694,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Phân : hữu cơ\nNước : thấp\nLò sưởi: Tắt",
+      "string": "Phân : hữu cơ \nNước : thấp\n",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17677,7 +17717,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Phân : hữu cơ\nNước : thấp\nLò sưởi: Tắt",
+        "text": "Phân : hữu cơ \nNước : thấp\n",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
