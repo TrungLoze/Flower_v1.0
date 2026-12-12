@@ -8186,6 +8186,22 @@
         "name": "chọnmanmoi.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "Object/win2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Object/win2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Object/win3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Object/win3.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -12142,6 +12158,55 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Object/win2",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Object/win3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 50,
+                        "y": 74
+                      },
+                      {
+                        "x": 1232,
+                        "y": 74
+                      },
+                      {
+                        "x": 1232,
+                        "y": 614
+                      },
+                      {
+                        "x": 50,
+                        "y": 614
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -13803,7 +13868,7 @@
           "name": "AutoTyping",
           "type": "AutoTyping::AutoTyping",
           "Text": "Text",
-          "Interval": 0.05,
+          "Interval": 0.075,
           "CharacterJustAdded": false,
           "FullText": "",
           "TypedText": ""
@@ -13812,7 +13877,7 @@
       "string": "Hạt giống nằm dưới đất cần môi trường tơi xốp, đủ ẩm và đủ ấm để phá vỡ vỏ bọc, chưa cần phân bón hay ánh sáng.",
       "font": "",
       "textAlignment": "left",
-      "characterSize": 15,
+      "characterSize": 20,
       "color": {
         "b": 0,
         "g": 0,
@@ -13836,7 +13901,7 @@
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
-        "characterSize": 15,
+        "characterSize": 20,
         "lineHeight": 0,
         "color": "0;0;0"
       }
@@ -17742,7 +17807,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: Thấp\n\n",
+      "string": "Nước: Trung bình\n\n",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17765,7 +17830,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: Thấp\n\n",
+        "text": "Nước: Trung bình\n\n",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -17786,7 +17851,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: Thấp\nĐèn : trung bình \n\nLò sưởi: Trung bình",
+      "string": "Nước: Thấp\nĐèn : trung bình \nLò sưởi: Trung bình",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17809,7 +17874,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: Thấp\nĐèn : trung bình \n\nLò sưởi: Trung bình",
+        "text": "Nước: Thấp\nĐèn : trung bình \nLò sưởi: Trung bình",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -17918,7 +17983,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Phân : vô cơ\nĐèn : trung bình \n\nLò sưởi: cao",
+      "string": "Phân : vô cơ\nĐèn : trung bình \nLò sưởi: cao",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17941,7 +18006,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Phân : vô cơ\nĐèn : trung bình \n\nLò sưởi: cao",
+        "text": "Phân : vô cơ\nĐèn : trung bình \nLò sưởi: cao",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -18271,7 +18336,7 @@
         {
           "persistentUuid": "f079fc5d-dd37-4376-9c13-d0d3c9fdebff",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
@@ -20218,7 +20283,7 @@
           "string": "Tạo điều kiện thích hợp để hạt \nhút nước, nứt vỏ và bắt đầu\nnảy mầm.",
           "font": "",
           "textAlignment": "left",
-          "characterSize": 20,
+          "characterSize": 23,
           "color": {
             "b": 0,
             "g": 0,
@@ -20242,7 +20307,7 @@
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
-            "characterSize": 20,
+            "characterSize": 23,
             "lineHeight": 0,
             "color": "0;0;0"
           }
@@ -20259,14 +20324,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Lưu ý: Hãy chăm sóc cây qua 7 giai đoạn để cây trưởng thành.",
+          "string": "Lưu ý: Hãy chăm sóc cây qua 5 giai đoạn để cây trưởng thành.\nMỗi màn chơi tương ứng với mỗi giai đoạn",
           "font": "",
-          "textAlignment": "left",
-          "characterSize": 20,
+          "textAlignment": "center",
+          "characterSize": 24,
           "color": {
-            "b": 0,
-            "g": 0,
-            "r": 0
+            "b": 27,
+            "g": 2,
+            "r": 208
           },
           "content": {
             "bold": false,
@@ -20282,13 +20347,13 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Lưu ý: Hãy chăm sóc cây qua 7 giai đoạn để cây trưởng thành.",
+            "text": "Lưu ý: Hãy chăm sóc cây qua 5 giai đoạn để cây trưởng thành.\nMỗi màn chơi tương ứng với mỗi giai đoạn",
             "font": "",
-            "textAlignment": "left",
+            "textAlignment": "center",
             "verticalTextAlignment": "top",
-            "characterSize": 20,
+            "characterSize": 24,
             "lineHeight": 0,
-            "color": "0;0;0"
+            "color": "208;2;27"
           }
         }
       ],
@@ -21960,8 +22025,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -22983,8 +23048,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -23005,8 +23070,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -23981,8 +24046,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -24003,8 +24068,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -24025,8 +24090,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "170",
                     ""
                   ]
                 },
@@ -24973,8 +25038,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -24995,8 +25060,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -25017,8 +25082,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "170",
                     ""
                   ]
                 },
@@ -25039,8 +25104,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "300",
                     ""
                   ]
                 },
@@ -26441,8 +26506,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -26463,8 +26528,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350\n",
+                    "410",
                     ""
                   ]
                 },
@@ -26485,8 +26550,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "170",
                     ""
                   ]
                 },
@@ -26507,8 +26572,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "300",
                     ""
                   ]
                 },
@@ -26529,8 +26594,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "900",
-                    "450",
+                    "735",
+                    "425",
                     ""
                   ]
                 },
@@ -27738,8 +27803,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -27761,7 +27826,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\""
+                    "\"Nước Thấp\nĐèn thấp\""
                   ]
                 }
               ]
@@ -29094,8 +29159,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -29116,8 +29181,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -29138,8 +29203,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -29161,7 +29226,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\""
+                    "\"Nước Thấp\nĐèn thấp\""
                   ]
                 },
                 {
@@ -30157,8 +30222,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -30179,8 +30244,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -30201,8 +30266,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "150",
                     ""
                   ]
                 },
@@ -31261,8 +31326,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -31283,8 +31348,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -31305,8 +31370,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "150",
                     ""
                   ]
                 },
@@ -31327,8 +31392,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "300",
                     ""
                   ]
                 },
@@ -32747,8 +32812,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -32769,8 +32834,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -32791,8 +32856,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "150",
                     ""
                   ]
                 },
@@ -32813,8 +32878,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "300",
                     ""
                   ]
                 },
@@ -32835,8 +32900,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "900",
-                    "450",
+                    "735",
+                    "420",
                     ""
                   ]
                 },
@@ -33853,8 +33918,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -34887,8 +34952,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -34909,8 +34974,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -34931,8 +34996,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -36373,8 +36438,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -36395,8 +36460,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -36417,8 +36482,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -36439,8 +36504,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "170",
                     ""
                   ]
                 },
@@ -37638,8 +37703,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -37660,8 +37725,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -37682,8 +37747,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "170",
                     ""
                   ]
                 },
@@ -37704,8 +37769,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "300",
                     ""
                   ]
                 },
@@ -38847,8 +38912,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "303",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -38869,8 +38934,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -38891,8 +38956,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "170",
                     ""
                   ]
                 },
@@ -38913,8 +38978,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "300",
                     ""
                   ]
                 },
@@ -38935,8 +39000,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "900",
-                    "450",
+                    "735",
+                    "420",
                     ""
                   ]
                 },
@@ -41317,8 +41382,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -42389,8 +42454,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -42411,8 +42476,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -44209,8 +44274,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -44231,8 +44296,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -44253,8 +44318,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "150",
                     ""
                   ]
                 },
@@ -45359,8 +45424,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -45381,8 +45446,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -45403,8 +45468,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "150",
                     ""
                   ]
                 },
@@ -45425,8 +45490,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "745",
+                    "280",
                     ""
                   ]
                 },
@@ -46557,8 +46622,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "414",
-                    "325",
+                    "350",
+                    "250",
                     ""
                   ]
                 },
@@ -46579,8 +46644,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "414",
-                    "450",
+                    "350",
+                    "410",
                     ""
                   ]
                 },
@@ -46601,8 +46666,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "900",
-                    "200",
+                    "735",
+                    "150",
                     ""
                   ]
                 },
@@ -46623,8 +46688,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "900",
-                    "350",
+                    "735",
+                    "280",
                     ""
                   ]
                 },
@@ -46645,8 +46710,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "900",
-                    "450",
+                    "735",
+                    "420",
                     ""
                   ]
                 },
@@ -51195,7 +51260,7 @@
                     "value": "Wait"
                   },
                   "parameters": [
-                    "8"
+                    "11"
                   ]
                 },
                 {
@@ -51280,7 +51345,7 @@
                         "value": "Wait"
                       },
                       "parameters": [
-                        "1"
+                        "3"
                       ]
                     },
                     {
@@ -51336,7 +51401,7 @@
                         "value": "Wait"
                       },
                       "parameters": [
-                        "3"
+                        "6"
                       ]
                     },
                     {
@@ -51525,6 +51590,7 @@
                   ]
                 },
                 {
+                  "disabled": true,
                   "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [],
                   "actions": [
@@ -51908,7 +51974,7 @@
                         "value": "Wait"
                       },
                       "parameters": [
-                        "3"
+                        "4"
                       ]
                     },
                     {
@@ -51944,6 +52010,14 @@
                     }
                   ],
                   "actions": [
+                    {
+                      "type": {
+                        "value": "Wait"
+                      },
+                      "parameters": [
+                        "5"
+                      ]
+                    },
                     {
                       "type": {
                         "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -52224,7 +52298,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "4"
+                            "6"
                           ]
                         },
                         {
@@ -52260,6 +52334,14 @@
                         }
                       ],
                       "actions": [
+                        {
+                          "type": {
+                            "value": "Wait"
+                          },
+                          "parameters": [
+                            "7"
+                          ]
+                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -52493,7 +52575,7 @@
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn cần tưới lượng nước phù hợp với từng giai đoạn của cây. Bình nước tưới được 4 lần\""
+                            "\"Bạn cần tưới lượng nước phù hợp với từng giai đoạn của cây. Bình nước tưới được tối đa 4 lần\""
                           ]
                         },
                         {
@@ -52501,7 +52583,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "6"
+                            "10"
                           ]
                         },
                         {
@@ -52537,6 +52619,14 @@
                         }
                       ],
                       "actions": [
+                        {
+                          "type": {
+                            "value": "Wait"
+                          },
+                          "parameters": [
+                            "11"
+                          ]
+                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -52849,7 +52939,7 @@
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn cần bật mức đèn phù hợp với từng giai đoạn của cây.Đèn có 3 mức\""
+                            "\"Bạn cần bật mức đèn phù hợp với từng giai đoạn của cây.Đèn có 3 mức Thấp, Trung bình, Cao\""
                           ]
                         },
                         {
@@ -52857,7 +52947,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "5"
+                            "8"
                           ]
                         },
                         {
@@ -52893,6 +52983,14 @@
                         }
                       ],
                       "actions": [
+                        {
+                          "type": {
+                            "value": "Wait"
+                          },
+                          "parameters": [
+                            "11.5"
+                          ]
+                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -53145,7 +53243,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "1"
+                            "4"
                           ]
                         },
                         {
@@ -53193,7 +53291,7 @@
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn cần bật mức lò phù hợp với từng giai đoạn của cây. Lò có 3 mức\""
+                            "\"Bạn cần bật mức lò phù hợp với từng giai đoạn của cây. Lò có 3 mức Thấp, Trung bình, Cao\""
                           ]
                         },
                         {
@@ -53201,7 +53299,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "4"
+                            "9"
                           ]
                         },
                         {
@@ -53237,6 +53335,14 @@
                         }
                       ],
                       "actions": [
+                        {
+                          "type": {
+                            "value": "Wait"
+                          },
+                          "parameters": [
+                            "13"
+                          ]
+                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -53452,7 +53558,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "1"
+                            "3"
                           ]
                         },
                         {
@@ -53508,7 +53614,7 @@
                             "value": "Wait"
                           },
                           "parameters": [
-                            "8"
+                            "12"
                           ]
                         },
                         {
@@ -53544,6 +53650,14 @@
                         }
                       ],
                       "actions": [
+                        {
+                          "type": {
+                            "value": "Wait"
+                          },
+                          "parameters": [
+                            "15"
+                          ]
+                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -90181,10 +90295,15 @@
           "name": "bang_thong_bao",
           "persistentUuid": "52f01e3b-d89c-4c70-9c00-e4ff00765730",
           "width": 0,
-          "x": 117,
-          "y": 72,
+          "x": 1,
+          "y": 1,
           "zOrder": 100,
-          "numberProperties": [],
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 1
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         },
@@ -90198,7 +90317,7 @@
           "persistentUuid": "4e4ce8a6-04f1-4369-bdbd-71d2622310e0",
           "width": 0,
           "x": 392,
-          "y": 114,
+          "y": 56,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -90214,7 +90333,7 @@
           "persistentUuid": "f9994fc6-1a6d-418a-89dd-8c4d30d8055d",
           "width": 0,
           "x": 496,
-          "y": 562,
+          "y": 587,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -90230,7 +90349,7 @@
           "persistentUuid": "eeb97e8c-af64-4d3b-bc93-3fd9d27cb543",
           "width": 0,
           "x": 388,
-          "y": 187,
+          "y": 138,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -90246,7 +90365,7 @@
           "persistentUuid": "06752458-196d-467c-acb4-74174612c854",
           "width": 0,
           "x": 418,
-          "y": 126,
+          "y": 67,
           "zOrder": 102,
           "numberProperties": [],
           "stringProperties": [],
@@ -90262,7 +90381,7 @@
           "persistentUuid": "b60ca9df-83eb-4558-a46b-b5110506bf0b",
           "width": 0,
           "x": 556,
-          "y": 569,
+          "y": 594,
           "zOrder": 102,
           "numberProperties": [],
           "stringProperties": [],
@@ -90270,14 +90389,15 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 100,
           "keepRatio": true,
           "layer": "",
           "name": "khung_lv",
           "persistentUuid": "c2487799-15c4-4913-a1a2-84c403989858",
-          "width": 0,
-          "x": 287,
+          "width": 433,
+          "x": 192,
           "y": 230,
           "zOrder": 103,
           "numberProperties": [],
@@ -90286,14 +90406,15 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 46,
           "keepRatio": true,
           "layer": "",
           "name": "khung_lv_text",
           "persistentUuid": "b85465d6-af00-42d7-b653-92852738b82d",
-          "width": 0,
-          "x": 331,
+          "width": 359,
+          "x": 227,
           "y": 253,
           "zOrder": 104,
           "numberProperties": [],
@@ -90309,7 +90430,7 @@
           "name": "hat_giong",
           "persistentUuid": "3de726c1-c5f1-4fd3-bea5-aa1691fdc045",
           "width": 0,
-          "x": 409,
+          "x": 354,
           "y": 323,
           "zOrder": 105,
           "numberProperties": [],
@@ -90318,14 +90439,15 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 100,
           "keepRatio": true,
           "layer": "",
           "name": "khung_lv",
           "persistentUuid": "1bb71b70-fce4-49bc-a4ad-f5a2f0187854",
-          "width": 0,
-          "x": 659,
+          "width": 431,
+          "x": 641,
           "y": 226,
           "zOrder": 106,
           "numberProperties": [],
@@ -90334,15 +90456,16 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 23,
           "keepRatio": true,
           "layer": "",
           "name": "MUC_TIEU",
           "persistentUuid": "73afcb6e-624b-44fd-a699-5a9b6d09abdf",
-          "width": 0,
-          "x": 776,
-          "y": 262,
+          "width": 119,
+          "x": 809,
+          "y": 261,
           "zOrder": 107,
           "numberProperties": [],
           "stringProperties": [],
@@ -90373,8 +90496,8 @@
           "name": "note",
           "persistentUuid": "e51be648-1abb-49cf-b863-651f775e24f2",
           "width": 0,
-          "x": 366,
-          "y": 493,
+          "x": 296,
+          "y": 505,
           "zOrder": 109,
           "numberProperties": [],
           "stringProperties": [],
@@ -90393,7 +90516,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5843784410740926,
+        "zoomFactor": 0.7130377630690395,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
