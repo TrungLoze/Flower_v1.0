@@ -8098,6 +8098,62 @@
         "name": "tắt5.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "chọn level.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chọn level.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BackGroud2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "BackGroud.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/chọn màn.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sounds/chọn màn.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/chọn màn.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "sounds/chọn màn.png.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/chọn màn.png2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "sounds/chọn màn.png2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/chọn màn.png3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "sounds/chọn màn.png3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/chọn màn.png4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "sounds/chọn màn.png4.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -18941,7 +18997,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Object/backchonman.png",
+                      "image": "BackGroud.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -18957,20 +19013,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 200,
+                            "y": 33
                           },
                           {
-                            "x": 2752,
-                            "y": 0
+                            "x": 1148,
+                            "y": 33
                           },
                           {
-                            "x": 2752,
-                            "y": 1536
+                            "x": 1148,
+                            "y": 639
                           },
                           {
-                            "x": 0,
-                            "y": 1536
+                            "x": 200,
+                            "y": 639
                           }
                         ]
                       ]
@@ -82432,7 +82488,7 @@
                   "name": "Idle",
                   "persistentUuid": "02619e5c-ea6e-467e-829a-ea0f0b67c6db",
                   "rightMargin": 3,
-                  "texture": "Pixel-Art Garden Level Slot.png3",
+                  "texture": "sounds/chọn màn.png2.png",
                   "tiled": false,
                   "topMargin": 3,
                   "type": "PanelSpriteObject::PanelSprite",
@@ -82473,7 +82529,7 @@
                   "name": "Hovered",
                   "persistentUuid": "59320561-3d48-4aeb-b269-d8180f5c4739",
                   "rightMargin": 3,
-                  "texture": "Pixel-Art Garden Level Slot.png3",
+                  "texture": "sounds/chọn màn.png3.png",
                   "tiled": false,
                   "topMargin": 3,
                   "type": "PanelSpriteObject::PanelSprite",
@@ -82505,7 +82561,7 @@
                   "name": "Pressed",
                   "persistentUuid": "89aadcc0-ed40-4b1c-b2ba-3a9bec7a1400",
                   "rightMargin": 3,
-                  "texture": "Pixel-Art Garden Level Slot.png3",
+                  "texture": "sounds/chọn màn.png4.png",
                   "tiled": false,
                   "topMargin": 3,
                   "type": "PanelSpriteObject::PanelSprite",
