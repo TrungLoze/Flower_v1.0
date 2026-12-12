@@ -18341,97 +18341,97 @@
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "7bccc541-3ab9-4792-9143-f2cea86aa4dd",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "611ff565-8fb3-4408-8fba-76e129a09294",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "27410ce1-9e05-46f6-823f-3e4323cf0daa",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a59ae763-755a-48a2-abcd-05d24a37740e",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "0ea8fec6-ab18-4515-947a-69ae4ffd1d6f",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "6018dbab-1c20-4053-a960-d5451f8bbfa4",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "e9c3bf7c-5417-4c1f-a556-3020b792329b",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "4a538006-0eef-479c-9807-d6b898358a73",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "9e75fb2b-99b6-4ae8-bdc8-9e1ebf2c97dc",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "2457fa33-6044-48d4-a384-733d961cc654",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "f50e8fd8-31de-4037-bbae-5c2db01ff259",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "cebcb469-5d40-40c6-9704-3273a9ea4561",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a8632730-5ab9-4a52-b1fc-1e71966c7ffa",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "9e924d80-21ce-4544-98e5-d533975955e6",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "158cd161-f29a-4896-9ffb-ae2a09a64552",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "4662e672-287d-4d10-8f1f-b6c1238bdf85",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a6634502-b0ce-4e92-aa3c-2675c74016f3",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "2974d4dd-bfc0-4fcd-b6fb-4d10b09f13f7",
           "type": "number",
-          "value": 0
+          "value": 1
         }
       ]
     },
@@ -27506,7 +27506,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -28311,7 +28311,7 @@
                   },
                   "parameters": [
                     "chau",
-                    "chau_phu",
+                    "binh_nc",
                     "",
                     "",
                     ""
@@ -29752,7 +29752,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.7602679990902657,
+        "zoomFactor": 0.8772322399622103,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -29856,7 +29856,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -30070,7 +30070,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -30311,7 +30310,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước thấp\nĐèn trung bình \nPhân vô cơ \nTắt sưởi \""
+                    "\"Nước Trung bình\nĐèn trung bình \nPhân vô cơ\""
                   ]
                 }
               ]
@@ -30939,7 +30938,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -31042,7 +31041,7 @@
               "parameters": [
                 "Var_Win_Den",
                 "=",
-                "3"
+                "2"
               ]
             },
             {
@@ -31052,7 +31051,7 @@
               "parameters": [
                 "Var_Win_Lo",
                 "=",
-                "2"
+                "0"
               ]
             },
             {
@@ -31174,7 +31173,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -31437,7 +31435,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước thấp\nĐèn trung bình \nPhân vô cơ \nTắt sưởi \""
+                    "\"Nước Trung bình\nĐèn trung bình \nPhân vô cơ\""
                   ]
                 },
                 {
@@ -31937,7 +31935,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Cây cũ",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -31975,7 +31972,7 @@
                   },
                   "parameters": [
                     "chau",
-                    "chau_phu",
+                    "binh_nc",
                     "",
                     "",
                     ""
@@ -32439,7 +32436,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -33598,7 +33595,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -35900,7 +35897,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.3841198046306868,
+        "zoomFactor": 0.8416428125373125,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -41103,6 +41100,13 @@
           "include": {
             "includeConfig": 0
           },
+          "target": "on/off lò"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
           "target": "Bọ"
         },
         {
@@ -41230,7 +41234,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -41405,7 +41408,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn tắt \nLò thấp\""
+                    "\"Nước trung bình \nĐèn thấp \nLò thấp\""
                   ]
                 }
               ]
@@ -42302,7 +42305,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -42499,7 +42501,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn tắt \nLò thấp\""
+                    "\"Nước trung bình \nĐèn thấp\nLò thấp\""
                   ]
                 },
                 {
@@ -44122,7 +44124,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -44341,7 +44342,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn tắt \nLò thấp\""
+                    "\"Nước trung bình \nĐèn thấp\nLò thấp\""
                   ]
                 },
                 {
@@ -44363,7 +44364,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò tắt\""
+                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò cao\""
                   ]
                 }
               ]
@@ -45083,6 +45084,13 @@
           "target": "Bọ"
         },
         {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Cành tăm"
+        },
+        {
           "type": "BuiltinCommonInstructions::Comment",
           "color": {
             "b": 109,
@@ -45114,7 +45122,7 @@
               "parameters": [
                 "Var_Win_Nuoc",
                 "=",
-                "3"
+                "2"
               ]
             },
             {
@@ -45260,13 +45268,6 @@
               ]
             }
           ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Link",
-          "include": {
-            "includeConfig": 0
-          },
-          "target": "Cành tăm"
         },
         {
           "colorB": 228,
@@ -45513,7 +45514,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn tắt \nLò thấp\""
+                    "\"Nước trung bình \nĐèn thấp \nLò thấp\""
                   ]
                 },
                 {
@@ -45535,7 +45536,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò tắt\""
+                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò cao\""
                   ]
                 },
                 {
@@ -45546,7 +45547,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân vi sinh \nNước trung bình\nĐèn trung bình \nLò tắt\""
+                    "\"Phân vi sinh \nNước trung bình\nĐèn trung bình\""
                   ]
                 }
               ]
@@ -46306,7 +46307,7 @@
               "parameters": [
                 "Var_Win_Nuoc",
                 "=",
-                "4"
+                "2"
               ]
             },
             {
@@ -46470,7 +46471,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -46755,7 +46755,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò tắt\""
+                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò cao\""
                   ]
                 },
                 {
@@ -46766,7 +46766,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân vi sinh \nNước trung bình\nĐèn trung bình \nLò tắt\""
+                    "\"Phân vi sinh \nNước trung bình\nĐèn trung bình\""
                   ]
                 },
                 {
@@ -46777,7 +46777,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Phân vô cơ + vi sinh \nNước trung bình\nĐèn thấp \nLò tắt\""
+                    "\"Phân vô cơ + vi sinh \nNước trung bình\nĐèn thấp\""
                   ]
                 }
               ]
@@ -47420,7 +47420,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Create Level",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -50248,6 +50247,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -50993,64 +50993,12 @@
                 },
                 {
                   "type": {
-                    "value": "BuiltinCommonInstructions::Or"
+                    "value": "BooleanVariable"
                   },
-                  "parameters": [],
-                  "subInstructions": [
-                    {
-                      "type": {
-                        "value": "BooleanVariable"
-                      },
-                      "parameters": [
-                        "Var_hat_giong",
-                        "True",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "hoa_hong",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "hoa_ngu_sac1",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "hoa_hai_duong",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SceneInstancesCount"
-                      },
-                      "parameters": [
-                        "",
-                        "hoa_huong_duong",
-                        ">",
-                        "0"
-                      ]
-                    }
+                  "parameters": [
+                    "Var_hat_giong",
+                    "True",
+                    ""
                   ]
                 },
                 {
@@ -58737,6 +58685,7 @@
               ]
             },
             {
+              "disabled": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
