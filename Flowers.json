@@ -17662,7 +17662,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: Trung bình\n\n",
+      "string": "Nước: Thấp\n\n",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17685,7 +17685,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: Trung bình\n\n",
+        "text": "Nước: Thấp\n\n",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -17706,7 +17706,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: Thấp\nĐèn : trung bình \nLò sưởi: Trung bình",
+      "string": "Nước: Thấp\nĐèn : trung bình \n\nLò sưởi: Trung bình",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17729,7 +17729,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: Thấp\nĐèn : trung bình \nLò sưởi: Trung bình",
+        "text": "Nước: Thấp\nĐèn : trung bình \n\nLò sưởi: Trung bình",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -17838,7 +17838,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Phân : vô cơ\nĐèn : trung bình \nLò sưởi: cao",
+      "string": "Phân : vô cơ\nĐèn : trung bình \n\nLò sưởi: cao",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17861,7 +17861,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Phân : vô cơ\nĐèn : trung bình \nLò sưởi: cao",
+        "text": "Phân : vô cơ\nĐèn : trung bình \n\nLò sưởi: cao",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -18116,6 +18116,57 @@
         },
         {
           "name": "vo_co"
+        },
+        {
+          "name": "La_heo"
+        },
+        {
+          "name": "La_heo2"
+        },
+        {
+          "name": "La_heo3"
+        },
+        {
+          "name": "La_heo4"
+        },
+        {
+          "name": "ngon_bi_cat"
+        },
+        {
+          "name": "canh_tam_yeu"
+        },
+        {
+          "name": "canh_vuon"
+        },
+        {
+          "name": "La_dom_den"
+        },
+        {
+          "name": "La_dom_den2"
+        },
+        {
+          "name": "La_dom_den3"
+        },
+        {
+          "name": "La_dom_den4"
+        },
+        {
+          "name": "nach_la3"
+        },
+        {
+          "name": "nach_la"
+        },
+        {
+          "name": "Canh_tam"
+        },
+        {
+          "name": "nach_la2"
+        },
+        {
+          "name": "Canh_heo"
+        },
+        {
+          "name": "Canh_heo2"
         }
       ]
     }
@@ -18432,7 +18483,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.8700232859857299,
+        "zoomFactor": 0.961036869371473,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -18453,22 +18504,27 @@
           "x": 1280,
           "y": 0,
           "zOrder": 1,
-          "numberProperties": [],
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 1
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
-          "depth": 89,
-          "height": 70,
+          "depth": 123,
+          "height": 96,
           "keepRatio": true,
           "layer": "",
           "name": "LevelButton",
           "persistentUuid": "fb41eedf-41ef-4a53-8b2d-2c714ee3e2d5",
-          "width": 70,
-          "x": 1881,
-          "y": 465,
+          "width": 96,
+          "x": 1862,
+          "y": 330,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18490,8 +18546,8 @@
           "name": "LevelButton",
           "persistentUuid": "e57d94f8-c22a-40a3-8f11-78efbfa0f297",
           "width": 64,
-          "x": 1891,
-          "y": 163,
+          "x": 1680,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18513,8 +18569,8 @@
           "name": "LevelButton",
           "persistentUuid": "1cb4168a-8473-4bc9-ab84-b52aa555ef82",
           "width": 64,
-          "x": 1811,
-          "y": 163,
+          "x": 1612,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18536,8 +18592,8 @@
           "name": "LevelButton",
           "persistentUuid": "d2556bfb-75c6-422f-bf24-c2174744ceaf",
           "width": 64,
-          "x": 1971,
-          "y": 163,
+          "x": 1747,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18559,8 +18615,8 @@
           "name": "LevelButton",
           "persistentUuid": "ca4ad392-fc45-41a5-b0fd-6d689fa82a41",
           "width": 64,
-          "x": 1811,
-          "y": 233,
+          "x": 1612,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18582,8 +18638,8 @@
           "name": "LevelButton",
           "persistentUuid": "793e81a1-e710-4f6d-a7cc-04d32f2759c1",
           "width": 64,
-          "x": 1891,
-          "y": 233,
+          "x": 1680,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18605,8 +18661,8 @@
           "name": "LevelButton",
           "persistentUuid": "4ad44c7c-9391-48bc-b712-16fac33c4c25",
           "width": 64,
-          "x": 1731,
-          "y": 233,
+          "x": 1545,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18628,8 +18684,8 @@
           "name": "LevelButton",
           "persistentUuid": "d3a801a1-54c7-4df1-a2c9-102e16d76581",
           "width": 64,
-          "x": 2051,
-          "y": 163,
+          "x": 1815,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18651,8 +18707,8 @@
           "name": "LevelButton",
           "persistentUuid": "1f077186-1886-4865-a906-82e395e012e5",
           "width": 64,
-          "x": 1731,
-          "y": 163,
+          "x": 1545,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18674,8 +18730,8 @@
           "name": "LevelButton",
           "persistentUuid": "a0f82a75-8c9a-4a8e-a9a8-004f76762cf6",
           "width": 64,
-          "x": 2051,
-          "y": 233,
+          "x": 1815,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18697,8 +18753,8 @@
           "name": "LevelButton",
           "persistentUuid": "dcb3e8de-92f4-466c-bec7-ed7666bbabbc",
           "width": 64,
-          "x": 1971,
-          "y": 233,
+          "x": 1747,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18720,8 +18776,8 @@
           "name": "LevelButton",
           "persistentUuid": "3970045e-27a9-48db-9eba-0cc6e8e7ff8a",
           "width": 64,
-          "x": 1731,
-          "y": 303,
+          "x": 1945,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18743,8 +18799,8 @@
           "name": "LevelButton",
           "persistentUuid": "74461973-084f-4af1-9e55-4dc7d5508182",
           "width": 64,
-          "x": 1811,
-          "y": 303,
+          "x": 2012,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18766,8 +18822,8 @@
           "name": "LevelButton",
           "persistentUuid": "9c4f88de-b37f-4aaf-bf17-782e562f16e2",
           "width": 64,
-          "x": 1891,
-          "y": 303,
+          "x": 2080,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18789,8 +18845,8 @@
           "name": "LevelButton",
           "persistentUuid": "afdcd443-5b4b-4a06-8cfe-aa5bda6ede9f",
           "width": 64,
-          "x": 1971,
-          "y": 303,
+          "x": 2147,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18812,8 +18868,8 @@
           "name": "LevelButton",
           "persistentUuid": "f38ebfca-5991-4362-a6b5-9f536b9afd6c",
           "width": 64,
-          "x": 2051,
-          "y": 303,
+          "x": 2215,
+          "y": 270,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18835,8 +18891,8 @@
           "name": "LevelButton",
           "persistentUuid": "bca896a6-2be6-42e4-9c67-1e72fbeb07ef",
           "width": 64,
-          "x": 1730,
-          "y": 376,
+          "x": 1945,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18858,8 +18914,8 @@
           "name": "LevelButton",
           "persistentUuid": "d869faa1-2b67-4d21-896a-483164157d01",
           "width": 64,
-          "x": 1810,
-          "y": 376,
+          "x": 2012,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18881,8 +18937,8 @@
           "name": "LevelButton",
           "persistentUuid": "c5ca78aa-be3b-4f59-a4db-c8d75bdf0e2f",
           "width": 64,
-          "x": 1890,
-          "y": 376,
+          "x": 2080,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18904,8 +18960,8 @@
           "name": "LevelButton",
           "persistentUuid": "38924521-576f-419c-b93a-440c65aa2e3a",
           "width": 64,
-          "x": 1970,
-          "y": 376,
+          "x": 2147,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18927,8 +18983,8 @@
           "name": "LevelButton",
           "persistentUuid": "1568a4d1-2769-43ce-b2af-a24018994a7d",
           "width": 64,
-          "x": 2050,
-          "y": 376,
+          "x": 2215,
+          "y": 430,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -18970,6 +19026,27 @@
           "y": 23,
           "zOrder": 5,
           "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 720,
+          "layer": "",
+          "name": "Back_intro",
+          "persistentUuid": "1fef00c5-9afe-407e-8088-cba60da3a86b",
+          "width": 1280,
+          "x": 1280,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 1
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         }
@@ -19080,6 +19157,54 @@
                     {
                       "hasCustomCollisionMask": true,
                       "image": "Object/Background sence intro.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1672,
+                            "y": 0
+                          },
+                          {
+                            "x": 1672,
+                            "y": 941
+                          },
+                          {
+                            "x": 0,
+                            "y": 941
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Object/backchonman.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -21246,7 +21371,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5653158055126322,
+        "zoomFactor": 0.7370816317994044,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -21707,8 +21832,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -22730,8 +22855,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -22752,8 +22877,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -23728,8 +23853,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -23750,8 +23875,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -23772,8 +23897,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -24568,6 +24693,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -24719,8 +24845,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -24741,8 +24867,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -24763,8 +24889,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -24785,8 +24911,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -26187,8 +26313,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -26209,8 +26335,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350\n",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -26231,8 +26357,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -26253,8 +26379,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -26275,8 +26401,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "735",
-                    "425",
+                    "900",
+                    "450",
                     ""
                   ]
                 },
@@ -27484,8 +27610,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -27507,7 +27633,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước Thấp\""
                   ]
                 }
               ]
@@ -28688,6 +28814,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -28839,8 +28966,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -28861,8 +28988,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -28883,8 +29010,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -28906,7 +29033,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước Thấp\""
                   ]
                 },
                 {
@@ -29750,6 +29877,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -29901,8 +30029,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -29923,8 +30051,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -29945,8 +30073,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "150",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -30853,6 +30981,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -31004,8 +31133,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -31026,8 +31155,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -31048,8 +31177,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "150",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -31070,8 +31199,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -32338,6 +32467,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -32489,8 +32619,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -32511,8 +32641,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -32533,8 +32663,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "150",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -32555,8 +32685,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -32577,8 +32707,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "735",
-                    "420",
+                    "900",
+                    "450",
                     ""
                   ]
                 },
@@ -33443,6 +33573,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -33594,8 +33725,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -34476,6 +34607,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -34627,8 +34759,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -34649,8 +34781,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -34671,8 +34803,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -35961,6 +36093,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -36112,8 +36245,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -36134,8 +36267,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -36156,8 +36289,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -36178,8 +36311,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -37225,6 +37358,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -37376,8 +37510,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -37398,8 +37532,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -37420,8 +37554,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -37442,8 +37576,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -38089,7 +38223,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.0615714305219994,
+        "zoomFactor": 1.2121641972173687,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -38433,6 +38567,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -38584,8 +38719,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "303",
                     ""
                   ]
                 },
@@ -38606,8 +38741,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -38628,8 +38763,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -38650,8 +38785,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -38672,8 +38807,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "735",
-                    "420",
+                    "900",
+                    "450",
                     ""
                   ]
                 },
@@ -40902,6 +41037,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -41053,8 +41189,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -41973,6 +42109,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -42124,8 +42261,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -42146,8 +42283,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -43792,6 +43929,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -43943,8 +44081,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -43965,8 +44103,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -43987,8 +44125,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "150",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -45093,8 +45231,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -45115,8 +45253,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -45137,8 +45275,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "150",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -45159,8 +45297,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "745",
-                    "280",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -46139,6 +46277,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -46290,8 +46429,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "414",
+                    "325",
                     ""
                   ]
                 },
@@ -46312,8 +46451,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "414",
+                    "450",
                     ""
                   ]
                 },
@@ -46334,8 +46473,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "150",
+                    "900",
+                    "200",
                     ""
                   ]
                 },
@@ -46356,8 +46495,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "280",
+                    "900",
+                    "350",
                     ""
                   ]
                 },
@@ -46378,8 +46517,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "735",
-                    "420",
+                    "900",
+                    "450",
                     ""
                   ]
                 },
@@ -56692,7 +56831,7 @@
                     "",
                     "\"Canh_level4\"",
                     ">=",
-                    "10"
+                    "20"
                   ]
                 },
                 {
@@ -82601,7 +82740,7 @@
                     "opacity": 255,
                     "scale": 1,
                     "fontSize": 20,
-                    "tint": "255;255;255",
+                    "tint": "0;0;0",
                     "bitmapFontResourceName": "assets\\8BitOperatorPlus8Regular_Edited.fnt",
                     "textureAtlasResourceName": "assets\\8BitOperatorPlus8Regular_Edited.png",
                     "align": "center",
@@ -82714,7 +82853,7 @@
                   "name": "BitmapLabel",
                   "persistentUuid": "c3c3200d-dec4-4ac4-9dc5-4715d8989830",
                   "width": 128,
-                  "x": 5,
+                  "x": 10,
                   "y": 26,
                   "zOrder": 2,
                   "numberProperties": [],
