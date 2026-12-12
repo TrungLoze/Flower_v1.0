@@ -12085,7 +12085,7 @@
       "behaviors": [],
       "string": "HOÀN THÀNH HƯỚNG DẪN",
       "font": "",
-      "textAlignment": "left",
+      "textAlignment": "center",
       "characterSize": 35,
       "color": {
         "b": 255,
@@ -12108,7 +12108,7 @@
         "underlined": false,
         "text": "HOÀN THÀNH HƯỚNG DẪN",
         "font": "",
-        "textAlignment": "left",
+        "textAlignment": "center",
         "verticalTextAlignment": "top",
         "characterSize": 35,
         "lineHeight": 0,
@@ -12129,7 +12129,7 @@
       "behaviors": [],
       "string": "Bạn đã sẵn sàng hành trình gieo trồng!",
       "font": "",
-      "textAlignment": "left",
+      "textAlignment": "center",
       "characterSize": 30,
       "color": {
         "b": 0,
@@ -12152,7 +12152,7 @@
         "underlined": false,
         "text": "Bạn đã sẵn sàng hành trình gieo trồng!",
         "font": "",
-        "textAlignment": "left",
+        "textAlignment": "center",
         "verticalTextAlignment": "top",
         "characterSize": 30,
         "lineHeight": 0,
@@ -12184,7 +12184,7 @@
       ],
       "string": "BẮT ĐẦU",
       "font": "",
-      "textAlignment": "left",
+      "textAlignment": "center",
       "characterSize": 45,
       "color": {
         "b": 255,
@@ -12207,7 +12207,7 @@
         "underlined": false,
         "text": "BẮT ĐẦU",
         "font": "",
-        "textAlignment": "left",
+        "textAlignment": "center",
         "verticalTextAlignment": "top",
         "characterSize": 45,
         "lineHeight": 0,
@@ -13673,7 +13673,7 @@
           "TypedText": ""
         }
       ],
-      "string": "Hạt giống nằm dưới đất cần môi trường tơi xốp, đủ ẩm và \nđủ ấm để phá vỡ vỏ bọc, chưa cần phân bón hay ánh sáng.",
+      "string": "Hạt giống nằm dưới đất cần môi trường tơi xốp, đủ ẩm và đủ ấm để phá vỡ vỏ bọc, chưa cần phân bón hay ánh sáng.",
       "font": "",
       "textAlignment": "left",
       "characterSize": 15,
@@ -13696,7 +13696,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Hạt giống nằm dưới đất cần môi trường tơi xốp, đủ ẩm và \nđủ ấm để phá vỡ vỏ bọc, chưa cần phân bón hay ánh sáng.",
+        "text": "Hạt giống nằm dưới đất cần môi trường tơi xốp, đủ ẩm và đủ ấm để phá vỡ vỏ bọc, chưa cần phân bón hay ánh sáng.",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -18084,7 +18084,7 @@
         {
           "persistentUuid": "f079fc5d-dd37-4376-9c13-d0d3c9fdebff",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
@@ -18094,12 +18094,12 @@
         {
           "persistentUuid": "7bccc541-3ab9-4792-9143-f2cea86aa4dd",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "611ff565-8fb3-4408-8fba-76e129a09294",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "27410ce1-9e05-46f6-823f-3e4323cf0daa",
@@ -18149,7 +18149,7 @@
         {
           "persistentUuid": "cebcb469-5d40-40c6-9704-3273a9ea4561",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "a8632730-5ab9-4a52-b1fc-1e71966c7ffa",
@@ -18344,6 +18344,12 @@
       "persistentUuid": "d1d19c41-972e-44e8-8906-ca0918e01ef1",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "Var_Volume",
+      "persistentUuid": "270209a1-764b-4f17-9119-57e77d814bfc",
+      "type": "number",
+      "value": 100
     }
   ],
   "layouts": [
@@ -18370,7 +18376,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5290357402156843,
+        "zoomFactor": 0.8700232859857299,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -18388,8 +18394,8 @@
           "name": "BackGroud",
           "persistentUuid": "fad2c68d-cc71-46a6-aea7-2c7538b9950a",
           "width": 1280,
-          "x": 1282,
-          "y": 3,
+          "x": 1280,
+          "y": 0,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -18905,7 +18911,7 @@
           "persistentUuid": "cad934fe-d98b-45b2-af1e-3c4e7e8e712e",
           "width": 0,
           "x": 1305,
-          "y": 29,
+          "y": 23,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
@@ -20043,7 +20049,7 @@
                     "Text_Level",
                     "Text",
                     "=",
-                    "\"Level: \" + Var_Level_Now"
+                    "\"Màn: \" + Var_Level_Now"
                   ]
                 },
                 {
@@ -21260,13 +21266,6 @@
           "target": "Core Game"
         },
         {
-          "type": "BuiltinCommonInstructions::Link",
-          "include": {
-            "includeConfig": 0
-          },
-          "target": "on/off đèn"
-        },
-        {
           "type": "BuiltinCommonInstructions::Comment",
           "color": {
             "b": 109,
@@ -21895,24 +21894,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -21928,28 +21932,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -21957,28 +21939,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -22980,24 +22940,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -23013,28 +22978,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -23042,28 +22985,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -24037,24 +23958,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -24070,28 +23996,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -24099,28 +24003,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -25255,24 +25137,29 @@
                     },
                     {
                       "type": {
-                        "value": "Create"
+                        "value": "Wait"
                       },
                       "parameters": [
-                        "",
-                        "nut_bam_",
-                        "539",
-                        "555",
-                        ""
+                        "0.05"
                       ]
                     },
                     {
                       "type": {
-                        "value": "SetZOrder"
+                        "value": "TextObject::SetWrapping"
                       },
                       "parameters": [
-                        "nut_bam_",
+                        "loi_thoai",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::WrappingWidth"
+                      },
+                      "parameters": [
+                        "loi_thoai",
                         "=",
-                        "103"
+                        "600"
                       ]
                     },
                     {
@@ -25288,28 +25175,6 @@
                     },
                     {
                       "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "text_tren",
-                        "500",
-                        "125",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "text_tren",
-                        "=",
-                        "103"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                       },
                       "parameters": [
@@ -25317,28 +25182,6 @@
                         "Text",
                         "=",
                         "\"Chiến thắng\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "loi_thoai",
-                        "388",
-                        "187",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "loi_thoai",
-                        "=",
-                        "103"
                       ]
                     },
                     {
@@ -26069,24 +25912,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -26102,28 +25950,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -26131,28 +25957,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -26962,24 +26766,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -26995,28 +26804,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -27024,28 +26811,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -27919,24 +27684,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -27952,28 +27722,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -27981,28 +27729,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -28105,24 +27831,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -28138,28 +27869,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -28167,28 +27876,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -29406,24 +29093,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -29439,28 +29131,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -29468,28 +29138,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -30527,24 +30175,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -30560,28 +30213,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -30589,28 +30220,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -31734,24 +31343,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -31767,28 +31381,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -31796,28 +31388,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -31921,24 +31491,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -31954,28 +31529,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -31983,28 +31536,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -33328,24 +32859,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -33361,28 +32897,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -33390,28 +32904,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -34300,24 +33792,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -34333,28 +33830,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -34362,28 +33837,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -35342,24 +34795,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -35375,28 +34833,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -35404,28 +34840,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -35822,24 +35236,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -35855,28 +35274,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -35884,28 +35281,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -37164,24 +36539,29 @@
                     },
                     {
                       "type": {
-                        "value": "Create"
+                        "value": "Wait"
                       },
                       "parameters": [
-                        "",
-                        "nut_bam_",
-                        "539",
-                        "555",
-                        ""
+                        "0.05"
                       ]
                     },
                     {
                       "type": {
-                        "value": "SetZOrder"
+                        "value": "TextObject::SetWrapping"
                       },
                       "parameters": [
-                        "nut_bam_",
+                        "loi_thoai",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::WrappingWidth"
+                      },
+                      "parameters": [
+                        "loi_thoai",
                         "=",
-                        "103"
+                        "600"
                       ]
                     },
                     {
@@ -37197,28 +36577,6 @@
                     },
                     {
                       "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "text_tren",
-                        "500",
-                        "125",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "text_tren",
-                        "=",
-                        "103"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                       },
                       "parameters": [
@@ -37226,28 +36584,6 @@
                         "Text",
                         "=",
                         "\"Chiến thắng\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Create"
-                      },
-                      "parameters": [
-                        "",
-                        "loi_thoai",
-                        "388",
-                        "187",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetZOrder"
-                      },
-                      "parameters": [
-                        "loi_thoai",
-                        "=",
-                        "103"
                       ]
                     },
                     {
@@ -38388,24 +37724,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -38421,28 +37762,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -38450,28 +37769,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -39559,24 +38856,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -39592,28 +38894,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -39621,28 +38901,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -39955,24 +39213,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -39988,28 +39251,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -40017,28 +39258,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -40444,24 +39663,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -40477,28 +39701,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -40506,28 +39708,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -41115,24 +40295,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -41148,28 +40333,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -41177,28 +40340,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -42123,24 +41264,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -42156,28 +41302,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -42185,28 +41309,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -43168,24 +42270,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -43201,28 +42308,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -43230,28 +42315,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -43564,24 +42627,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -43597,28 +42665,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -43626,28 +42672,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -44085,24 +43109,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -44118,28 +43147,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -44147,28 +43154,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -45274,24 +44259,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -45307,28 +44297,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -45336,28 +44304,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -46505,24 +45451,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -46538,28 +45489,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -46567,28 +45496,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -47783,24 +46690,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -47816,28 +46728,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -47845,28 +46735,6 @@
                     "Text",
                     "=",
                     "\"Chiến thắng\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -49065,6 +47933,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -50991,12 +49860,12 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -51238,24 +50107,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -51271,28 +50145,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -51300,28 +50152,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -51401,24 +50231,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -51434,28 +50269,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -51463,28 +50276,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -51564,24 +50355,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -51597,28 +50393,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -51626,28 +50400,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -51757,24 +50509,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -51790,28 +50547,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -51819,28 +50554,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -51892,12 +50605,64 @@
                 },
                 {
                   "type": {
-                    "value": "BooleanVariable"
+                    "value": "BuiltinCommonInstructions::Or"
                   },
-                  "parameters": [
-                    "Var_hat_giong",
-                    "True",
-                    ""
+                  "parameters": [],
+                  "subInstructions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "Var_hat_giong",
+                        "True",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "hoa_hong",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "hoa_ngu_sac1",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "hoa_hai_duong",
+                        ">",
+                        "0"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SceneInstancesCount"
+                      },
+                      "parameters": [
+                        "",
+                        "hoa_huong_duong",
+                        ">",
+                        "0"
+                      ]
+                    }
                   ]
                 },
                 {
@@ -51940,24 +50705,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -51973,28 +50743,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -52002,28 +50750,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -52113,13 +50839,32 @@
                 },
                 {
                   "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "=",
+                    "450"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
                     "Text_Book",
                     "Text",
                     "=",
-                    "\"Chào mừng bạn đến với thế giới loài hoa.\nTôi là sổ tay chăm hoa có linh hồn.\nSẽ đồng hành cùng bạn suốt hành trình.\""
+                    "\"Chào mừng bạn đến với thế giới loài hoa. Tôi là sổ tay chăm hoa có linh hồn. Sẽ đồng hành cùng bạn suốt hành trình.\""
                   ]
                 },
                 {
@@ -52231,6 +50976,25 @@
                       "parameters": [
                         "Khung_Text_Book",
                         ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::SetWrapping"
+                      },
+                      "parameters": [
+                        "loi_thoai",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::WrappingWidth"
+                      },
+                      "parameters": [
+                        "loi_thoai",
+                        "=",
+                        "450"
                       ]
                     },
                     {
@@ -52788,6 +51552,25 @@
                     },
                     {
                       "type": {
+                        "value": "TextObject::SetWrapping"
+                      },
+                      "parameters": [
+                        "loi_thoai",
+                        "yes"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "TextObject::WrappingWidth"
+                      },
+                      "parameters": [
+                        "loi_thoai",
+                        "=",
+                        "450"
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                       },
                       "parameters": [
@@ -53085,13 +51868,32 @@
                         },
                         {
                           "type": {
+                            "value": "TextObject::SetWrapping"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "yes"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "TextObject::WrappingWidth"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "=",
+                            "450"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                           },
                           "parameters": [
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn có thể xem tình trạng \nđất bên trong bằng các bấm vào chậu\""
+                            "\"Bạn có thể xem tình trạng đất bên trong bằng các bấm vào chậu\""
                           ]
                         },
                         {
@@ -53343,13 +52145,32 @@
                         },
                         {
                           "type": {
+                            "value": "TextObject::SetWrapping"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "yes"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "TextObject::WrappingWidth"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "=",
+                            "450"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                           },
                           "parameters": [
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn cần tưới lượng nước \nphù hợp với từng giai đoạn của cây.\nBình nước tưới được 4 lần\""
+                            "\"Bạn cần tưới lượng nước phù hợp với từng giai đoạn của cây. Bình nước tưới được 4 lần\""
                           ]
                         },
                         {
@@ -53680,13 +52501,32 @@
                         },
                         {
                           "type": {
+                            "value": "TextObject::SetWrapping"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "yes"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "TextObject::WrappingWidth"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "=",
+                            "450"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                           },
                           "parameters": [
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn cần bật mức đèn \nphù hợp với từng giai đoạn của cây.\nĐèn có 3 mức\""
+                            "\"Bạn cần bật mức đèn phù hợp với từng giai đoạn của cây.Đèn có 3 mức\""
                           ]
                         },
                         {
@@ -54005,13 +52845,32 @@
                         },
                         {
                           "type": {
+                            "value": "TextObject::SetWrapping"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "yes"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "TextObject::WrappingWidth"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "=",
+                            "450"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                           },
                           "parameters": [
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Bạn cần bật mức lò \nphù hợp với từng giai đoạn của cây.\nLò có 3 mức\""
+                            "\"Bạn cần bật mức lò phù hợp với từng giai đoạn của cây. Lò có 3 mức\""
                           ]
                         },
                         {
@@ -54293,13 +53152,32 @@
                         },
                         {
                           "type": {
+                            "value": "TextObject::SetWrapping"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "yes"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "TextObject::WrappingWidth"
+                          },
+                          "parameters": [
+                            "loi_thoai",
+                            "=",
+                            "450"
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                           },
                           "parameters": [
                             "Text_Book",
                             "Text",
                             "=",
-                            "\"Chúng ta có 3 loại phân lần lượt\nPhân hữu cơ, vô cơ và vi sinh vật.\nHãy chọn loại phân phù hợp với \ngiai đoạn của cây\""
+                            "\"Chúng ta có 3 loại phân lần lượt Phân hữu cơ, vô cơ và vi sinh vật. Hãy chọn loại phân phù hợp với giai đoạn của cây\""
                           ]
                         },
                         {
@@ -55789,24 +54667,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -55822,28 +54705,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -55851,28 +54712,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -57312,24 +56151,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -57345,28 +56189,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -57374,28 +56196,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -57941,24 +56741,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -57974,28 +56779,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -58003,28 +56786,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -59704,24 +58465,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -59737,28 +58503,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -59766,28 +58510,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -59919,24 +58641,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -59952,28 +58679,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -59981,28 +58686,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -60420,24 +59103,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -60453,28 +59141,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -60482,28 +59148,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -61972,24 +60616,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -62005,28 +60654,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -62034,28 +60661,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -63628,24 +62233,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -63661,28 +62271,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -63690,28 +62278,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -63975,24 +62541,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -64008,28 +62579,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -64037,28 +62586,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -64403,24 +62930,29 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
+                    "value": "Wait"
                   },
                   "parameters": [
-                    "",
-                    "nut_bam_",
-                    "539",
-                    "555",
-                    ""
+                    "0.05"
                   ]
                 },
                 {
                   "type": {
-                    "value": "SetZOrder"
+                    "value": "TextObject::SetWrapping"
                   },
                   "parameters": [
-                    "nut_bam_",
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
                     "=",
-                    "103"
+                    "600"
                   ]
                 },
                 {
@@ -64436,28 +62968,6 @@
                 },
                 {
                   "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "text_tren",
-                    "500",
-                    "125",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "text_tren",
-                    "=",
-                    "103"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
@@ -64465,28 +62975,6 @@
                     "Text",
                     "=",
                     "\"THUA CUỘC\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "loi_thoai",
-                    "388",
-                    "187",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "loi_thoai",
-                    "=",
-                    "103"
                   ]
                 },
                 {
@@ -84193,7 +82681,8 @@
                 "zoomFactor": 5.46875,
                 "windowMask": false,
                 "selectedLayer": "",
-                "gameEditorMode": "instances-editor"
+                "gameEditorMode": "instances-editor",
+                "editorMode": "2d-editor"
               }
             },
             {
@@ -90823,6 +89312,55 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "nut_bam_",
+          "persistentUuid": "7eb94e2c-1570-496f-8e3b-235fbda7e4b4",
+          "width": 0,
+          "x": 558,
+          "y": 571,
+          "zOrder": 102,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "text_tren",
+          "persistentUuid": "8c0a4e17-ef12-4be1-8643-67f5277431fb",
+          "width": 0,
+          "x": 414,
+          "y": 125,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1.15163147793,
+          "height": 43.7619961612,
+          "keepRatio": true,
+          "layer": "",
+          "name": "loi_thoai",
+          "persistentUuid": "14cb20df-30c0-4c84-a4c6-5dd6242b2a89",
+          "width": 600,
+          "x": 351,
+          "y": 190,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "editionSettings": {
@@ -90840,7 +89378,8 @@
         "zoomFactor": 0.5843784410740926,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     },
     {
@@ -90894,6 +89433,56 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "text_tren",
+          "persistentUuid": "33be5f75-92c2-4759-98d1-93cc54b17831",
+          "width": 0,
+          "x": 414,
+          "y": 113,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 43.7619961612,
+          "keepRatio": true,
+          "layer": "",
+          "name": "loi_thoai",
+          "persistentUuid": "a611788e-8bf9-4fcb-b2cf-f1c0672c6677",
+          "width": 600,
+          "x": 344,
+          "y": 178,
+          "zOrder": 105,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 53,
+          "keepRatio": true,
+          "layer": "",
+          "name": "nut_bam_",
+          "persistentUuid": "2c3bd2c3-58f2-4448-b83f-5318d6b976ed",
+          "width": 295,
+          "x": 489,
+          "y": 554,
+          "zOrder": 106,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "editionSettings": {
@@ -90911,7 +89500,8 @@
         "zoomFactor": 0.546875,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     },
     {
@@ -91086,13 +89676,14 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1.00896860987,
+          "height": 17.1524663677,
           "keepRatio": true,
           "layer": "",
           "name": "Text_Book",
           "persistentUuid": "9815402c-65e6-46ab-b4ad-db3cedf5f231",
-          "width": 0,
+          "width": 450,
           "x": 263,
           "y": 347,
           "zOrder": 39,
@@ -91246,7 +89837,8 @@
         "zoomFactor": 0.7876290101673769,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     },
     {
@@ -91477,7 +90069,8 @@
         "zoomFactor": 0.5843784410740926,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       }
     }
   ],
