@@ -17851,7 +17851,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: Thấp\nĐèn : trung bình \nLò sưởi: Trung bình",
+      "string": "Nước: thấp\nĐèn : trung bình \nLò sưởi: trung bình",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -17874,7 +17874,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: Thấp\nĐèn : trung bình \nLò sưởi: Trung bình",
+        "text": "Nước: thấp\nĐèn : trung bình \nLò sưởi: trung bình",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -17983,7 +17983,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Phân : vô cơ\nĐèn : trung bình \nLò sưởi: cao",
+      "string": "Phân : con cò\nĐèn : trung bình \nLò sưởi: cao",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -18006,7 +18006,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Phân : vô cơ\nĐèn : trung bình \nLò sưởi: cao",
+        "text": "Phân : con cò\nĐèn : trung bình \nLò sưởi: cao",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -24886,7 +24886,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -27826,7 +27825,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 }
               ]
@@ -29007,7 +29006,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -29226,7 +29224,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -29237,7 +29235,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn thấp \nLò sưởi thấp \""
+                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
                   ]
                 }
               ]
@@ -30288,7 +30286,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -30299,7 +30297,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn thấp \nLò sưởi thấp \""
+                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
                   ]
                 },
                 {
@@ -30310,7 +30308,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước Trung bình\nĐèn trung bình \nPhân vô cơ\""
+                    "\"Nước: trung bình\nĐèn: trung bình \nPhân: con cò\""
                   ]
                 }
               ]
@@ -31413,7 +31411,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -31424,7 +31422,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn thấp \nLò sưởi thấp \""
+                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
                   ]
                 },
                 {
@@ -31435,7 +31433,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước Trung bình\nĐèn trung bình \nPhân vô cơ\""
+                    "\"Nước: trung bình\nĐèn: trung bình \nPhân: con cò\""
                   ]
                 },
                 {
@@ -31446,7 +31444,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn trung bình \nPhân vô cơ + hữu cơ\""
+                    "\"Nước: cao\nĐèn: trung bình \nPhân: con cò + hữu cơ\""
                   ]
                 }
               ]
@@ -32657,7 +32655,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -32920,7 +32917,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -32931,7 +32928,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn thấp \nLò sưởi thấp \""
+                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
                   ]
                 },
                 {
@@ -32942,7 +32939,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước thấp\nĐèn trung bình \nPhân vô cơ \nTắt sưởi \""
+                    "\"Nước: trung bình\nĐèn: trung bình \nPhân: con cò\""
                   ]
                 },
                 {
@@ -32953,7 +32950,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn trung bình \nPhân vô cơ + hữu cơ\""
+                    "\"Nước: cao\nĐèn: trung bình \nPhân: con cò + hữu cơ\""
                   ]
                 },
                 {
@@ -32964,7 +32961,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Nước cao\nĐèn cao\nSưởi trung bình\nPhân vô cơ \""
+                    "\"Nước: cao\nĐèn: cao\nSưởi: trung bình\nPhân: con cò \""
                   ]
                 }
               ]
@@ -33763,7 +33760,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -33938,7 +33934,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 }
               ]
@@ -34797,7 +34793,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -35016,7 +35011,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -35027,7 +35022,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn trung bình \nLò thấp\""
+                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
                   ]
                 }
               ]
@@ -36283,7 +36278,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -36524,7 +36518,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -36535,7 +36529,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn trung bình \nLò thấp\""
+                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
                   ]
                 },
                 {
@@ -36546,7 +36540,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Đèn trung bình\nPhân hữu cơ \""
+                    "\"Đèn: trung bình\nPhân: hữu cơ \""
                   ]
                 }
               ]
@@ -37548,7 +37542,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -37789,7 +37782,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -37800,7 +37793,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn trung bình \nLò thấp\""
+                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
                   ]
                 },
                 {
@@ -37811,7 +37804,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Đèn trung bình\nPhân hữu cơ \""
+                    "\"Đèn: trung bình\nPhân: hữu cơ \""
                   ]
                 },
                 {
@@ -37822,7 +37815,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân NPK + hữu cơ\nĐèn trung bình\nLò sưởi tắt\""
+                    "\"Phân: con cò + hữu cơ\nĐèn: trung bình\""
                   ]
                 }
               ]
@@ -38757,7 +38750,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -39020,7 +39012,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn thấp\""
+                    "\"Nước: thấp\nĐèn: thấp\""
                   ]
                 },
                 {
@@ -39031,7 +39023,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước Thấp\nĐèn trung bình \nLò thấp\""
+                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
                   ]
                 },
                 {
@@ -39042,7 +39034,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Đèn trung bình\nPhân hữu cơ \""
+                    "\"Đèn: trung bình\nPhân: hữu cơ \""
                   ]
                 },
                 {
@@ -39053,7 +39045,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân NPK + hữu cơ\nĐèn trung bình\nLò sưởi tắt\""
+                    "\"Phân: con cò + hữu cơ\nĐèn: trung bình\""
                   ]
                 },
                 {
@@ -39064,7 +39056,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Phân NPK \nNước trung bình\nĐèn cao \nLò trung bình\""
+                    "\"Phân: con cò \nNước: trung bình\nĐèn: cao \nLò: trung bình\""
                   ]
                 }
               ]
@@ -41408,7 +41400,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp \nLò thấp\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
                   ]
                 }
               ]
@@ -42501,7 +42493,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp\nLò thấp\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
                   ]
                 },
                 {
@@ -42512,7 +42504,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp \nLò thấp\nPhân NPK\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
                   ]
                 }
               ]
@@ -44342,7 +44334,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp\nLò thấp\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
                   ]
                 },
                 {
@@ -44353,7 +44345,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp \nLò thấp\nPhân NPK\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
                   ]
                 },
                 {
@@ -44364,7 +44356,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò cao\""
+                    "\"Phân: hữu cơ \nNước: trung bình\nĐèn: thấp \nLò: cao\""
                   ]
                 }
               ]
@@ -45514,7 +45506,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp \nLò thấp\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
                   ]
                 },
                 {
@@ -45525,7 +45517,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp \nLò thấp\nPhân NPK\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
                   ]
                 },
                 {
@@ -45536,7 +45528,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò cao\""
+                    "\"Phân: hữu cơ \nNước: trung bình\nĐèn: thấp \nLò: cao\""
                   ]
                 },
                 {
@@ -45547,7 +45539,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân vi sinh \nNước trung bình\nĐèn trung bình\""
+                    "\"Phân: vi sinh \nNước: trung bình\nĐèn: trung bình\""
                   ]
                 }
               ]
@@ -46733,7 +46725,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn tắt \nLò thấp\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
                   ]
                 },
                 {
@@ -46744,7 +46736,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước trung bình \nĐèn thấp \nLò thấp\nPhân NPK\""
+                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
                   ]
                 },
                 {
@@ -46755,7 +46747,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân hữu cơ \nNước trung bình\nĐèn thấp \nLò cao\""
+                    "\"Phân: hữu cơ \nNước: trung bình\nĐèn: thấp \nLò: cao\""
                   ]
                 },
                 {
@@ -46766,7 +46758,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân vi sinh \nNước trung bình\nĐèn trung bình\""
+                    "\"Phân: vi sinh \nNước: trung bình\nĐèn: trung bình\""
                   ]
                 },
                 {
@@ -46777,7 +46769,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Phân vô cơ + vi sinh \nNước trung bình\nĐèn thấp\""
+                    "\"Phân: con cò + vi sinh \nNước: trung bình\nĐèn: thấp\""
                   ]
                 }
               ]
