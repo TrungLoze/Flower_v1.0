@@ -9396,6 +9396,54 @@
         "name": "level 1-5/sổ ngũ sắc 1-5.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "level 1-5/songusac 1-5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 1-5/songusac 1-5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/sổ hướng dương 6-10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/sổ hướng dương 6-10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/sổ hoa hồng 11-15.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/sổ hoa hồng 11-15.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 16-20/sổ hải đường 16-20.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"level 16-20/sổ hải đường 16-20.png\",\"extension\":\".png\"}",
+        "name": "level 16-20/sổ hải đường 16-20.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/sohuongduong6-10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/sohuongduong6-10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sổ tay level 6-7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sổ tay level 6-8.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -15052,7 +15100,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 1-5/sổ ngũ sắc 1-5.png",
+                  "image": "level 1-5/songusac 1-5.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15101,7 +15149,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 6-10/sổ hướng dương.png",
+                  "image": "sổ tay level 6-8.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15150,7 +15198,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "11-15/hoa hồng.png",
+                  "image": "11-15/sổ hoa hồng 11-15.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15199,7 +15247,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 16-20/hải đường.png",
+                  "image": "level 16-20/sổ hải đường 16-20.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -23645,7 +23693,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "490",
+                    "440",
                     "310",
                     ""
                   ]
@@ -24668,7 +24716,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "490",
+                    "440",
                     "310",
                     ""
                   ]
@@ -24690,7 +24738,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "440",
+                    "400",
                     "450",
                     ""
                   ]
@@ -25666,7 +25714,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "490",
+                    "440",
                     "310",
                     ""
                   ]
@@ -25688,7 +25736,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "440",
+                    "400",
                     "450",
                     ""
                   ]
@@ -25710,7 +25758,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "780",
+                    "740",
                     "225",
                     ""
                   ]
@@ -26657,7 +26705,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "490",
+                    "440",
                     "310",
                     ""
                   ]
@@ -26679,7 +26727,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "440",
+                    "400",
                     "450",
                     ""
                   ]
@@ -26701,7 +26749,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "780",
+                    "740",
                     "225",
                     ""
                   ]
@@ -26723,8 +26771,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "780",
-                    "345",
+                    "740",
+                    "342",
                     ""
                   ]
                 },
@@ -28125,7 +28173,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "490",
+                    "440",
                     "310",
                     ""
                   ]
@@ -28147,7 +28195,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "440",
+                    "400",
                     "450",
                     ""
                   ]
@@ -28169,7 +28217,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "780",
+                    "740",
                     "225",
                     ""
                   ]
@@ -28191,8 +28239,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "780",
-                    "345",
+                    "740",
+                    "342",
                     ""
                   ]
                 },
@@ -28213,7 +28261,7 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "780",
+                    "740",
                     "460",
                     ""
                   ]
@@ -29422,8 +29470,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "410",
+                    "310",
                     ""
                   ]
                 },
@@ -29445,7 +29493,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1             x1\""
                   ]
                 }
               ]
@@ -30788,30 +30836,30 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "=",
-                    "100"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Text_GĐ2",
-                    "350",
                     "410",
+                    "310",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_GĐ2",
+                    "410",
+                    "450",
                     ""
                   ]
                 },
@@ -30832,8 +30880,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "410",
+                    "310",
                     ""
                   ]
                 },
@@ -30855,7 +30903,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1             x1\""
                   ]
                 },
                 {
@@ -30866,7 +30914,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
+                    "\"x3       x1      x1 \""
                   ]
                 }
               ]
@@ -30920,7 +30968,7 @@
                     "value": "Delete"
                   },
                   "parameters": [
-                    "Text_GĐ2",
+                    "Text_GĐ1",
                     "Text_GĐ1"
                   ]
                 },
@@ -30929,7 +30977,7 @@
                     "value": "Delete"
                   },
                   "parameters": [
-                    "Text_GĐ1",
+                    "Text_GĐ2",
                     "Text_GĐ1"
                   ]
                 }
@@ -31850,8 +31898,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "410",
+                    "310",
                     ""
                   ]
                 },
@@ -31872,8 +31920,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
                     "410",
+                    "450",
                     ""
                   ]
                 },
@@ -31883,6 +31931,28 @@
                   },
                   "parameters": [
                     "Text_GĐ2",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_GĐ1",
+                    "410",
+                    "310",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
                     "=",
                     "100"
                   ]
@@ -31895,7 +31965,7 @@
                     "",
                     "Text_GĐ3",
                     "735",
-                    "155",
+                    "230",
                     ""
                   ]
                 },
@@ -31917,7 +31987,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1             x1\""
                   ]
                 },
                 {
@@ -31928,7 +31998,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
+                    "\"x3       x1      x1 \""
                   ]
                 },
                 {
@@ -31939,7 +32009,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước: trung bình\nĐèn: trung bình \nPhân: con cò\""
+                    "\"x2       x2       x2\""
                   ]
                 }
               ]
@@ -32953,30 +33023,30 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "=",
-                    "100"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Text_GĐ2",
-                    "350",
                     "410",
+                    "310",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_GĐ2",
+                    "410",
+                    "450",
                     ""
                   ]
                 },
@@ -32996,9 +33066,31 @@
                   },
                   "parameters": [
                     "",
+                    "Text_GĐ1",
+                    "410",
+                    "310",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
                     "Text_GĐ3",
                     "735",
-                    "150",
+                    "230",
                     ""
                   ]
                 },
@@ -33019,8 +33111,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "290",
+                    "725",
+                    "335",
                     ""
                   ]
                 },
@@ -33042,7 +33134,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1             x1\""
                   ]
                 },
                 {
@@ -33053,7 +33145,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
+                    "\"x3       x1      x1 \""
                   ]
                 },
                 {
@@ -33064,7 +33156,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước: trung bình\nĐèn: trung bình \nPhân: con cò\""
+                    "\"x2       x2       x2\""
                   ]
                 },
                 {
@@ -33075,7 +33167,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: trung bình \nPhân: con cò + hữu cơ\""
+                    "\"x3     x2     x1     x1\""
                   ]
                 }
               ]
@@ -34451,30 +34543,30 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Text_GĐ1",
-                    "=",
-                    "100"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Text_GĐ2",
-                    "350",
                     "410",
+                    "310",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_GĐ2",
+                    "410",
+                    "450",
                     ""
                   ]
                 },
@@ -34494,9 +34586,31 @@
                   },
                   "parameters": [
                     "",
+                    "Text_GĐ1",
+                    "410",
+                    "310",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_GĐ1",
+                    "=",
+                    "100"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
                     "Text_GĐ3",
                     "735",
-                    "155",
+                    "230",
                     ""
                   ]
                 },
@@ -34517,8 +34631,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "290",
+                    "725",
+                    "335",
                     ""
                   ]
                 },
@@ -34539,8 +34653,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "735",
-                    "420",
+                    "725",
+                    "450",
                     ""
                   ]
                 },
@@ -34562,7 +34676,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1             x1\""
                   ]
                 },
                 {
@@ -34573,7 +34687,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: thấp \nLò: thấp \""
+                    "\"x3       x1      x1 \""
                   ]
                 },
                 {
@@ -34584,7 +34698,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Nước: trung bình\nĐèn: trung bình \nPhân: con cò\""
+                    "\"x2       x2       x2\""
                   ]
                 },
                 {
@@ -34595,7 +34709,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: trung bình \nPhân: con cò + hữu cơ\""
+                    "\"x3     x2     x1     x1\""
                   ]
                 },
                 {
@@ -34606,7 +34720,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Nước: cao\nĐèn: cao\nSưởi: trung bình\nPhân: con cò \""
+                    "\"x3     x3      x2     x1 \""
                   ]
                 }
               ]
@@ -35556,8 +35670,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -35579,7 +35693,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1            x1\""
                   ]
                 }
               ]
@@ -36596,8 +36710,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -36618,8 +36732,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "410",
+                    "390",
+                    "450",
                     ""
                   ]
                 },
@@ -36640,8 +36754,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -36663,7 +36777,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1            x1\""
                   ]
                 },
                 {
@@ -36674,7 +36788,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
+                    "\"x1       x2        x1\""
                   ]
                 }
               ]
@@ -38081,8 +38195,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -38103,8 +38217,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "410",
+                    "390",
+                    "450",
                     ""
                   ]
                 },
@@ -38125,8 +38239,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -38147,8 +38261,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "760",
-                    "170",
+                    "740",
+                    "220",
                     ""
                   ]
                 },
@@ -38170,7 +38284,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1            x1\""
                   ]
                 },
                 {
@@ -38181,7 +38295,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
+                    "\"x1       x2        x1\""
                   ]
                 },
                 {
@@ -38192,7 +38306,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Đèn: trung bình\nPhân: hữu cơ \""
+                    "\"x2               x1 \""
                   ]
                 }
               ]
@@ -39345,8 +39459,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -39367,8 +39481,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "410",
+                    "390",
+                    "450",
                     ""
                   ]
                 },
@@ -39389,8 +39503,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -39411,8 +39525,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "760",
-                    "170",
+                    "740",
+                    "220",
                     ""
                   ]
                 },
@@ -39433,8 +39547,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "760",
-                    "320",
+                    "740",
+                    "335",
                     ""
                   ]
                 },
@@ -39456,7 +39570,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1            x1\""
                   ]
                 },
                 {
@@ -39467,7 +39581,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
+                    "\"x1       x2        x1\""
                   ]
                 },
                 {
@@ -39478,7 +39592,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Đèn: trung bình\nPhân: hữu cơ \""
+                    "\"x2               x1 \""
                   ]
                 },
                 {
@@ -39489,7 +39603,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân: con cò + hữu cơ\nĐèn: trung bình\""
+                    "\"x2         x1        x1\""
                   ]
                 }
               ]
@@ -40582,8 +40696,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -40604,8 +40718,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "410",
+                    "390",
+                    "450",
                     ""
                   ]
                 },
@@ -40626,8 +40740,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "260",
+                    "390",
+                    "300",
                     ""
                   ]
                 },
@@ -40648,8 +40762,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "760",
-                    "170",
+                    "740",
+                    "220",
                     ""
                   ]
                 },
@@ -40670,8 +40784,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "760",
-                    "320",
+                    "740",
+                    "335",
                     ""
                   ]
                 },
@@ -40692,8 +40806,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "760",
-                    "440",
+                    "745",
+                    "460",
                     ""
                   ]
                 },
@@ -40715,7 +40829,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: thấp\""
+                    "\"x1            x1\""
                   ]
                 },
                 {
@@ -40726,7 +40840,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: thấp\nĐèn: trung bình \nLò: thấp\""
+                    "\"x1       x2        x1\""
                   ]
                 },
                 {
@@ -40737,7 +40851,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Đèn: trung bình\nPhân: hữu cơ \""
+                    "\"x2               x1 \""
                   ]
                 },
                 {
@@ -40748,7 +40862,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân: con cò + hữu cơ\nĐèn: trung bình\""
+                    "\"x2         x1        x1\""
                   ]
                 },
                 {
@@ -40759,7 +40873,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Phân: con cò \nNước: trung bình\nĐèn: cao \nLò: trung bình\""
+                    "\"x2     x3     x2     x1\""
                   ]
                 }
               ]
@@ -42486,8 +42600,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "280",
+                    "405",
+                    "310",
                     ""
                   ]
                 },
@@ -42509,7 +42623,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
+                    "\"x2       x1       x1\""
                   ]
                 }
               ]
@@ -43928,8 +44042,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "280",
+                    "405",
+                    "310",
                     ""
                   ]
                 },
@@ -43950,8 +44064,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "430",
+                    "405",
+                    "455",
                     ""
                   ]
                 },
@@ -43973,7 +44087,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
+                    "\"x2       x1       x1\""
                   ]
                 },
                 {
@@ -43984,7 +44098,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
+                    "\"x2    x1    x1     x1\""
                   ]
                 }
               ]
@@ -45779,8 +45893,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "280",
+                    "405",
+                    "310",
                     ""
                   ]
                 },
@@ -45801,8 +45915,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "430",
+                    "405",
+                    "455",
                     ""
                   ]
                 },
@@ -45823,8 +45937,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "750",
-                    "180",
+                    "760",
+                    "230",
                     ""
                   ]
                 },
@@ -45846,7 +45960,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
+                    "\"x2       x1       x1\""
                   ]
                 },
                 {
@@ -45857,7 +45971,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
+                    "\"x2    x1    x1     x1\""
                   ]
                 },
                 {
@@ -45868,7 +45982,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân: hữu cơ \nNước: trung bình\nĐèn: thấp \nLò: cao\""
+                    "\"x2     x1     x3     x1\""
                   ]
                 }
               ]
@@ -47672,8 +47786,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "280",
+                    "405",
+                    "310",
                     ""
                   ]
                 },
@@ -47694,8 +47808,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "430",
+                    "405",
+                    "455",
                     ""
                   ]
                 },
@@ -47716,8 +47830,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "750",
-                    "180",
+                    "760",
+                    "230",
                     ""
                   ]
                 },
@@ -47738,8 +47852,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "750",
-                    "320",
+                    "770",
+                    "350",
                     ""
                   ]
                 },
@@ -47761,7 +47875,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
+                    "\"x2       x1       x1\""
                   ]
                 },
                 {
@@ -47772,7 +47886,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
+                    "\"x2    x1    x1     x1\""
                   ]
                 },
                 {
@@ -47783,7 +47897,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân: hữu cơ \nNước: trung bình\nĐèn: thấp \nLò: cao\""
+                    "\"x2     x1     x3     x1\""
                   ]
                 },
                 {
@@ -47794,7 +47908,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân: vi sinh \nNước: trung bình\nĐèn: trung bình\""
+                    "\"x2        x2        x1\""
                   ]
                 }
               ]
@@ -49589,8 +49703,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "360",
-                    "280",
+                    "405",
+                    "310",
                     ""
                   ]
                 },
@@ -49611,8 +49725,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "360",
-                    "430",
+                    "405",
+                    "455",
                     ""
                   ]
                 },
@@ -49633,8 +49747,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "750",
-                    "180",
+                    "760",
+                    "230",
                     ""
                   ]
                 },
@@ -49655,8 +49769,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "750",
-                    "320",
+                    "770",
+                    "350",
                     ""
                   ]
                 },
@@ -49677,8 +49791,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "750",
-                    "460",
+                    "760",
+                    "470",
                     ""
                   ]
                 },
@@ -49700,7 +49814,7 @@
                     "Text_GĐ1",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\""
+                    "\"x2       x1       x1\""
                   ]
                 },
                 {
@@ -49711,7 +49825,7 @@
                     "Text_GĐ2",
                     "Text",
                     "=",
-                    "\"Nước: trung bình \nĐèn: thấp \nLò: thấp\nPhân: con cò\""
+                    "\"x2    x1    x1     x1\""
                   ]
                 },
                 {
@@ -49722,7 +49836,7 @@
                     "Text_GĐ3",
                     "Text",
                     "=",
-                    "\"Phân: hữu cơ \nNước: trung bình\nĐèn: thấp \nLò: cao\""
+                    "\"x2     x1     x3     x1\""
                   ]
                 },
                 {
@@ -49733,7 +49847,7 @@
                     "Text_GĐ4",
                     "Text",
                     "=",
-                    "\"Phân: vi sinh \nNước: trung bình\nĐèn: trung bình\""
+                    "\"x2        x2        x1\""
                   ]
                 },
                 {
@@ -49744,7 +49858,7 @@
                     "Text_GĐ5",
                     "Text",
                     "=",
-                    "\"Phân: con cò + vi sinh \nNước: trung bình\nĐèn: thấp\""
+                    "\"x2      x1     x1     x1\""
                   ]
                 }
               ]
