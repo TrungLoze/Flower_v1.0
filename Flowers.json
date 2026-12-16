@@ -10871,7 +10871,7 @@
     {
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
-      "name": "chau",
+      "name": "chau_ngu_sac",
       "persistentUuid": "38807747-f299-497b-a7a7-1ebba2a0e7c9",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -16286,7 +16286,7 @@
     {
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
-      "name": "chau_phu",
+      "name": "chau_huong_duong",
       "persistentUuid": "bbbfbec1-bf13-43b1-ab4f-f27c8b30cfb7",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -17039,7 +17039,7 @@
     {
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
-      "name": "chau_phu2",
+      "name": "chau_hong",
       "persistentUuid": "037ee3b5-35f7-4ff5-aa2c-616908d31f56",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -18482,7 +18482,7 @@
     {
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
-      "name": "chau_phu3",
+      "name": "chau_hai_duong",
       "persistentUuid": "0640c80f-10b5-42b5-85b5-ae2e8fff1825",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -19572,16 +19572,16 @@
         "objectName": "Light_pic"
       },
       {
-        "objectName": "chau"
+        "objectName": "chau_ngu_sac"
       },
       {
-        "objectName": "chau_phu"
+        "objectName": "chau_huong_duong"
       },
       {
-        "objectName": "chau_phu2"
+        "objectName": "chau_hong"
       },
       {
-        "objectName": "chau_phu3"
+        "objectName": "chau_hai_duong"
       },
       {
         "objectName": "cao_dat"
@@ -21526,7 +21526,7 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "chau",
+          "name": "chau_ngu_sac",
           "persistentUuid": "ab827011-fa8e-4b65-bf68-8112255a801c",
           "width": 0,
           "x": 590,
@@ -22130,7 +22130,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "cao_dat",
                     "",
                     "",
@@ -22190,7 +22190,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "cao_dat",
                     "",
                     "",
@@ -22263,7 +22263,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "huu_co",
                     "",
                     "",
@@ -22334,7 +22334,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "huu_co",
                     "",
                     "",
@@ -22398,7 +22398,7 @@
                         "value": "CollisionNP"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "vi_sinh",
                         "",
                         "",
@@ -22410,7 +22410,7 @@
                         "value": "CollisionNP"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "vo_co",
                         "",
                         "",
@@ -24288,7 +24288,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -25334,7 +25334,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -26371,7 +26371,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -27552,7 +27552,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -27607,8 +27607,8 @@
                   "parameters": [
                     "",
                     "Bo_level5",
-                    "chau.X() + 51",
-                    "chau.Y() - 19",
+                    "chau_ngu_sac.X() + 51",
+                    "chau_ngu_sac.Y() - 19",
                     ""
                   ]
                 },
@@ -29818,7 +29818,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "binh_nc",
                     "",
                     "",
@@ -29839,7 +29839,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -29883,9 +29883,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau.X() - 85",
+                    "chau_ngu_sac.X() - 85",
                     "=",
-                    "chau.Y() - 110"
+                    "chau_ngu_sac.Y() - 110"
                   ]
                 },
                 {
@@ -30491,7 +30491,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -30502,7 +30502,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -31357,8 +31357,8 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "e72611bd-eac6-4b1a-a0e9-11fe88b072b9",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -31553,7 +31553,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -31564,7 +31564,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -32656,7 +32656,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -32667,7 +32667,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -33478,7 +33478,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "binh_nc",
                     "",
                     "",
@@ -33499,7 +33499,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -33543,9 +33543,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau.X() - 85",
+                    "chau_ngu_sac.X() - 85",
                     "=",
-                    "chau.Y() - 110"
+                    "chau_ngu_sac.Y() - 110"
                   ]
                 },
                 {
@@ -34154,7 +34154,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -34165,7 +34165,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -35259,7 +35259,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -35270,7 +35270,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -36288,7 +36288,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -36299,7 +36299,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -36310,7 +36310,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -36802,7 +36802,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "binh_nc",
                     "",
                     "",
@@ -36823,7 +36823,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -36867,9 +36867,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau.X() - 65",
+                    "chau_ngu_sac.X() - 65",
                     "=",
-                    "chau.Y() - 110"
+                    "chau_ngu_sac.Y() - 110"
                   ]
                 },
                 {
@@ -37707,7 +37707,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -37718,7 +37718,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -37729,7 +37729,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -39023,7 +39023,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -39034,7 +39034,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -39045,7 +39045,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -40274,7 +40274,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -40285,7 +40285,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -40296,7 +40296,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -40914,7 +40914,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "binh_nc",
                     "",
                     "",
@@ -40935,7 +40935,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -40980,9 +40980,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau_phu.X() - 85",
+                    "chau_huong_duong.X() - 85",
                     "=",
-                    "chau_phu.Y() - 110"
+                    "chau_huong_duong.Y() - 110"
                   ]
                 },
                 {
@@ -41288,7 +41288,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "vo_co",
                     "",
                     "",
@@ -41309,7 +41309,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -41344,9 +41344,9 @@
                   "parameters": [
                     "vo_co",
                     "=",
-                    "chau_phu.X() - 85",
+                    "chau_huong_duong.X() - 85",
                     "=",
-                    "chau_phu.Y() - 110"
+                    "chau_huong_duong.Y() - 110"
                   ]
                 },
                 {
@@ -42178,7 +42178,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -42189,7 +42189,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -42200,7 +42200,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -42561,8 +42561,8 @@
                   "parameters": [
                     "",
                     "hoa_hai_duong",
-                    "chau_phu3.X() + 8",
-                    "chau_phu3.Y() - 119",
+                    "chau_hai_duong.X() + 8",
+                    "chau_hai_duong.Y() - 119",
                     ""
                   ]
                 },
@@ -42584,9 +42584,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_phu3.X() + 8",
+                    "chau_hai_duong.X() + 8",
                     "=",
-                    "chau_phu3.Y() - 119"
+                    "chau_hai_duong.Y() - 119"
                   ]
                 },
                 {
@@ -42745,7 +42745,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "binh_nc",
                     "",
                     "",
@@ -42766,7 +42766,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -42811,9 +42811,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau_phu.X() - 85",
+                    "chau_huong_duong.X() - 85",
                     "=",
-                    "chau_phu.Y() - 110"
+                    "chau_huong_duong.Y() - 110"
                   ]
                 },
                 {
@@ -43578,8 +43578,8 @@
               "parameters": [
                 "",
                 "hoa_hai_duong",
-                "chau_phu3.X() + 8",
-                "chau_phu3.Y() - 119",
+                "chau_hai_duong.X() + 8",
+                "chau_hai_duong.Y() - 119",
                 ""
               ]
             },
@@ -43609,7 +43609,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -43620,7 +43620,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -43631,7 +43631,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -43642,7 +43642,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu3",
+                "chau_hai_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -44079,9 +44079,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_phu3.X() - 42",
+                    "chau_hai_duong.X() - 42",
                     "=",
-                    "chau_phu3.Y() - 119"
+                    "chau_hai_duong.Y() - 119"
                   ]
                 },
                 {
@@ -44240,7 +44240,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "binh_nc",
                     "",
                     "",
@@ -44261,7 +44261,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True",
                     ""
@@ -44306,9 +44306,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau.X() - 85",
+                    "chau_ngu_sac.X() - 85",
                     "=",
-                    "chau.Y() - 110"
+                    "chau_ngu_sac.Y() - 110"
                   ]
                 },
                 {
@@ -44753,7 +44753,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "vo_co",
                     "",
                     "",
@@ -44774,7 +44774,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True",
                     ""
@@ -44809,9 +44809,9 @@
                   "parameters": [
                     "vo_co",
                     "=",
-                    "chau.X() - 85",
+                    "chau_ngu_sac.X() - 85",
                     "=",
-                    "chau.Y() - 110"
+                    "chau_ngu_sac.Y() - 110"
                   ]
                 },
                 {
@@ -45429,8 +45429,8 @@
               "parameters": [
                 "",
                 "hoa_hai_duong",
-                "chau_phu3.X() - 18",
-                "chau_phu3.Y() - 124",
+                "chau_hai_duong.X() - 18",
+                "chau_hai_duong.Y() - 124",
                 ""
               ]
             },
@@ -45460,7 +45460,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -45471,7 +45471,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -45482,7 +45482,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -45493,7 +45493,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu3",
+                "chau_hai_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -45972,9 +45972,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_phu3.X() - 21",
+                    "chau_hai_duong.X() - 21",
                     "=",
-                    "chau_phu3.Y() - 124"
+                    "chau_hai_duong.Y() - 124"
                   ]
                 },
                 {
@@ -46289,7 +46289,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "huu_co",
                     "",
                     "",
@@ -46310,7 +46310,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True",
                     ""
@@ -46345,9 +46345,9 @@
                   "parameters": [
                     "huu_co",
                     "=",
-                    "chau_phu2.X() - 85",
+                    "chau_hong.X() - 85",
                     "=",
-                    "chau_phu2.Y() - 110"
+                    "chau_hong.Y() - 110"
                   ]
                 },
                 {
@@ -46481,7 +46481,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "binh_nc",
                     "",
                     "",
@@ -46502,7 +46502,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -46547,9 +46547,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau_phu.X() - 85",
+                    "chau_huong_duong.X() - 85",
                     "=",
-                    "chau_phu.Y() - 110"
+                    "chau_huong_duong.Y() - 110"
                   ]
                 },
                 {
@@ -47322,8 +47322,8 @@
               "parameters": [
                 "",
                 "hoa_hai_duong",
-                "chau_phu3.X() - 21",
-                "chau_phu3.Y() - 124",
+                "chau_hai_duong.X() - 21",
+                "chau_hai_duong.Y() - 124",
                 ""
               ]
             },
@@ -47353,7 +47353,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -47364,7 +47364,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -47375,7 +47375,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -47386,7 +47386,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu3",
+                "chau_hai_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -47907,9 +47907,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_phu3.X() - 20",
+                    "chau_hai_duong.X() - 20",
                     "=",
-                    "chau_phu3.Y() - 124"
+                    "chau_hai_duong.Y() - 124"
                   ]
                 },
                 {
@@ -48222,7 +48222,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "huu_co",
                     "",
                     "",
@@ -48243,7 +48243,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True",
                     ""
@@ -48278,9 +48278,9 @@
                   "parameters": [
                     "vo_co",
                     "=",
-                    "chau_phu.X() - 85",
+                    "chau_huong_duong.X() - 85",
                     "=",
-                    "chau_phu.Y() - 110"
+                    "chau_huong_duong.Y() - 110"
                   ]
                 },
                 {
@@ -48413,7 +48413,7 @@
                     "value": "CollisionNP"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "binh_nc",
                     "",
                     "",
@@ -48434,7 +48434,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True",
                     ""
@@ -48479,9 +48479,9 @@
                   "parameters": [
                     "binh_nc",
                     "=",
-                    "chau_phu2.X() - 85",
+                    "chau_hong.X() - 85",
                     "=",
-                    "chau_phu2.Y() - 110"
+                    "chau_hong.Y() - 110"
                   ]
                 },
                 {
@@ -49227,8 +49227,8 @@
               "parameters": [
                 "",
                 "hoa_hai_duong",
-                "chau_phu3.X() - 20",
-                "chau_phu3.Y() - 124",
+                "chau_hai_duong.X() - 20",
+                "chau_hai_duong.Y() - 124",
                 ""
               ]
             },
@@ -49258,7 +49258,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau",
+                "chau_ngu_sac",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -49269,7 +49269,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu",
+                "chau_huong_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -49280,7 +49280,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu2",
+                "chau_hong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -49291,7 +49291,7 @@
                 "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "chau_phu3",
+                "chau_hai_duong",
                 "Animation",
                 "=",
                 "\"xới\""
@@ -49866,9 +49866,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_phu3.X() - 26",
+                    "chau_hai_duong.X() - 26",
                     "=",
-                    "chau_phu3.Y() - 124"
+                    "chau_hai_duong.Y() - 124"
                   ]
                 },
                 {
@@ -50255,7 +50255,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Create Level",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -50539,7 +50538,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         ""
                       ]
                     },
@@ -50548,7 +50547,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -50558,7 +50557,7 @@
                         "value": "Hide"
                       },
                       "parameters": [
-                        "chau_phu"
+                        "chau_huong_duong"
                       ]
                     },
                     {
@@ -50566,7 +50565,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "False"
                       ]
@@ -50576,7 +50575,7 @@
                         "value": "Hide"
                       },
                       "parameters": [
-                        "chau_phu2"
+                        "chau_hong"
                       ]
                     },
                     {
@@ -50584,7 +50583,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "False"
                       ]
@@ -50594,7 +50593,7 @@
                         "value": "Hide"
                       },
                       "parameters": [
-                        "chau_phu3"
+                        "chau_hai_duong"
                       ]
                     },
                     {
@@ -50602,7 +50601,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Var_Active",
                         "False"
                       ]
@@ -50614,7 +50613,7 @@
                       "parameters": [
                         "Var_MainPot_X",
                         "=",
-                        "chau.X()"
+                        "chau_ngu_sac.X()"
                       ]
                     },
                     {
@@ -50624,7 +50623,7 @@
                       "parameters": [
                         "Var_MainPot_Y",
                         "=",
-                        "chau.Y()"
+                        "chau_ngu_sac.Y()"
                       ]
                     },
                     {
@@ -50693,7 +50692,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         ""
                       ]
                     },
@@ -50702,7 +50701,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -50712,7 +50711,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         ""
                       ]
                     },
@@ -50721,7 +50720,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -50731,7 +50730,7 @@
                         "value": "Hide"
                       },
                       "parameters": [
-                        "chau_phu2"
+                        "chau_hong"
                       ]
                     },
                     {
@@ -50739,7 +50738,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "False"
                       ]
@@ -50749,7 +50748,7 @@
                         "value": "Hide"
                       },
                       "parameters": [
-                        "chau_phu3"
+                        "chau_hai_duong"
                       ]
                     },
                     {
@@ -50757,7 +50756,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Var_Active",
                         "False"
                       ]
@@ -50769,7 +50768,7 @@
                       "parameters": [
                         "Var_MainPot_X",
                         "=",
-                        "chau_phu.X()"
+                        "chau_huong_duong.X()"
                       ]
                     },
                     {
@@ -50779,7 +50778,7 @@
                       "parameters": [
                         "Var_MainPot_Y",
                         "=",
-                        "chau_phu.Y()"
+                        "chau_huong_duong.Y()"
                       ]
                     },
                     {
@@ -50848,7 +50847,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         ""
                       ]
                     },
@@ -50857,7 +50856,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -50867,7 +50866,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         ""
                       ]
                     },
@@ -50876,7 +50875,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -50886,7 +50885,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         ""
                       ]
                     },
@@ -50895,7 +50894,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -50905,7 +50904,7 @@
                         "value": "Hide"
                       },
                       "parameters": [
-                        "chau_phu3"
+                        "chau_hai_duong"
                       ]
                     },
                     {
@@ -50913,7 +50912,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Var_Active",
                         "False"
                       ]
@@ -50925,7 +50924,7 @@
                       "parameters": [
                         "Var_MainPot_X",
                         "=",
-                        "chau_phu2.X()"
+                        "chau_hong.X()"
                       ]
                     },
                     {
@@ -50935,7 +50934,7 @@
                       "parameters": [
                         "Var_MainPot_Y",
                         "=",
-                        "chau_phu2.Y()"
+                        "chau_hong.Y()"
                       ]
                     },
                     {
@@ -50994,7 +50993,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         ""
                       ]
                     },
@@ -51003,7 +51002,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -51013,7 +51012,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         ""
                       ]
                     },
@@ -51022,7 +51021,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -51032,7 +51031,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         ""
                       ]
                     },
@@ -51041,7 +51040,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -51051,7 +51050,7 @@
                         "value": "Show"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         ""
                       ]
                     },
@@ -51060,7 +51059,7 @@
                         "value": "SetBooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -51072,7 +51071,7 @@
                       "parameters": [
                         "Var_MainPot_X",
                         "=",
-                        "chau_phu3.X()"
+                        "chau_hai_duong.X()"
                       ]
                     },
                     {
@@ -51082,7 +51081,7 @@
                       "parameters": [
                         "Var_MainPot_Y",
                         "=",
-                        "chau_phu3.Y()"
+                        "chau_hai_duong.Y()"
                       ]
                     },
                     {
@@ -51545,7 +51544,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -51583,7 +51582,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau_phu",
+                            "chau_huong_duong",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -51621,7 +51620,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau_phu2",
+                            "chau_hong",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -51649,7 +51648,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau_phu3",
+                            "chau_hai_duong",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -51903,7 +51902,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -51941,7 +51940,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau_phu",
+                            "chau_huong_duong",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -51979,7 +51978,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau_phu2",
+                            "chau_hong",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -52007,7 +52006,7 @@
                             "value": "AnimatableCapability::AnimatableBehavior::SetName"
                           },
                           "parameters": [
-                            "chau_phu3",
+                            "chau_hai_duong",
                             "Animation",
                             "=",
                             "\"thừa nc\""
@@ -52067,6 +52066,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "cào đất",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -52347,7 +52347,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Animation",
                         "=",
                         "\"xới\""
@@ -52385,7 +52385,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Animation",
                         "=",
                         "\"xới\""
@@ -52423,7 +52423,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Animation",
                         "=",
                         "\"xới\""
@@ -52451,7 +52451,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Animation",
                         "=",
                         "\"xới\""
@@ -52972,7 +52972,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Animation",
                         "=",
                         "\"sau gieo\""
@@ -53010,7 +53010,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Animation",
                         "=",
                         "\"sau gieo\""
@@ -53048,7 +53048,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Animation",
                         "=",
                         "\"sau gieo\""
@@ -53076,7 +53076,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Animation",
                         "=",
                         "\"sau gieo\""
@@ -53261,7 +53261,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::Name"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Animation",
                         "=",
                         "\"thừa nc\""
@@ -53272,7 +53272,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::Name"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Animation",
                         "=",
                         "\"thừa nc\""
@@ -53283,7 +53283,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::Name"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Animation",
                         "=",
                         "\"thừa nc\""
@@ -53294,7 +53294,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::Name"
                       },
                       "parameters": [
-                        "chau_phu3",
+                        "chau_hai_duong",
                         "Animation",
                         "=",
                         "\"thừa nc\""
@@ -54412,7 +54412,7 @@
                       },
                       "parameters": [
                         "cao_dat",
-                        "chau",
+                        "chau_ngu_sac",
                         "",
                         "",
                         ""
@@ -54589,7 +54589,7 @@
                         "value": "AnimatableCapability::AnimatableBehavior::SetName"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Animation",
                         "=",
                         "\"xới\""
@@ -54836,7 +54836,7 @@
                       },
                       "parameters": [
                         "hat_giong",
-                        "chau",
+                        "chau_ngu_sac",
                         "",
                         "",
                         ""
@@ -55142,7 +55142,7 @@
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "Effect",
                             "\"Outline\"",
                             "\"thickness\"",
@@ -55159,7 +55159,7 @@
                             "value": "IsCursorOnObject"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "",
                             "",
                             ""
@@ -55225,7 +55225,7 @@
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "Effect",
                             "\"Outline\"",
                             "\"thickness\"",
@@ -55444,7 +55444,7 @@
                             "value": "CollisionNP"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "binh_nc",
                             "",
                             "",
@@ -55631,7 +55631,7 @@
                           "parameters": [
                             "hoa_tut",
                             "=",
-                            "chau.ZOrder()+2"
+                            "chau_ngu_sac.ZOrder() + 2"
                           ]
                         },
                         {
@@ -56475,7 +56475,7 @@
                             "value": "CollisionNP"
                           },
                           "parameters": [
-                            "chau",
+                            "chau_ngu_sac",
                             "vo_co",
                             "",
                             "",
@@ -57331,7 +57331,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -57693,7 +57693,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -57719,7 +57719,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -57774,8 +57774,8 @@
                   "parameters": [
                     "",
                     "Con_Sâu",
-                    "chau_phu.X() + 40",
-                    "chau_phu.Y() + 20",
+                    "chau_huong_duong.X() + 40",
+                    "chau_huong_duong.Y() + 20",
                     ""
                   ]
                 },
@@ -57865,7 +57865,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -58037,7 +58037,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu",
+                    "chau_huong_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -58111,7 +58111,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -58133,8 +58133,8 @@
                       "parameters": [
                         "",
                         "La_heo",
-                        "chau_phu.X() + 3",
-                        "chau_phu.Y() - 51",
+                        "chau_huong_duong.X() + 3",
+                        "chau_huong_duong.Y() - 51",
                         ""
                       ]
                     },
@@ -58165,8 +58165,8 @@
                       "parameters": [
                         "",
                         "La_heo2",
-                        "chau_phu.X() + 53",
-                        "chau_phu.Y() - 29",
+                        "chau_huong_duong.X() + 53",
+                        "chau_huong_duong.Y() - 29",
                         ""
                       ]
                     },
@@ -58187,8 +58187,8 @@
                       "parameters": [
                         "",
                         "La_heo3",
-                        "chau_phu.X() + 10",
-                        "chau_phu.Y() - 16",
+                        "chau_huong_duong.X() + 10",
+                        "chau_huong_duong.Y() - 16",
                         ""
                       ]
                     },
@@ -58209,8 +58209,8 @@
                       "parameters": [
                         "",
                         "La_heo4",
-                        "chau_phu.X() + 58",
-                        "chau_phu.Y() - 61",
+                        "chau_huong_duong.X() + 58",
+                        "chau_huong_duong.Y() - 61",
                         ""
                       ]
                     },
@@ -58276,7 +58276,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -58352,7 +58352,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu",
+                        "chau_huong_duong",
                         "Var_Active",
                         "True"
                       ]
@@ -58387,7 +58387,7 @@
                       "parameters": [
                         "La_heo",
                         "<=",
-                        "chau_phu.Y() - 60"
+                        "chau_huong_duong.Y() - 60"
                       ]
                     }
                   ],
@@ -58434,7 +58434,7 @@
                       },
                       "parameters": [
                         "La_heo",
-                        "chau_phu.X() - 15",
+                        "chau_huong_duong.X() - 15",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -58483,7 +58483,7 @@
                       },
                       "parameters": [
                         "La_heo2",
-                        "chau_phu.X() + 60",
+                        "chau_huong_duong.X() + 60",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -58532,7 +58532,7 @@
                       },
                       "parameters": [
                         "La_heo3",
-                        "chau_phu.X() + 10",
+                        "chau_huong_duong.X() + 10",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -58581,7 +58581,7 @@
                       },
                       "parameters": [
                         "La_heo4",
-                        "chau_phu.X() + 85",
+                        "chau_huong_duong.X() + 85",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -59148,7 +59148,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -59210,8 +59210,8 @@
                   "parameters": [
                     "",
                     "Bo_level5",
-                    "chau.X() + 40",
-                    "chau.Y() + 30",
+                    "chau_ngu_sac.X() + 40",
+                    "chau_ngu_sac.Y() + 30",
                     ""
                   ]
                 },
@@ -59279,7 +59279,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -59334,8 +59334,8 @@
                   "parameters": [
                     "",
                     "Bo_level5",
-                    "chau.X() + 40",
-                    "chau.Y() + 30",
+                    "chau_ngu_sac.X() + 40",
+                    "chau_ngu_sac.Y() + 30",
                     ""
                   ]
                 },
@@ -59424,7 +59424,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -59590,7 +59590,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -59972,7 +59972,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -60189,7 +60189,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -60223,8 +60223,8 @@
                       "parameters": [
                         "",
                         "ngon_bi_cat",
-                        "chau.X() + 1",
-                        "chau.Y() - 197",
+                        "chau_ngu_sac.X() + 1",
+                        "chau_ngu_sac.Y() - 197",
                         ""
                       ]
                     },
@@ -60255,8 +60255,8 @@
                       "parameters": [
                         "",
                         "canh_tam_yeu",
-                        "chau.X() + 54",
-                        "chau.Y() - 34",
+                        "chau_ngu_sac.X() + 54",
+                        "chau_ngu_sac.Y() - 34",
                         ""
                       ]
                     },
@@ -60287,8 +60287,8 @@
                       "parameters": [
                         "",
                         "canh_vuon",
-                        "chau.X() + 44",
-                        "chau.Y() - 181",
+                        "chau_ngu_sac.X() + 44",
+                        "chau_ngu_sac.Y() - 181",
                         ""
                       ]
                     },
@@ -60342,7 +60342,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -60386,7 +60386,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -60427,8 +60427,8 @@
                       "parameters": [
                         "",
                         "ngon_bi_cat",
-                        "chau.X() + 1",
-                        "chau.Y() - 197",
+                        "chau_ngu_sac.X() + 1",
+                        "chau_ngu_sac.Y() - 197",
                         ""
                       ]
                     },
@@ -60459,8 +60459,8 @@
                       "parameters": [
                         "",
                         "canh_tam_yeu",
-                        "chau.X() + 54",
-                        "chau.Y() - 34",
+                        "chau_ngu_sac.X() + 54",
+                        "chau_ngu_sac.Y() - 34",
                         ""
                       ]
                     },
@@ -60491,8 +60491,8 @@
                       "parameters": [
                         "",
                         "canh_vuon",
-                        "chau.X() + 44",
-                        "chau.Y() - 181",
+                        "chau_ngu_sac.X() + 44",
+                        "chau_ngu_sac.Y() - 181",
                         ""
                       ]
                     },
@@ -60545,7 +60545,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -60636,7 +60636,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -60733,7 +60733,7 @@
                       },
                       "parameters": [
                         "ngon_bi_cat",
-                        "chau.X() - 15",
+                        "chau_ngu_sac.X() - 15",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -60782,7 +60782,7 @@
                       },
                       "parameters": [
                         "canh_tam_yeu",
-                        "chau.X() + 60",
+                        "chau_ngu_sac.X() + 60",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -60831,7 +60831,7 @@
                       },
                       "parameters": [
                         "canh_vuon",
-                        "chau.X() + 90",
+                        "chau_ngu_sac.X() + 90",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -61358,7 +61358,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau",
+                        "chau_ngu_sac",
                         "Var_Active",
                         "True"
                       ]
@@ -61408,7 +61408,7 @@
                       },
                       "parameters": [
                         "canh_vuon",
-                        "chau.X() + 45",
+                        "chau_ngu_sac.X() + 45",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -61599,7 +61599,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -61622,8 +61622,8 @@
                   "parameters": [
                     "",
                     "canh_vuon",
-                    "chau.X() + 46",
-                    "chau.Y() - 150",
+                    "chau_ngu_sac.X() + 46",
+                    "chau_ngu_sac.Y() - 150",
                     ""
                   ]
                 },
@@ -61668,7 +61668,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -61702,8 +61702,8 @@
                   "parameters": [
                     "",
                     "canh_vuon",
-                    "chau.X() + 46",
-                    "chau.Y() - 150",
+                    "chau_ngu_sac.X() + 46",
+                    "chau_ngu_sac.Y() - 150",
                     ""
                   ]
                 },
@@ -61775,7 +61775,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -61923,7 +61923,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -62091,7 +62091,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -62128,7 +62128,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -62151,8 +62151,8 @@
                   "parameters": [
                     "",
                     "mang_nhen",
-                    "chau_phu2.X() + 45",
-                    "chau_phu2.Y() - 50",
+                    "chau_hong.X() + 45",
+                    "chau_hong.Y() - 50",
                     ""
                   ]
                 },
@@ -62185,7 +62185,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -62240,8 +62240,8 @@
                   "parameters": [
                     "",
                     "mang_nhen",
-                    "chau_phu2.X() + 45",
-                    "chau_phu2.Y() - 50",
+                    "chau_hong.X() + 45",
+                    "chau_hong.Y() - 50",
                     ""
                   ]
                 },
@@ -62376,7 +62376,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -62552,7 +62552,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -62582,8 +62582,8 @@
                       "parameters": [
                         "",
                         "nach_la",
-                        "chau_phu2.X() + 15",
-                        "chau_phu2.Y() - 6",
+                        "chau_hong.X() + 15",
+                        "chau_hong.Y() - 6",
                         ""
                       ]
                     },
@@ -62614,8 +62614,8 @@
                       "parameters": [
                         "",
                         "nach_la2",
-                        "chau_phu2.X() + 51",
-                        "chau_phu2.Y() - 38",
+                        "chau_hong.X() + 51",
+                        "chau_hong.Y() - 38",
                         ""
                       ]
                     },
@@ -62646,8 +62646,8 @@
                       "parameters": [
                         "",
                         "nach_la3",
-                        "chau_phu2.X() + 32",
-                        "chau_phu2.Y() - 71",
+                        "chau_hong.X() + 32",
+                        "chau_hong.Y() - 71",
                         ""
                       ]
                     },
@@ -62691,7 +62691,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -62735,7 +62735,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -62776,8 +62776,8 @@
                       "parameters": [
                         "",
                         "nach_la",
-                        "chau_phu2.X() + 15",
-                        "chau_phu2.Y() - 6",
+                        "chau_hong.X() + 15",
+                        "chau_hong.Y() - 6",
                         ""
                       ]
                     },
@@ -62808,8 +62808,8 @@
                       "parameters": [
                         "",
                         "nach_la2",
-                        "chau_phu2.X() + 51",
-                        "chau_phu2.Y() - 38",
+                        "chau_hong.X() + 51",
+                        "chau_hong.Y() - 38",
                         ""
                       ]
                     },
@@ -62840,8 +62840,8 @@
                       "parameters": [
                         "",
                         "nach_la3",
-                        "chau_phu2.X() + 32",
-                        "chau_phu2.Y() - 71",
+                        "chau_hong.X() + 32",
+                        "chau_hong.Y() - 71",
                         ""
                       ]
                     },
@@ -62907,7 +62907,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -62957,7 +62957,7 @@
                       },
                       "parameters": [
                         "nach_la",
-                        "chau_phu2.X() - 15",
+                        "chau_hong.X() - 15",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -62994,7 +62994,7 @@
                       },
                       "parameters": [
                         "nach_la2",
-                        "chau_phu2.X() - 15",
+                        "chau_hong.X() - 15",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -63031,7 +63031,7 @@
                       },
                       "parameters": [
                         "nach_la3",
-                        "chau_phu2.X() + 90",
+                        "chau_hong.X() + 90",
                         "Line_La_Roi.Y() + 20",
                         "280",
                         "1"
@@ -63420,7 +63420,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True",
                     ""
@@ -63764,7 +63764,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -63795,8 +63795,8 @@
                   "parameters": [
                     "",
                     "rệp",
-                    "chau_phu2.X() + 1",
-                    "chau_phu2.Y() - 19",
+                    "chau_hong.X() + 1",
+                    "chau_hong.Y() - 19",
                     ""
                   ]
                 },
@@ -63830,7 +63830,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -63885,8 +63885,8 @@
                   "parameters": [
                     "",
                     "rệp",
-                    "chau_phu2.X() + 1",
-                    "chau_phu2.Y() - 19",
+                    "chau_hong.X() + 1",
+                    "chau_hong.Y() - 19",
                     ""
                   ]
                 },
@@ -63942,7 +63942,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -64116,7 +64116,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -64190,7 +64190,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -64212,8 +64212,8 @@
                       "parameters": [
                         "",
                         "La_dom_den",
-                        "chau_phu2.X() - 4",
-                        "chau_phu2.Y() - 20",
+                        "chau_hong.X() - 4",
+                        "chau_hong.Y() - 20",
                         ""
                       ]
                     },
@@ -64244,8 +64244,8 @@
                       "parameters": [
                         "",
                         "La_dom_den2",
-                        "chau_phu2.X() + 43",
-                        "chau_phu2.Y() - 48",
+                        "chau_hong.X() + 43",
+                        "chau_hong.Y() - 48",
                         ""
                       ]
                     },
@@ -64286,8 +64286,8 @@
                       "parameters": [
                         "",
                         "La_dom_den3",
-                        "chau_phu2.X() - 3",
-                        "chau_phu2.Y() - 50",
+                        "chau_hong.X() - 3",
+                        "chau_hong.Y() - 50",
                         ""
                       ]
                     },
@@ -64318,8 +64318,8 @@
                       "parameters": [
                         "",
                         "La_dom_den4",
-                        "chau_phu2.X() + 47",
-                        "chau_phu2.Y() - 16",
+                        "chau_hong.X() + 47",
+                        "chau_hong.Y() - 16",
                         ""
                       ]
                     },
@@ -64395,7 +64395,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -64424,7 +64424,7 @@
                         "value": "BooleanObjectVariable"
                       },
                       "parameters": [
-                        "chau_phu2",
+                        "chau_hong",
                         "Var_Active",
                         "True"
                       ]
@@ -64448,7 +64448,7 @@
                       "parameters": [
                         "La_dom_den",
                         "<=",
-                        "chau_phu2.Y() - 60"
+                        "chau_hong.Y() - 60"
                       ]
                     }
                   ],
@@ -64495,7 +64495,7 @@
                       },
                       "parameters": [
                         "La_dom_den",
-                        "chau_phu2.X() - 15",
+                        "chau_hong.X() - 15",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -64532,7 +64532,7 @@
                       },
                       "parameters": [
                         "La_dom_den2",
-                        "chau_phu2.X() + 60",
+                        "chau_hong.X() + 60",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -64569,7 +64569,7 @@
                       },
                       "parameters": [
                         "La_dom_den3",
-                        "chau_phu2.X() + 10",
+                        "chau_hong.X() + 10",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -64606,7 +64606,7 @@
                       },
                       "parameters": [
                         "La_dom_den4",
-                        "chau_phu2.X() + 85",
+                        "chau_hong.X() + 85",
                         "Line_La_Roi.Y() + 20",
                         "50",
                         "1"
@@ -65099,7 +65099,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -65125,7 +65125,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -65180,8 +65180,8 @@
                   "parameters": [
                     "",
                     "Canh_tam",
-                    "chau_phu3.X() + 30",
-                    "chau_phu3.Y() - 95",
+                    "chau_hai_duong.X() + 30",
+                    "chau_hai_duong.Y() - 95",
                     ""
                   ]
                 },
@@ -65278,7 +65278,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -65307,7 +65307,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -65359,7 +65359,7 @@
                   },
                   "parameters": [
                     "Canh_tam",
-                    "chau_phu3.X() + 45",
+                    "chau_hai_duong.X() + 45",
                     "Line_La_Roi.Y() + 20",
                     "280",
                     "1"
@@ -65549,7 +65549,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True"
                   ]
@@ -65735,7 +65735,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -66078,7 +66078,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -66110,8 +66110,8 @@
                   "parameters": [
                     "",
                     "rệp",
-                    "chau_phu3.X() + 1",
-                    "chau_phu3.Y() - 19",
+                    "chau_hai_duong.X() + 1",
+                    "chau_hai_duong.Y() - 19",
                     ""
                   ]
                 },
@@ -66145,7 +66145,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -66200,8 +66200,8 @@
                   "parameters": [
                     "",
                     "rệp",
-                    "chau_phu2.X() + 1",
-                    "chau_phu2.Y() - 19",
+                    "chau_hong.X() + 1",
+                    "chau_hong.Y() - 19",
                     ""
                   ]
                 },
@@ -66256,7 +66256,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu3",
+                    "chau_hai_duong",
                     "Var_Active",
                     "True",
                     ""
@@ -66411,7 +66411,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -66445,7 +66445,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -66516,8 +66516,8 @@
                   "parameters": [
                     "",
                     "Bo_level5",
-                    "chau.X() + 40",
-                    "chau.Y() + 30",
+                    "chau_ngu_sac.X() + 40",
+                    "chau_ngu_sac.Y() + 30",
                     ""
                   ]
                 },
@@ -66804,7 +66804,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau",
+                    "chau_ngu_sac",
                     "Var_Active",
                     "True"
                   ]
@@ -67181,7 +67181,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -67523,7 +67523,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -67560,7 +67560,7 @@
                     "value": "BooleanObjectVariable"
                   },
                   "parameters": [
-                    "chau_phu2",
+                    "chau_hong",
                     "Var_Active",
                     "True"
                   ]
@@ -67604,8 +67604,8 @@
                   "parameters": [
                     "",
                     "con_nhen",
-                    "chau_phu2.X() + 40",
-                    "chau_phu2.Y() - 100",
+                    "chau_hong.X() + 40",
+                    "chau_hong.Y() - 100",
                     ""
                   ]
                 },
@@ -93561,7 +93561,7 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "chau",
+          "name": "chau_ngu_sac",
           "persistentUuid": "df6c6a34-7d94-4ddf-919d-dc22056441d9",
           "width": 0,
           "x": 849,
@@ -93577,7 +93577,7 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "chau_phu",
+          "name": "chau_huong_duong",
           "persistentUuid": "75b3be3f-14bd-4ab5-abeb-0d60963bb60c",
           "width": 0,
           "x": 709,
@@ -93593,7 +93593,7 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "chau_phu2",
+          "name": "chau_hong",
           "persistentUuid": "4f17dbe6-ad5c-4780-97ca-c95c42ad0ca3",
           "width": 0,
           "x": 568,
@@ -93609,7 +93609,7 @@
           "height": 0,
           "keepRatio": true,
           "layer": "",
-          "name": "chau_phu3",
+          "name": "chau_hai_duong",
           "persistentUuid": "793e16e9-5141-4ea9-9733-1aa4d388ebd5",
           "width": 0,
           "x": 435,
