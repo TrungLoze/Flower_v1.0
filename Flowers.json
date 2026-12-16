@@ -4764,7 +4764,7 @@
       {
         "file": "assets/level 6-level 10/gđ9.png",
         "kind": "image",
-        "metadata": "{\"extension\":\".png\"}",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/level 6-level 10/gđ9.png\"}",
         "name": "level 6-level 10/gđ9",
         "smoothed": true,
         "userAdded": false
@@ -8490,6 +8490,206 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "héo5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo36.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo14.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo37.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo15.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo16.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo17.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo18.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo19.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo38.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo20.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo21.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo22.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo23.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo24.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo39.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo25.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo26.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo27.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo28.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo29.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo40.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo30.png",
         "smoothed": true,
         "userAdded": false
       }
@@ -15116,7 +15316,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "assets/level 6-level 10/gđ9.png",
+                  "image": "hoa_01.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15133,7 +15333,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo31",
+                  "image": "ngũ sắc héo/Bụi hoa ngũ sắc hơi héo pixel art-1-Photoroom.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15150,7 +15350,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo32",
+                  "image": "ngũ sắc héo/Cây Hoa Pixel Hơi Héo Rực Rỡ-Photoroom.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15167,7 +15367,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo33",
+                  "image": "ngũ sắc héo/Cây Lantana Pixel Đang Héo Rũ-Photoroom.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15184,7 +15384,7 @@
                 },
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "héo34",
+                  "image": "ngũ sắc héo/Cây hoa héo úa nghiêm trọng-Photoroom.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -27596,7 +27796,7 @@
                     "=",
                     "835",
                     "=",
-                    "388"
+                    "391"
                   ]
                 },
                 {
@@ -27999,8 +28199,8 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "942a3484-8306-4772-b652-ef061975fbc3",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -28393,7 +28593,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "thắng",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -28489,6 +28688,18 @@
                     "NewParticlesEmitter2",
                     "Var_MainPot_X + 46",
                     "Var_MainPot_Y - 10",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "hoa_huong_duong",
+                    "754",
+                    "517",
                     ""
                   ]
                 },
@@ -29286,13 +29497,13 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "4898cc36-fef2-4bfa-9fd1-c2da7fbffdbc",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -49246,6 +49457,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Create Level",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -51057,7 +51269,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "cào đất",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -92445,8 +92656,8 @@
           "name": "keo",
           "persistentUuid": "42d3d500-3da2-4e7d-b287-15deac7105c6",
           "width": 0,
-          "x": 300,
-          "y": 328,
+          "x": 287,
+          "y": 329,
           "zOrder": 43,
           "numberProperties": [],
           "stringProperties": [],
@@ -92462,8 +92673,8 @@
           "name": "cao_dat",
           "persistentUuid": "676eace5-456f-48f9-ad0c-c7bbab17a3b1",
           "width": 0,
-          "x": 353,
-          "y": 332,
+          "x": 341,
+          "y": 335,
           "zOrder": 44,
           "numberProperties": [],
           "stringProperties": [],
