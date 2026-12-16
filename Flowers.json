@@ -19829,107 +19829,107 @@
         {
           "persistentUuid": "18fa5027-e587-496f-b129-86578bca4ae0",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "f079fc5d-dd37-4376-9c13-d0d3c9fdebff",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "7bccc541-3ab9-4792-9143-f2cea86aa4dd",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "611ff565-8fb3-4408-8fba-76e129a09294",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "27410ce1-9e05-46f6-823f-3e4323cf0daa",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "a59ae763-755a-48a2-abcd-05d24a37740e",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "0ea8fec6-ab18-4515-947a-69ae4ffd1d6f",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "6018dbab-1c20-4053-a960-d5451f8bbfa4",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "e9c3bf7c-5417-4c1f-a556-3020b792329b",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "4a538006-0eef-479c-9807-d6b898358a73",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "9e75fb2b-99b6-4ae8-bdc8-9e1ebf2c97dc",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "2457fa33-6044-48d4-a384-733d961cc654",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "f50e8fd8-31de-4037-bbae-5c2db01ff259",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "cebcb469-5d40-40c6-9704-3273a9ea4561",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "a8632730-5ab9-4a52-b1fc-1e71966c7ffa",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "9e924d80-21ce-4544-98e5-d533975955e6",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "158cd161-f29a-4896-9ffb-ae2a09a64552",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "4662e672-287d-4d10-8f1f-b6c1238bdf85",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "a6634502-b0ce-4e92-aa3c-2675c74016f3",
           "type": "number",
-          "value": 1
+          "value": 0
         },
         {
           "persistentUuid": "2974d4dd-bfc0-4fcd-b6fb-4d10b09f13f7",
           "type": "number",
-          "value": 1
+          "value": 0
         }
       ]
     },
@@ -21152,6 +21152,53 @@
           ]
         },
         {
+          "disabled": true,
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PanelSpriteButton::PanelSpriteButton::IsClicked"
+              },
+              "parameters": [
+                "LevelButton",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers"
+              },
+              "parameters": [
+                "Var_Unlocked_Level[LevelButton.Var_Number]",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Var_Level_Now",
+                "=",
+                "LevelButton.Var_Number"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Level\"+Var_Level_Now",
+                ""
+              ]
+            }
+          ]
+        },
+        {
           "type": "BuiltinCommonInstructions::Comment",
           "color": {
             "b": 109,
@@ -21241,6 +21288,63 @@
                 "",
                 "\"easeInQuad\"",
                 "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Back_intro",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Var_Unlocked_Level[0]",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Var_Level_Now",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Level0\"",
+                ""
               ]
             }
           ]
@@ -22817,6 +22921,16 @@
                   },
                   "parameters": [
                     "Var_Unlocked_Level[Var_Level_Now + 1]",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Unlocked_Level[0]",
                     "=",
                     "1"
                   ]
