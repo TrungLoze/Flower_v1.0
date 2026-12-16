@@ -9388,6 +9388,14 @@
         "name": "héo105.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "level 1-5/sổ ngũ sắc 1-5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 1-5/sổ ngũ sắc 1-5.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -15044,7 +15052,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 1-5/ngũ sắc.png",
+                  "image": "level 1-5/sổ ngũ sắc 1-5.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -19305,7 +19313,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: Trung bình\n\n",
+      "string": "x2\n\n",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -19328,7 +19336,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: Trung bình\n\n",
+        "text": "x2\n\n",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -19349,7 +19357,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: thấp\nĐèn : trung bình \nLò sưởi: trung bình",
+      "string": "x1       x2       x2",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -19372,7 +19380,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: thấp\nĐèn : trung bình \nLò sưởi: trung bình",
+        "text": "x1       x2       x2",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -19393,7 +19401,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Phân : hữu cơ \nNước : thấp\n",
+      "string": "x1              x2\n\n",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -19416,7 +19424,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Phân : hữu cơ \nNước : thấp\n",
+        "text": "x1              x2\n\n",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -19437,7 +19445,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Nước: cao\nĐèn : thấp",
+      "string": "x3                x1\n",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -19460,7 +19468,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Nước: cao\nĐèn : thấp",
+        "text": "x3                x1\n",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -19481,7 +19489,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Phân : con cò\nĐèn : trung bình \nLò sưởi: cao",
+      "string": "x1        x2        x3",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -19504,7 +19512,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Phân : con cò\nĐèn : trung bình \nLò sưởi: cao",
+        "text": "x1        x2        x3",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -23637,8 +23645,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "490",
+                    "310",
                     ""
                   ]
                 },
@@ -24660,8 +24668,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "490",
+                    "310",
                     ""
                   ]
                 },
@@ -24682,8 +24690,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "440",
+                    "450",
                     ""
                   ]
                 },
@@ -25658,8 +25666,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "490",
+                    "310",
                     ""
                   ]
                 },
@@ -25680,8 +25688,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "440",
+                    "450",
                     ""
                   ]
                 },
@@ -25702,8 +25710,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "780",
+                    "225",
                     ""
                   ]
                 },
@@ -26227,7 +26235,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 1.4790395861757406,
+        "zoomFactor": 1.134371579716097,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -26649,8 +26657,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "490",
+                    "310",
                     ""
                   ]
                 },
@@ -26671,8 +26679,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350",
-                    "410",
+                    "440",
+                    "450",
                     ""
                   ]
                 },
@@ -26693,8 +26701,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "780",
+                    "225",
                     ""
                   ]
                 },
@@ -26715,8 +26723,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "780",
+                    "345",
                     ""
                   ]
                 },
@@ -28117,8 +28125,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ1",
-                    "350",
-                    "250",
+                    "490",
+                    "310",
                     ""
                   ]
                 },
@@ -28139,8 +28147,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ2",
-                    "350\n",
-                    "410",
+                    "440",
+                    "450",
                     ""
                   ]
                 },
@@ -28161,8 +28169,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ3",
-                    "735",
-                    "170",
+                    "780",
+                    "225",
                     ""
                   ]
                 },
@@ -28183,8 +28191,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ4",
-                    "735",
-                    "300",
+                    "780",
+                    "345",
                     ""
                   ]
                 },
@@ -28205,8 +28213,8 @@
                   "parameters": [
                     "",
                     "Text_GĐ5",
-                    "735",
-                    "425",
+                    "780",
+                    "460",
                     ""
                   ]
                 },
