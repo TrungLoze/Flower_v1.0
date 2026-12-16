@@ -8666,7 +8666,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "g.webp",
+                  "image": "p.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -8686,16 +8686,16 @@
                         "y": 0
                       },
                       {
-                        "x": 1344,
+                        "x": 1672,
                         "y": 0
                       },
                       {
-                        "x": 1344,
-                        "y": 756
+                        "x": 1672,
+                        "y": 941
                       },
                       {
                         "x": 0,
-                        "y": 756
+                        "y": 941
                       }
                     ]
                   ]
@@ -8734,16 +8734,16 @@
                         "y": 0
                       },
                       {
-                        "x": 1344,
+                        "x": 1672,
                         "y": 0
                       },
                       {
-                        "x": 1344,
-                        "y": 756
+                        "x": 1672,
+                        "y": 941
                       },
                       {
                         "x": 0,
-                        "y": 756
+                        "y": 941
                       }
                     ]
                   ]
@@ -42190,22 +42190,6 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Lose",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
                     "Var_number_nc",
                     "=",
                     "Var_Win_Nuoc"
@@ -42265,6 +42249,12 @@
                     "=",
                     "Var_Win_Phan_vi_sinh"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -44055,22 +44045,6 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Lose",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
                     "Var_number_nc",
                     "=",
                     "Var_Win_Nuoc"
@@ -44130,6 +44104,12 @@
                     "=",
                     "Var_Win_Phan_vi_sinh"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -44600,7 +44580,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -44643,7 +44623,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 5
             }
           ],
           "stringProperties": [],
@@ -44668,6 +44648,13 @@
             "includeConfig": 0
           },
           "target": "on/off đèn"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "on/off lò"
         },
         {
           "type": "BuiltinCommonInstructions::Link",
@@ -44867,6 +44854,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -45247,22 +45235,6 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Lose",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
                     "Var_number_nc",
                     "=",
                     "Var_Win_Nuoc"
@@ -45322,6 +45294,12 @@
                     "=",
                     "Var_Win_Phan_vi_sinh"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -45792,7 +45770,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -45835,7 +45813,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 5
             }
           ],
           "stringProperties": [],
@@ -45860,6 +45838,13 @@
             "includeConfig": 0
           },
           "target": "on/off đèn"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "on/off lò"
         },
         {
           "type": "BuiltinCommonInstructions::Link",
@@ -46064,6 +46049,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -46486,22 +46472,6 @@
                     "value": "NumberVariable"
                   },
                   "parameters": [
-                    "Lose",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "BuiltinCommonInstructions::Once"
-                  },
-                  "parameters": []
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
                     "Var_number_nc",
                     "=",
                     "Var_Win_Nuoc"
@@ -46561,6 +46531,12 @@
                     "=",
                     "Var_Win_Phan_vi_sinh"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
                 }
               ],
               "actions": [
@@ -53706,6 +53682,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "đèn",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -89984,7 +89961,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.4481978045410365,
+        "zoomFactor": 0.7619362677197614,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
