@@ -8364,6 +8364,54 @@
         "name": "level 11--15/19.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "Object/lát cắt-thiếu nc (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Object/lát cắt-thiếu nc (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt-thiếu nc6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt-thiếu nc.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/lát cắt-thiếu nc (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/lát cắt-thiếu nc (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt-thiếu nc7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt-thiếu nc2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "lát cắt thiếu phân.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "lát cắt thiếu phân.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt-thiếu nc8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt-thiếu nc3.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -9402,7 +9450,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "hạt-thiếu nc4",
+                  "image": "hạt-thiếu nc2.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -9422,11 +9470,11 @@
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 100
                       },
                       {
@@ -9471,11 +9519,11 @@
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 100
                       },
                       {
@@ -9520,11 +9568,11 @@
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 100
                       },
                       {
@@ -15263,7 +15311,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "hạt-thiếu nc5",
+                  "image": "hạt-thiếu nc.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -15283,11 +15331,11 @@
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 0
                       },
                       {
-                        "x": 95,
+                        "x": 92,
                         "y": 100
                       },
                       {
@@ -17514,7 +17562,7 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "lat_cat_re",
+      "name": "lat_cat_phan",
       "persistentUuid": "a5de988d-edcf-4e81-a38b-430013312efc",
       "type": "Sprite",
       "updateIfNotVisible": false,
@@ -17523,7 +17571,7 @@
       "behaviors": [],
       "animations": [
         {
-          "name": "hạt-thiếu nc",
+          "name": "thiếu phân",
           "useMultipleDirections": false,
           "directions": [
             {
@@ -17533,7 +17581,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "hạt-thiếu nc3",
+                  "image": "hạt-thiếu nc3.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -17553,11 +17601,11 @@
                         "y": 0
                       },
                       {
-                        "x": 87,
+                        "x": 95,
                         "y": 0
                       },
                       {
-                        "x": 87,
+                        "x": 95,
                         "y": 100
                       },
                       {
@@ -18247,7 +18295,7 @@
         "objectName": "lat_cat_nuoc"
       },
       {
-        "objectName": "lat_cat_re"
+        "objectName": "lat_cat_phan"
       },
       {
         "objectName": "Light_pic"
@@ -38755,7 +38803,7 @@
           "hidden": true,
           "keepRatio": true,
           "layer": "",
-          "name": "lat_cat_re",
+          "name": "lat_cat_phan",
           "persistentUuid": "3ecc6dc7-0c84-43b4-8128-3e8c175ba9f7",
           "width": 0,
           "x": 712,
@@ -39944,7 +39992,7 @@
                     "value": "Show"
                   },
                   "parameters": [
-                    "lat_cat_re",
+                    "lat_cat_phan",
                     ""
                   ]
                 }
@@ -40055,7 +40103,7 @@
                     "value": "Hide"
                   },
                   "parameters": [
-                    "lat_cat_re"
+                    "lat_cat_phan"
                   ]
                 },
                 {
@@ -40090,7 +40138,7 @@
                     "value": "Show"
                   },
                   "parameters": [
-                    "lat_cat_re",
+                    "lat_cat_phan",
                     ""
                   ]
                 },
@@ -42074,7 +42122,7 @@
           "hidden": true,
           "keepRatio": true,
           "layer": "",
-          "name": "lat_cat_re",
+          "name": "lat_cat_phan",
           "persistentUuid": "d247026f-aad9-43b7-931a-a03fb6fe601a",
           "width": 0,
           "x": 855,
@@ -43409,7 +43457,7 @@
                     "value": "Show"
                   },
                   "parameters": [
-                    "lat_cat_re",
+                    "lat_cat_phan",
                     ""
                   ]
                 }
@@ -43520,7 +43568,7 @@
                     "value": "Hide"
                   },
                   "parameters": [
-                    "lat_cat_re"
+                    "lat_cat_phan"
                   ]
                 },
                 {
@@ -43555,7 +43603,7 @@
                     "value": "Show"
                   },
                   "parameters": [
-                    "lat_cat_re",
+                    "lat_cat_phan",
                     ""
                   ]
                 },
