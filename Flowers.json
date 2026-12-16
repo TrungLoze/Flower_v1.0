@@ -45853,6 +45853,13 @@
           "target": "Bọ"
         },
         {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Rệp sáp"
+        },
+        {
           "type": "BuiltinCommonInstructions::Comment",
           "color": {
             "b": 109,
@@ -60086,6 +60093,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "nhíp",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -60431,6 +60439,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "rệp",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -60606,6 +60615,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
+          "folded": true,
           "name": "Thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -62423,7 +62433,8 @@
                   "parameters": [
                     "chau_phu3",
                     "Var_Active",
-                    "True"
+                    "True",
+                    ""
                   ]
                 }
               ],
@@ -62450,20 +62461,290 @@
                     "False",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_Gap_rep",
+                    "False",
+                    ""
+                  ]
                 }
               ]
             },
             {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 0,
-                "g": 0,
-                "r": 0,
-                "textB": 0,
-                "textG": 0,
-                "textR": 0
-              },
-              "comment": "[CHỜ OBJECT Rep_sap] Thêm ForEach(Rep_sap): gắp bằng Nhip (Var_Gap_rep_sap), theo Nhip.CenterX()/Y(), vứt vào Thung_rac (Var_vut_rep_sap) + Delete(Rep_sap) + RemoveTimer('Rep_sap_xuat_hien')."
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "rệp",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_Gap_rep",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_vut_rep",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "rệp",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_Gap_rep",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_Gap_rep",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_vut_rep",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "=",
+                    "Nhip.CenterX()",
+                    "=",
+                    "Nhip.CenterY()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "rệp",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_vut_rep",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_vut_rep",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Var_Gap_rep",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionTween2"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Tween",
+                    "\"vut\"",
+                    "Thung_rac.CenterX()",
+                    "Thung_rac.CenterY()",
+                    "\"linear\"",
+                    "0.3",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "Tween",
+                    "\"rac\"",
+                    "0.3",
+                    "\"linear\"",
+                    "0.3",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "rệp",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Rep_xuat_hien\""
+                  ]
+                }
+              ]
             }
           ],
           "parameters": []
@@ -62473,7 +62754,7 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
-          "name": "rệp sáp",
+          "name": "rệp",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
@@ -62495,7 +62776,8 @@
                   "parameters": [
                     "chau_phu3",
                     "Var_Active",
-                    "True"
+                    "True",
+                    ""
                   ]
                 }
               ],
@@ -62506,22 +62788,139 @@
                   },
                   "parameters": [
                     "",
-                    "\"Tao_Rep_sap\""
+                    "\"Tao_Rep\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "8"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "rệp",
+                    "chau_phu3.X() + 1",
+                    "chau_phu3.Y() - 19",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Rep_xuat_hien\""
                   ]
                 }
               ]
             },
             {
-              "type": "BuiltinCommonInstructions::Comment",
-              "color": {
-                "b": 0,
-                "g": 0,
-                "r": 0,
-                "textB": 0,
-                "textG": 0,
-                "textR": 0
-              },
-              "comment": "[CHỜ OBJECT Rep_sap] Thêm sự kiện CompareTimer('Tao_Rep_sap', >=, 8) AND SceneInstancesCount(Rep_sap, =, 0) -> Create(Rep_sap, chau_phu3.X() + 20, chau_phu3.Y() - 30), ZOrder=30, ResetTimer('Rep_sap_xuat_hien')."
+              "disabled": true,
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_phu2",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Rep\"",
+                    ">=",
+                    "8"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "rệp",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Rep\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "rệp",
+                    "chau_phu2.X() + 1",
+                    "chau_phu2.Y() - 19",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "rệp",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Rep_xuat_hien\""
+                  ]
+                }
+              ]
             }
           ],
           "parameters": []
@@ -62536,7 +62935,6 @@
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
-              "disabled": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -62556,7 +62954,8 @@
                   "parameters": [
                     "chau_phu3",
                     "Var_Active",
-                    "True"
+                    "True",
+                    ""
                   ]
                 },
                 {
@@ -62565,9 +62964,20 @@
                   },
                   "parameters": [
                     "",
-                    "\"Rep_sap_xuat_hien\"",
+                    "\"Rep_xuat_hien\"",
                     ">=",
                     "11"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "rệp",
+                    ">",
+                    "0"
                   ]
                 },
                 {
@@ -62594,17 +63004,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"Rep_sap_xuat_hien\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ActivateBehavior"
-                  },
-                  "parameters": [
-                    "Nhip",
-                    "Draggable",
-                    "no"
+                    "\"Rep_xuat_hien\""
                   ]
                 },
                 {
@@ -62676,7 +63076,7 @@
                     "loi_thoai",
                     "Text",
                     "=",
-                    "\"Rệp sáp làm hại cây Hải đường.\""
+                    "\"Rệp làm hại lá.\""
                   ]
                 }
               ]
