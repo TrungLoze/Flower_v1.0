@@ -9444,6 +9444,53 @@
         "name": "sổ tay level 6-8.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "nút/back_intro_.mp4",
+        "kind": "video",
+        "metadata": "",
+        "name": "nút/back_intro_.mp4",
+        "userAdded": false
+      },
+      {
+        "file": "nút/Gemini_Generated_Image_7b3d8a3900f9ca7f-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nút/Gemini_Generated_Image_7b3d8a3900f9ca7f-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nút/Gemini_Generated_Image_42063a62b547892d-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nút/Gemini_Generated_Image_42063a62b547892d-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nút/Gemini_Generated_Image_f95672dda12d4d06-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nút/Gemini_Generated_Image_f95672dda12d4d06-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "nút/nút X.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nút/nút X.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -9458,6 +9505,16 @@
       "variables": [],
       "effects": [],
       "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -9614,6 +9671,16 @@
       ],
       "behaviors": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
+        {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
           "ShouldCheckHovering": true,
@@ -9734,7 +9801,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "",
@@ -9851,6 +9929,16 @@
       ],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -10558,7 +10646,18 @@
       "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "relativeToOriginalWindowSize": true,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "string": "MÀN: ",
       "font": "",
       "textAlignment": "left",
@@ -10600,7 +10699,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "relativeToOriginalWindowSize": true,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "Return",
@@ -10953,7 +11063,18 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "bth",
@@ -11211,6 +11332,7 @@
       "variables": [
         {
           "name": "Variable",
+          "persistentUuid": "eba98997-6b36-4cb3-a2c4-8838005f2b08",
           "type": "number",
           "value": 0
         }
@@ -11230,6 +11352,16 @@
         }
       ],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -11319,6 +11451,16 @@
       ],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
@@ -12298,6 +12440,16 @@
       ],
       "behaviors": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
+        {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
           "checkCollisionMask": true
@@ -12618,6 +12770,16 @@
       "effects": [],
       "behaviors": [
         {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "useLegacyBottomAndRightAnchors": false
+        },
+        {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
           "checkCollisionMask": true
@@ -12755,6 +12917,16 @@
       ],
       "behaviors": [
         {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "useLegacyBottomAndRightAnchors": false
+        },
+        {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
           "checkCollisionMask": true
@@ -12878,6 +13050,16 @@
       ],
       "effects": [],
       "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
@@ -13015,6 +13197,16 @@
         }
       ],
       "behaviors": [
+        {
+          "bottomEdgeAnchor": 2,
+          "leftEdgeAnchor": 2,
+          "name": "Anchor",
+          "rightEdgeAnchor": 2,
+          "topEdgeAnchor": 2,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "relativeToOriginalWindowSize": true,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -13255,6 +13447,16 @@
         }
       ],
       "behaviors": [
+        {
+          "bottomEdgeAnchor": 2,
+          "leftEdgeAnchor": 1,
+          "name": "Anchor",
+          "rightEdgeAnchor": 1,
+          "topEdgeAnchor": 2,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "relativeToOriginalWindowSize": true,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
@@ -13543,7 +13745,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "win (1)",
@@ -13654,7 +13867,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "name": "Anchor",
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "khung",
@@ -13718,7 +13942,18 @@
       "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "name": "Anchor",
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "string": "HOÀN THÀNH HƯỚNG DẪN",
       "font": "",
       "textAlignment": "center",
@@ -13762,7 +13997,18 @@
       "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "string": "Bạn đã sẵn sàng hành trình gieo trồng!",
       "font": "",
       "textAlignment": "center",
@@ -13807,6 +14053,16 @@
       "variables": [],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -13860,6 +14116,16 @@
       "variables": [],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -13940,6 +14206,16 @@
       ],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -14422,7 +14698,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "leftEdgeAnchor": 1,
+          "name": "Anchor",
+          "rightEdgeAnchor": 1,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "NewSprite",
@@ -15038,7 +15325,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "Sổ tay chăm hoa đáng yêu-Photoroom",
@@ -15350,7 +15648,18 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "leftEdgeAnchor": 1,
+          "name": "Anchor",
+          "rightEdgeAnchor": 1,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "khung lời nhân vật",
@@ -15413,6 +15722,16 @@
       "variables": [],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -16368,7 +16687,18 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "bth",
@@ -17121,7 +17451,18 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "bth",
@@ -17531,6 +17872,16 @@
       "variables": [],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -18063,6 +18414,16 @@
       "effects": [],
       "behaviors": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
+        {
           "name": "Flash",
           "type": "Flash::Flash",
           "HalfPeriodTime": 0.1,
@@ -18564,7 +18925,18 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [],
+      "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
       "animations": [
         {
           "name": "bth",
@@ -18958,6 +19330,16 @@
       "variables": [],
       "effects": [],
       "behaviors": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior",
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "useLegacyBottomAndRightAnchors": false
+        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -19568,6 +19950,140 @@
         "lineHeight": 0,
         "color": "0;0;0"
       }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Che",
+      "persistentUuid": "3879229d-a3f6-4f3a-b30d-7d2295bcdf21",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "bottomEdgeAnchor": 4,
+          "leftEdgeAnchor": 4,
+          "name": "Anchor",
+          "relativeToOriginalWindowSize": true,
+          "rightEdgeAnchor": 4,
+          "topEdgeAnchor": 4,
+          "type": "AnchorBehavior::AnchorBehavior",
+          "useLegacyBottomAndRightAnchors": false
+        }
+      ],
+      "animations": [
+        {
+          "name": "NewSprite",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 64,
+                        "y": 0
+                      },
+                      {
+                        "x": 64,
+                        "y": 64
+                      },
+                      {
+                        "x": 0,
+                        "y": 64
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "Tắt_sổ",
+      "persistentUuid": "5a7645ff-4845-44f3-aa81-0474b69f5a6f",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nút/nút X.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 103,
+                        "y": 102
+                      },
+                      {
+                        "x": 1945,
+                        "y": 102
+                      },
+                      {
+                        "x": 1945,
+                        "y": 1946
+                      },
+                      {
+                        "x": 103,
+                        "y": 1946
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
@@ -19661,6 +20177,9 @@
         "objectName": "lò_tut"
       },
       {
+        "objectName": "lò"
+      },
+      {
         "objectName": "hat_giong"
       },
       {
@@ -19680,9 +20199,6 @@
       },
       {
         "objectName": "khung_duoi"
-      },
-      {
-        "objectName": "lò"
       },
       {
         "objectName": "Con_Sâu"
@@ -19785,6 +20301,12 @@
       },
       {
         "objectName": "Text_GĐ5"
+      },
+      {
+        "objectName": "Che"
+      },
+      {
+        "objectName": "Tắt_sổ"
       }
     ]
   },
@@ -19885,12 +20407,12 @@
         {
           "persistentUuid": "18fa5027-e587-496f-b129-86578bca4ae0",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "f079fc5d-dd37-4376-9c13-d0d3c9fdebff",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
@@ -20162,8 +20684,8 @@
     {
       "b": 255,
       "disableInputWhenNotFocused": true,
-      "mangledName": "Main_32Menu",
-      "name": "Main Menu",
+      "mangledName": "Intro",
+      "name": "Intro",
       "r": 247,
       "renderer3DWorldScale": 100,
       "standardSortMethod": true,
@@ -20182,7 +20704,702 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.8993607583666631,
+        "zoomFactor": 1.0615714305219974,
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "NewVideo",
+          "persistentUuid": "d49cbd16-74e0-4695-aaaf-10265c6b12ef",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0.986842105263,
+          "height": 100,
+          "layer": "",
+          "name": "Bắt_đầu",
+          "persistentUuid": "2cd40105-68e3-417b-a450-9ed4d0a6e719",
+          "width": 300,
+          "x": 500,
+          "y": 350,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 88,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Thoát",
+          "persistentUuid": "c70e3e54-1149-4793-a59b-a9ca12d916e5",
+          "width": 264,
+          "x": 515,
+          "y": 550,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 90,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Hướng_dẫn",
+          "persistentUuid": "3ab81eca-e518-48a1-9ed1-97239529ed37",
+          "width": 270,
+          "x": 511,
+          "y": 450,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "assetStoreId": "",
+          "name": "NewVideo",
+          "persistentUuid": "9b2fd48e-5679-4efe-ba49-686c3b6f8580",
+          "type": "Video::VideoObject",
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
+          "content": {
+            "opacity": 255,
+            "loop": true,
+            "volume": 100,
+            "videoResource": "nút/back_intro_.mp4"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Bắt_đầu",
+          "persistentUuid": "b6c44b6b-9191-4d11-9ab3-e333ae6b5216",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "nút/Gemini_Generated_Image_7b3d8a3900f9ca7f-Photoroom.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 335,
+                            "y": 96
+                          },
+                          {
+                            "x": 2072,
+                            "y": 96
+                          },
+                          {
+                            "x": 2072,
+                            "y": 701
+                          },
+                          {
+                            "x": 335,
+                            "y": 701
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Thoát",
+          "persistentUuid": "d7a96fd5-f54d-4a3f-9221-1b1a113c4342",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "nút/Gemini_Generated_Image_42063a62b547892d-Photoroom.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 239,
+                            "y": 45
+                          },
+                          {
+                            "x": 2183,
+                            "y": 45
+                          },
+                          {
+                            "x": 2183,
+                            "y": 731
+                          },
+                          {
+                            "x": 239,
+                            "y": 731
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Hướng_dẫn",
+          "persistentUuid": "994b90f6-5689-4ceb-81da-53ae96a74115",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "nút/Gemini_Generated_Image_f95672dda12d4d06-Photoroom.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 232,
+                            "y": 44
+                          },
+                          {
+                            "x": 2189,
+                            "y": 44
+                          },
+                          {
+                            "x": 2189,
+                            "y": 733
+                          },
+                          {
+                            "x": 232,
+                            "y": 733
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "NewVideo"
+          },
+          {
+            "objectName": "Bắt_đầu"
+          },
+          {
+            "objectName": "Thoát"
+          },
+          {
+            "objectName": "Hướng_dẫn"
+          }
+        ]
+      },
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Video::Play"
+              },
+              "parameters": [
+                "NewVideo"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Click"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Bắt_đầu",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Unlocked_Level[0]",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Level_Now",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Level0\"",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Var_Unlocked_Level[0]",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Scene Level\"",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Hướng_dẫn",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Var_Level_Now",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Level0\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Thoát",
+                "",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Quit"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "AutoTyping",
+          "type": "AutoTyping::AutoTyping"
+        },
+        {
+          "name": "ButtonFSM",
+          "type": "ButtonStates::ButtonFSM"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flash",
+          "type": "Flash::Flash"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        },
+        {
+          "name": "Tween",
+          "type": "Tween::TweenBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "Scene_32Level",
+      "name": "Scene Level",
+      "r": 247,
+      "renderer3DWorldScale": 100,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 249,
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridDepth": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridOffsetZ": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 0.9296875000000014,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -20200,7 +21417,7 @@
           "name": "BackGroud",
           "persistentUuid": "fad2c68d-cc71-46a6-aea7-2c7538b9950a",
           "width": 1280,
-          "x": 1280,
+          "x": 0,
           "y": 0,
           "zOrder": 1,
           "numberProperties": [
@@ -20215,29 +21432,6 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 150,
-          "height": 117,
-          "keepRatio": true,
-          "layer": "",
-          "name": "LevelButton",
-          "persistentUuid": "fb41eedf-41ef-4a53-8b2d-2c714ee3e2d5",
-          "width": 117,
-          "x": 1833,
-          "y": 344,
-          "zOrder": 2,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": [
-            {
-              "name": "Var_Number",
-              "type": "number",
-              "value": 0
-            }
-          ]
-        },
-        {
-          "angle": 0,
-          "customSize": true,
           "depth": 89.04347826086956,
           "height": 66.78260869565216,
           "keepRatio": true,
@@ -20245,7 +21439,7 @@
           "name": "LevelButton",
           "persistentUuid": "e57d94f8-c22a-40a3-8f11-78efbfa0f297",
           "width": 64,
-          "x": 1625,
+          "x": 345,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20268,7 +21462,7 @@
           "name": "LevelButton",
           "persistentUuid": "1cb4168a-8473-4bc9-ab84-b52aa555ef82",
           "width": 64,
-          "x": 1550,
+          "x": 270,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20291,7 +21485,7 @@
           "name": "LevelButton",
           "persistentUuid": "d2556bfb-75c6-422f-bf24-c2174744ceaf",
           "width": 64,
-          "x": 1700,
+          "x": 420,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20314,7 +21508,7 @@
           "name": "LevelButton",
           "persistentUuid": "ca4ad392-fc45-41a5-b0fd-6d689fa82a41",
           "width": 64,
-          "x": 1550,
+          "x": 270,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20337,7 +21531,7 @@
           "name": "LevelButton",
           "persistentUuid": "793e81a1-e710-4f6d-a7cc-04d32f2759c1",
           "width": 64,
-          "x": 1625,
+          "x": 345,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20360,7 +21554,7 @@
           "name": "LevelButton",
           "persistentUuid": "4ad44c7c-9391-48bc-b712-16fac33c4c25",
           "width": 64,
-          "x": 1475,
+          "x": 195,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20383,7 +21577,7 @@
           "name": "LevelButton",
           "persistentUuid": "d3a801a1-54c7-4df1-a2c9-102e16d76581",
           "width": 64,
-          "x": 1775,
+          "x": 495,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20406,7 +21600,7 @@
           "name": "LevelButton",
           "persistentUuid": "1f077186-1886-4865-a906-82e395e012e5",
           "width": 64,
-          "x": 1475,
+          "x": 195,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20429,7 +21623,7 @@
           "name": "LevelButton",
           "persistentUuid": "a0f82a75-8c9a-4a8e-a9a8-004f76762cf6",
           "width": 64,
-          "x": 1775,
+          "x": 495,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20452,7 +21646,7 @@
           "name": "LevelButton",
           "persistentUuid": "dcb3e8de-92f4-466c-bec7-ed7666bbabbc",
           "width": 64,
-          "x": 1700,
+          "x": 420,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20475,7 +21669,7 @@
           "name": "LevelButton",
           "persistentUuid": "3970045e-27a9-48db-9eba-0cc6e8e7ff8a",
           "width": 64,
-          "x": 1950,
+          "x": 670,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20498,7 +21692,7 @@
           "name": "LevelButton",
           "persistentUuid": "74461973-084f-4af1-9e55-4dc7d5508182",
           "width": 64,
-          "x": 2025,
+          "x": 745,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20521,7 +21715,7 @@
           "name": "LevelButton",
           "persistentUuid": "9c4f88de-b37f-4aaf-bf17-782e562f16e2",
           "width": 64,
-          "x": 2100,
+          "x": 820,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20544,7 +21738,7 @@
           "name": "LevelButton",
           "persistentUuid": "afdcd443-5b4b-4a06-8cfe-aa5bda6ede9f",
           "width": 64,
-          "x": 2175,
+          "x": 895,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20567,7 +21761,7 @@
           "name": "LevelButton",
           "persistentUuid": "f38ebfca-5991-4362-a6b5-9f536b9afd6c",
           "width": 64,
-          "x": 2250,
+          "x": 970,
           "y": 275,
           "zOrder": 2,
           "numberProperties": [],
@@ -20590,7 +21784,7 @@
           "name": "LevelButton",
           "persistentUuid": "bca896a6-2be6-42e4-9c67-1e72fbeb07ef",
           "width": 64,
-          "x": 1950,
+          "x": 670,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20613,7 +21807,7 @@
           "name": "LevelButton",
           "persistentUuid": "d869faa1-2b67-4d21-896a-483164157d01",
           "width": 64,
-          "x": 2025,
+          "x": 745,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20636,7 +21830,7 @@
           "name": "LevelButton",
           "persistentUuid": "c5ca78aa-be3b-4f59-a4db-c8d75bdf0e2f",
           "width": 64,
-          "x": 2100,
+          "x": 820,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20659,7 +21853,7 @@
           "name": "LevelButton",
           "persistentUuid": "38924521-576f-419c-b93a-440c65aa2e3a",
           "width": 64,
-          "x": 2175,
+          "x": 895,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20682,7 +21876,7 @@
           "name": "LevelButton",
           "persistentUuid": "1568a4d1-2769-43ce-b2af-a24018994a7d",
           "width": 64,
-          "x": 2250,
+          "x": 970,
           "y": 470,
           "zOrder": 2,
           "numberProperties": [],
@@ -20697,23 +21891,6 @@
         },
         {
           "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 720.382775119,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Back_intro",
-          "persistentUuid": "2419a010-2c32-42d9-8a73-7533cab1cc57",
-          "width": 1280,
-          "x": 0,
-          "y": 0,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
           "customSize": false,
           "height": 0,
           "keepRatio": true,
@@ -20721,7 +21898,7 @@
           "name": "Back",
           "persistentUuid": "cad934fe-d98b-45b2-af1e-3c4e7e8e712e",
           "width": 0,
-          "x": 1305,
+          "x": 25,
           "y": 23,
           "zOrder": 5,
           "numberProperties": [],
@@ -20737,7 +21914,7 @@
           "name": "Back_intro",
           "persistentUuid": "1fef00c5-9afe-407e-8088-cba60da3a86b",
           "width": 1280,
-          "x": 1280,
+          "x": 0,
           "y": 0,
           "zOrder": 0,
           "numberProperties": [
@@ -20760,7 +21937,18 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -20876,7 +22064,18 @@
             }
           ],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
           "content": {
             "LabelText": "0",
             "PressedLabelOffsetY": 2
@@ -20891,7 +22090,18 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 4,
+              "leftEdgeAnchor": 4,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 4,
+              "topEdgeAnchor": 4,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
           "animations": [
             {
               "name": "",
@@ -21000,7 +22210,18 @@
           "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": [],
+          "behaviors": [
+            {
+              "bottomEdgeAnchor": 1,
+              "leftEdgeAnchor": 1,
+              "name": "Anchor",
+              "relativeToOriginalWindowSize": true,
+              "rightEdgeAnchor": 1,
+              "topEdgeAnchor": 1,
+              "type": "AnchorBehavior::AnchorBehavior",
+              "useLegacyBottomAndRightAnchors": false
+            }
+          ],
           "animations": [
             {
               "name": "NewSprite",
@@ -21267,6 +22488,7 @@
           "comment": "CLICK"
         },
         {
+          "disabled": true,
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -21334,21 +22556,18 @@
           "actions": [
             {
               "type": {
-                "value": "Tween::TweenCameraPosition2"
+                "value": "Scene"
               },
               "parameters": [
                 "",
-                "\"Camera tween\"",
-                "Back_intro.CenterX()",
-                "Back_intro.CenterY()",
-                "",
-                "\"easeInQuad\"",
-                "1"
+                "\"Intro\"",
+                ""
               ]
             }
           ]
         },
         {
+          "disabled": true,
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -21474,6 +22693,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -22133,7 +23356,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"Main Menu\"",
+                    "\"Scene Level\"",
                     ""
                   ]
                 }
@@ -23013,7 +24236,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"Main Menu\"",
+                    "\"Scene Level\"",
                     ""
                   ]
                 }
@@ -23163,6 +24386,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -23733,18 +24960,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -24150,6 +25365,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -24778,18 +25997,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -25196,6 +26403,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -25798,18 +27009,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -26214,6 +27413,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -26811,18 +28014,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -27395,6 +28586,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -28301,18 +29496,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -29028,6 +30211,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -29519,18 +30706,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -30308,6 +31483,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -30942,18 +32121,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -31360,6 +32527,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -32037,18 +33208,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -32464,6 +33623,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -33193,18 +34356,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -34012,6 +35163,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -34748,18 +35903,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -35205,6 +36348,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -35721,18 +36868,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -36138,6 +37273,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -36814,18 +37953,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -37590,6 +38717,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -38334,18 +39465,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -38894,6 +40013,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -39631,18 +40754,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -40125,6 +41236,10 @@
         }
       ],
       "behaviorsSharedData": [
+        {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -40899,18 +42014,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -42073,6 +43176,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -42649,18 +43756,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -43439,6 +44534,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -44124,18 +45223,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -45290,6 +46377,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -46008,18 +47099,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -47176,6 +48255,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -47934,18 +49017,6 @@
                 }
               ],
               "actions": [
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
                 {
                   "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
@@ -49107,6 +50178,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -49886,18 +50961,6 @@
               "actions": [
                 {
                   "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "book",
-                    "=",
-                    "-5",
-                    "=",
-                    "209"
-                  ]
-                },
-                {
-                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
@@ -50364,6 +51427,10 @@
       ],
       "behaviorsSharedData": [
         {
+          "name": "Anchor",
+          "type": "AnchorBehavior::AnchorBehavior"
+        },
+        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -50414,7 +51481,10 @@
     "folderName": "__ROOT",
     "children": [
       {
-        "itemName": "Main Menu"
+        "itemName": "Intro"
+      },
+      {
+        "itemName": "Scene Level"
       },
       {
         "itemName": "Level0"
@@ -50491,6 +51561,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "Create Level",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -51389,7 +52460,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"Main Menu\"",
+                    "\"Scene Level\"",
                     ""
                   ]
                 }
@@ -51403,11 +52474,100 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Book",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Che"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Che",
+                    "Opacity",
+                    "=",
+                    "175"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Che",
+                    "=",
+                    "51"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Tắt_sổ"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject"
+                  },
+                  "parameters": [
+                    "Tắt_sổ",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
@@ -51436,6 +52596,24 @@
                   "parameters": [
                     "",
                     "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Che",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Tắt_sổ",
+                    ""
                   ]
                 }
               ]
@@ -51468,6 +52646,34 @@
                   "parameters": [
                     "",
                     "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Che"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Tắt_sổ"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "book",
+                    "=",
+                    "-27",
+                    "=",
+                    "209"
                   ]
                 }
               ]
@@ -53465,7 +54671,7 @@
                       },
                       "parameters": [
                         "",
-                        "\"Main Menu\"",
+                        "\"Scene Level\"",
                         ""
                       ]
                     }
@@ -93470,6 +94676,1028 @@
         }
       ],
       "eventsBasedObjects": []
+    },
+    {
+      "author": "Entropy, @VictrisGames",
+      "category": "Movement",
+      "dimension": "2D",
+      "extensionNamespace": "",
+      "fullName": "Boomerang",
+      "gdevelopVersion": ">=5.5.222",
+      "helpPath": "",
+      "iconUrl": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMS8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9HcmFwaGljcy9TVkcvMS4xL0RURC9zdmcxMS5kdGQiPjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmVyc2lvbj0iMS4xIiBpZD0ibWRpLWJvb21lcmFuZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGQ9Ik0xMCAySDRDMi45IDIgMiAyLjkgMiA0UzIuOSA2IDQgNkg4TDEwIDJNMTggMkMyMC4yIDIgMjIgMy44IDIyIDZWMTJMMTggMTRDMTggOS42IDE0LjQgNiAxMCA2TDEyIDJIMThNMTggMjBWMTZMMjIgMTRWMjBDMjIgMjEuMSAyMS4xIDIyIDIwIDIyUzE4IDIxLjEgMTggMjBaIiAvPjwvc3ZnPg==",
+      "name": "Boomerang",
+      "previewIconUrl": "https://resources.gdevelop-app.com/assets/Icons/boomerang.svg",
+      "shortDescription": "Throw objects that return to thrower after set time or on command.",
+      "version": "1.1.1",
+      "description": [
+        "Throw an object that returns to the thrower after a length of time, or when an action is used to return it.",
+        "",
+        "How to throw a boomerang: ",
+        "- Create a bomerang object that has this behavior",
+        "- Use one of the \"Throw boomerang...\" actions",
+        "- Run the \"Track location of thrower\" action every frame so the boomerang returns correctly",
+        "",
+        "Tips:",
+        "- If you want the boomerang to bounce off objects, check for collisions and then use the action \"Send boomerang back to thrower\""
+      ],
+      "origin": {
+        "identifier": "Boomerang",
+        "name": "gdevelop-extension-store"
+      },
+      "tags": [
+        "boomerang",
+        "throw",
+        "attack",
+        "projectile",
+        "ricochet",
+        "rebound",
+        "launch"
+      ],
+      "authorIds": [
+        "q8ubdigLvIRXLxsJDDTaokO41mc2",
+        "gqDaZjCfevOOxBYkK6zlhtZnXCg1"
+      ],
+      "dependencies": [],
+      "globalVariables": [],
+      "sceneVariables": [],
+      "eventsFunctions": [],
+      "eventsFunctionsFolderStructure": {
+        "folderName": "__ROOT"
+      },
+      "eventsBasedBehaviors": [
+        {
+          "description": "Throw an object that returns to the thrower like a boomerang.",
+          "fullName": "Boomerang",
+          "helpPath": "",
+          "iconUrl": "",
+          "name": "Boomerang",
+          "objectType": "",
+          "previewIconUrl": "",
+          "searchPhrases": [
+            "throw a boomerang that comes back",
+            "returning weapon",
+            "thrown axe or disc returning to the player"
+          ],
+          "eventsFunctions": [
+            {
+              "fullName": "",
+              "functionType": "Action",
+              "name": "doStepPreEvents",
+              "sentence": "",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Check if it is time for the boomerang to head back to thrower"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "inverted": true,
+                        "value": "Boomerang::Boomerang::IsBoomerangReturning"
+                      },
+                      "parameters": [
+                        "Object",
+                        "Behavior",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ObjectTimer"
+                      },
+                      "parameters": [
+                        "Object",
+                        "\"__Boomerang_ReturnTimeTimer\"",
+                        "ReturnTime"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Boomerang::Boomerang::ReturnBoomerang"
+                      },
+                      "parameters": [
+                        "Object",
+                        "Behavior",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Boomerang should head back toward thrower"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "Boomerang::Boomerang::IsBoomerangReturning"
+                      },
+                      "parameters": [
+                        "Object",
+                        "Behavior",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [],
+                  "events": [
+                    {
+                      "type": "BuiltinCommonInstructions::Comment",
+                      "color": {
+                        "b": 109,
+                        "g": 230,
+                        "r": 255,
+                        "textB": 0,
+                        "textG": 0,
+                        "textR": 0
+                      },
+                      "comment": "Use an instant force so boomerang can't miss the thrower"
+                    },
+                    {
+                      "type": "BuiltinCommonInstructions::Standard",
+                      "conditions": [],
+                      "actions": [
+                        {
+                          "type": {
+                            "value": "AddForceTowardPosition"
+                          },
+                          "parameters": [
+                            "Object",
+                            "ThrowerX",
+                            "ThrowerY",
+                            "ThrowSpeed",
+                            "0"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Always rotate boomerang"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Rotate"
+                      },
+                      "parameters": [
+                        "Object",
+                        "Rotation",
+                        ""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "description": "Throw boomerang toward an angle.",
+              "fullName": "Throw boomerang toward an angle",
+              "functionType": "Action",
+              "name": "ThrowBoomerangAngle",
+              "sentence": "Throw boomerang _PARAM0_ toward angle _PARAM2_ degrees, speed of _PARAM3_ pixels per second, rotating _PARAM5_ degrees per second, and send boomerang back after of _PARAM4_ seconds",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Set properties of boomerang"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ThrowSpeed",
+                        "=",
+                        "NewThrowSpeed"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ReturnTime",
+                        "=",
+                        "NewReturnTime"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Rotation",
+                        "=",
+                        "NewRotationSpeed"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanVariable"
+                      },
+                      "parameters": [
+                        "BoomerangReturning",
+                        "False",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Use a permanent force to move boomerang until it is stopped"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AddForceAL"
+                      },
+                      "parameters": [
+                        "Object",
+                        "Angle",
+                        "NewThrowSpeed",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Make boomerang appear to travel in a narrow ellipse"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetY"
+                      },
+                      "parameters": [
+                        "Object",
+                        "-",
+                        "Object.Height()/2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Reset the timer of the boomerang"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ResetObjectTimer"
+                      },
+                      "parameters": [
+                        "Object",
+                        "\"__Boomerang_ReturnTimeTimer\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                },
+                {
+                  "description": "Angle (degrees)",
+                  "name": "Angle",
+                  "type": "expression"
+                },
+                {
+                  "description": "Throw speed (pixels per second)",
+                  "name": "NewThrowSpeed",
+                  "type": "expression"
+                },
+                {
+                  "description": "Time before changing directions (seconds)",
+                  "name": "NewReturnTime",
+                  "type": "expression"
+                },
+                {
+                  "description": "Rotation (degrees per second)",
+                  "name": "NewRotationSpeed",
+                  "type": "expression"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "description": "Throw boomerang toward a position.",
+              "fullName": "Throw boomerang toward a position",
+              "functionType": "Action",
+              "name": "ThrowBoomerangPosition",
+              "sentence": "Throw boomerang _PARAM0_ toward _PARAM2_;_PARAM3_ at a speed of _PARAM4_ pixels per second, rotating _PARAM6_ degrees per second, and send boomerang back after of _PARAM5_ seconds",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Set properties of boomerang"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ThrowSpeed",
+                        "=",
+                        "NewThrowSpeed"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ReturnTime",
+                        "=",
+                        "NewReturnTime"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "Rotation",
+                        "=",
+                        "NewRotationSpeed"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanVariable"
+                      },
+                      "parameters": [
+                        "BoomerangReturning",
+                        "False",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Use a permanent force to move boomerang until it is stopped"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "AddForceTowardPosition"
+                      },
+                      "parameters": [
+                        "Object",
+                        "PositionX",
+                        "PositionY",
+                        "NewThrowSpeed",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Make boomerang appear to travel in a narrow ellipse"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetY"
+                      },
+                      "parameters": [
+                        "Object",
+                        "-",
+                        "Object.Height()/2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Reset the timer of the boomerang"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ResetObjectTimer"
+                      },
+                      "parameters": [
+                        "Object",
+                        "\"__Boomerang_ReturnTimeTimer\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                },
+                {
+                  "description": "Target X position",
+                  "name": "PositionX",
+                  "type": "expression"
+                },
+                {
+                  "description": "Target Y position",
+                  "name": "PositionY",
+                  "type": "expression"
+                },
+                {
+                  "description": "Throw speed (pixels per second)",
+                  "name": "NewThrowSpeed",
+                  "type": "expression"
+                },
+                {
+                  "description": "Time before changing directions (seconds)",
+                  "name": "NewReturnTime",
+                  "type": "expression"
+                },
+                {
+                  "description": "Rotation (degrees per second)",
+                  "name": "NewRotationSpeed",
+                  "type": "expression"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "description": "Send boomerang back to thrower.",
+              "fullName": "Send boomerang back to thrower",
+              "functionType": "Action",
+              "name": "ReturnBoomerang",
+              "sentence": "Send boomerang _PARAM0_ back to thrower",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "RemoveObjectTimer"
+                      },
+                      "parameters": [
+                        "Object",
+                        "\"__Boomerang_ReturnTimeTimer\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetBooleanVariable"
+                      },
+                      "parameters": [
+                        "BoomerangReturning",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Stop the permanent force that was used to send the boomerang outward"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ClearForces"
+                      },
+                      "parameters": [
+                        "Object"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Comment",
+                  "color": {
+                    "b": 109,
+                    "g": 230,
+                    "r": 255,
+                    "textB": 0,
+                    "textG": 0,
+                    "textR": 0
+                  },
+                  "comment": "Make boomerang appear to travel in a narrow ellipse"
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetY"
+                      },
+                      "parameters": [
+                        "Object",
+                        "+",
+                        "Object.Height()/2"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "description": "Set amount of time before boomerang changes directions (seconds).",
+              "fullName": "Set amount of time before boomerang changes directions",
+              "functionType": "Action",
+              "name": "SetReturnTime",
+              "sentence": "Set amount of time before _PARAM0_ changes directions to _PARAM2_ (seconds)",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ReturnTime",
+                        "=",
+                        "Value"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                },
+                {
+                  "description": "Time before boomerange changes direction (seconds)",
+                  "name": "Value",
+                  "type": "expression"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "description": "Track position of boomerang thrower.",
+              "fullName": "Track position of boomerang thrower",
+              "functionType": "Action",
+              "name": "TrackingThrower",
+              "sentence": "Track position of thrower _PARAM2_ who threw boomerang _PARAM0_",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ThrowerX",
+                        "=",
+                        "Thrower.CenterX()"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "ThrowerY",
+                        "=",
+                        "Thrower.CenterY()"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                },
+                {
+                  "description": "Thrower",
+                  "name": "Thrower",
+                  "type": "objectList"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "description": "Boomerang is returning to thrower.",
+              "fullName": "Boomerang is returning to thrower",
+              "functionType": "Condition",
+              "name": "IsBoomerangReturning",
+              "sentence": "Boomerang _PARAM0_ is returning to thrower",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BooleanVariable"
+                      },
+                      "parameters": [
+                        "BoomerangReturning",
+                        "True",
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "SetReturnBoolean"
+                      },
+                      "parameters": [
+                        "True"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "fullName": "",
+              "functionType": "Action",
+              "name": "onDeActivate",
+              "sentence": "",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "RemoveObjectTimer"
+                      },
+                      "parameters": [
+                        "Object",
+                        "\"__Boomerang_ReturnTimeTimer\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                }
+              ],
+              "objectGroups": []
+            },
+            {
+              "fullName": "",
+              "functionType": "Action",
+              "name": "onActivate",
+              "sentence": "",
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ResetObjectTimer"
+                      },
+                      "parameters": [
+                        "Object",
+                        "\"__Boomerang_ReturnTimeTimer\""
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "parameters": [
+                {
+                  "description": "Object",
+                  "name": "Object",
+                  "type": "object"
+                },
+                {
+                  "description": "Behavior",
+                  "name": "Behavior",
+                  "supplementaryInformation": "Boomerang::Boomerang",
+                  "type": "behavior"
+                }
+              ],
+              "objectGroups": []
+            }
+          ],
+          "eventsFunctionsFolderStructure": {
+            "folderName": "__ROOT",
+            "children": [
+              {
+                "functionName": "doStepPreEvents"
+              },
+              {
+                "functionName": "ThrowBoomerangAngle"
+              },
+              {
+                "functionName": "ThrowBoomerangPosition"
+              },
+              {
+                "functionName": "ReturnBoomerang"
+              },
+              {
+                "functionName": "SetReturnTime"
+              },
+              {
+                "functionName": "TrackingThrower"
+              },
+              {
+                "functionName": "IsBoomerangReturning"
+              },
+              {
+                "functionName": "onDeActivate"
+              },
+              {
+                "functionName": "onActivate"
+              }
+            ]
+          },
+          "propertyDescriptors": [
+            {
+              "value": "100",
+              "type": "Number",
+              "label": "Throw speed (pixels per second)",
+              "name": "ThrowSpeed"
+            },
+            {
+              "value": "1",
+              "type": "Number",
+              "label": "Time before changing directions (seconds)",
+              "name": "ReturnTime"
+            },
+            {
+              "value": "360",
+              "type": "Number",
+              "label": "Rotation (degrees per second)",
+              "name": "Rotation"
+            },
+            {
+              "value": "0",
+              "type": "Number",
+              "label": "Thrower X position",
+              "hidden": true,
+              "name": "ThrowerX"
+            },
+            {
+              "value": "0",
+              "type": "Number",
+              "label": "Thrower Y position",
+              "hidden": true,
+              "name": "ThrowerY"
+            },
+            {
+              "value": "false",
+              "type": "Boolean",
+              "label": "Boomerang is returning",
+              "hidden": true,
+              "name": "BoomerangReturning"
+            }
+          ],
+          "propertiesFolderStructure": {
+            "folderName": "__ROOT",
+            "children": [
+              {
+                "propertyName": "ThrowSpeed"
+              },
+              {
+                "propertyName": "ReturnTime"
+              },
+              {
+                "propertyName": "Rotation"
+              },
+              {
+                "propertyName": "ThrowerX"
+              },
+              {
+                "propertyName": "ThrowerY"
+              },
+              {
+                "propertyName": "BoomerangReturning"
+              }
+            ]
+          }
+        }
+      ],
+      "eventsBasedObjects": []
     }
   ],
   "eventsFunctionsExtensionsFolderStructure": {
@@ -93501,6 +95729,9 @@
           },
           {
             "itemName": "AutoTyping"
+          },
+          {
+            "itemName": "Boomerang"
           }
         ]
       }
@@ -93531,15 +95762,15 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 1,
-          "height": 70,
+          "depth": 2,
+          "height": 91,
           "keepRatio": true,
           "layer": "",
           "name": "Return",
           "persistentUuid": "dd088403-7201-4586-8c14-ee108d07120f",
-          "width": 61,
-          "x": 8,
-          "y": 61,
+          "width": 80,
+          "x": 1125,
+          "y": -9,
           "zOrder": 6,
           "numberProperties": [],
           "stringProperties": [],
@@ -93879,9 +96110,43 @@
           "name": "book",
           "persistentUuid": "954b441b-c5db-4260-8970-b7ac9123f1b5",
           "width": 0,
-          "x": -5,
+          "x": -27,
           "y": 209,
           "zOrder": 52,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 723,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Che",
+          "persistentUuid": "ecd4aeb8-e994-464c-b301-b1a6cd8fab91",
+          "width": 1278,
+          "x": 0,
+          "y": 0,
+          "zOrder": -2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 52,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Tắt_sổ",
+          "persistentUuid": "a5ed15b7-a285-4654-bce1-62e399d4b358",
+          "width": 52,
+          "x": 891,
+          "y": 61,
+          "zOrder": 53,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -93899,7 +96164,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.7619362677197614,
+        "zoomFactor": 0.5843784410740942,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
