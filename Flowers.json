@@ -10205,6 +10205,16 @@
         "name": "khung phân bón2.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "sounds/lose.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/lose.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -21033,7 +21043,7 @@
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "PHÂN VI SINH",
+      "string": "Bạn hãy cắt cành vươn, cành tăm bằng kéo để tạo tán bông tròn đều cho cây",
       "font": "",
       "textAlignment": "left",
       "characterSize": 20,
@@ -21056,7 +21066,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "PHÂN VI SINH",
+        "text": "Bạn hãy cắt cành vươn, cành tăm bằng kéo để tạo tán bông tròn đều cho cây",
         "font": "",
         "textAlignment": "left",
         "verticalTextAlignment": "top",
@@ -29079,7 +29089,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "thắng",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -29193,6 +29202,154 @@
                     "Var_win_level_4",
                     "True",
                     ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "khung_phan_bon",
+                    "-183",
+                    "-109",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_phan_bon",
+                    "129",
+                    "81",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "Resizable",
+                    "924",
+                    "520"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "272"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetFontSize"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "26"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "Text",
+                    "=",
+                    "\"Bạn hãy cắt cành vươn, cành tăm bằng kéo để tạo tán bông tròn đều cho cây\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "=",
+                    "200"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "201"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "khung_phan_bon"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "Text_phan_bon"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetFontSize"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "20"
                   ]
                 }
               ]
@@ -48681,7 +48838,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Cây cũ phân bón",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -48781,7 +48937,7 @@
                     "huu_co",
                     "Animation",
                     "=",
-                    "\"npk đổ\""
+                    "\"đổ\""
                   ]
                 },
                 {
@@ -48812,7 +48968,7 @@
                     "huu_co",
                     "Animation",
                     "=",
-                    "\"npk con cò\""
+                    "\"phân hữu cơ\""
                   ]
                 },
                 {
@@ -48822,9 +48978,9 @@
                   "parameters": [
                     "huu_co",
                     "=",
-                    "Var_VoCo_HomeX",
+                    "Var_HuuCo_HomeX",
                     "=",
-                    "Var_VoCo_HomeY"
+                    "Var_HuuCo_HomeY"
                   ]
                 },
                 {
@@ -55689,12 +55845,47 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlayMusic"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/lose.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "folded": true,
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
@@ -56265,6 +56456,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "note phân ",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
