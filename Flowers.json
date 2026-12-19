@@ -52036,6 +52036,16 @@
                   "parameters": [
                     "Tắt_sổ"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Book",
+                    "True",
+                    ""
+                  ]
                 }
               ]
             },
