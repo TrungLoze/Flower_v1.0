@@ -9493,14 +9493,22 @@
         "userAdded": false
       },
       {
+<<<<<<< HEAD
         "file": "Gemini_Generated_Image_c1f63c6542cd2376 (1).png",
         "kind": "image",
         "metadata": "",
         "name": "Gemini_Generated_Image_c1f63c6542cd2376 (1).png",
+=======
+        "file": "sounds/win.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"sounds/win.png\",\"extension\":\".png\"}",
+        "name": "sounds/win.png",
+>>>>>>> 89465b28896d70be1c5f87c953e75b830af91f09
         "smoothed": true,
         "userAdded": false
       },
       {
+<<<<<<< HEAD
         "file": "Gemini_Generated_Image_c1f63c6542cd2376 (2).png",
         "kind": "image",
         "metadata": "",
@@ -9537,34 +9545,62 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Gemini_Generated_Image_c1f63c6542cd2376 (1)2.png",
+=======
+        "file": "assets/sounds/win2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/win2.png",
+>>>>>>> 89465b28896d70be1c5f87c953e75b830af91f09
         "smoothed": true,
         "userAdded": false
       },
       {
+<<<<<<< HEAD
         "file": "assets/Gemini_Generated_Image_c1f63c6542cd2376 (1)3.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Gemini_Generated_Image_c1f63c6542cd2376 (1)3.png",
+=======
+        "file": "assets/sounds/win3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/win3.png",
+>>>>>>> 89465b28896d70be1c5f87c953e75b830af91f09
         "smoothed": true,
         "userAdded": false
       },
       {
+<<<<<<< HEAD
         "file": "assets/Gemini_Generated_Image_c1f63c6542cd2376 (1)4.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Gemini_Generated_Image_c1f63c6542cd2376 (1)4.png",
+=======
+        "file": "assets/sounds/win4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/win4.png",
+>>>>>>> 89465b28896d70be1c5f87c953e75b830af91f09
         "smoothed": true,
         "userAdded": false
       },
       {
+<<<<<<< HEAD
         "file": "assets/Gemini_Generated_Image_c1f63c6542cd2376 (1)5.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "Gemini_Generated_Image_c1f63c6542cd2376 (1)5.png",
+=======
+        "file": "assets/sounds/win5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/win5.png",
+>>>>>>> 89465b28896d70be1c5f87c953e75b830af91f09
         "smoothed": true,
         "userAdded": false
       },
       {
+<<<<<<< HEAD
         "file": "assets/Gemini_Generated_Image_c1f63c6542cd2376 (1)6.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
@@ -9873,6 +9909,20 @@
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "non héo13.png",
+=======
+        "file": "sounds/lose.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sounds/lose.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/lose2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/lose2.png",
+>>>>>>> 89465b28896d70be1c5f87c953e75b830af91f09
         "smoothed": true,
         "userAdded": false
       }
@@ -14820,55 +14870,6 @@
       "behaviors": [],
       "animations": [
         {
-          "name": "win (1)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "metadata": "{\"pskl\":{}}",
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "win (1)3.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 50,
-                        "y": 74
-                      },
-                      {
-                        "x": 1232,
-                        "y": 74
-                      },
-                      {
-                        "x": 1232,
-                        "y": 614
-                      },
-                      {
-                        "x": 50,
-                        "y": 614
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "name": "Object/win2",
           "useMultipleDirections": false,
           "directions": [
@@ -14895,20 +14896,167 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 50,
-                        "y": 74
+                        "x": 160,
+                        "y": 89
                       },
                       {
-                        "x": 1232,
-                        "y": 74
+                        "x": 1103,
+                        "y": 89
                       },
                       {
-                        "x": 1232,
-                        "y": 614
+                        "x": 1103,
+                        "y": 642
                       },
                       {
-                        "x": 50,
-                        "y": 614
+                        "x": 160,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "win (1)",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "win (1)3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160,
+                        "y": 89
+                      },
+                      {
+                        "x": 1103,
+                        "y": 89
+                      },
+                      {
+                        "x": 1103,
+                        "y": 642
+                      },
+                      {
+                        "x": 160,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "sounds/win",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "sounds/win5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160,
+                        "y": 89
+                      },
+                      {
+                        "x": 1103,
+                        "y": 89
+                      },
+                      {
+                        "x": 1103,
+                        "y": 642
+                      },
+                      {
+                        "x": 160,
+                        "y": 642
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "sounds/lose",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "sounds/lose2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 160,
+                        "y": 89
+                      },
+                      {
+                        "x": 1103,
+                        "y": 89
+                      },
+                      {
+                        "x": 1103,
+                        "y": 642
+                      },
+                      {
+                        "x": 160,
+                        "y": 642
                       }
                     ]
                   ]
@@ -97854,10 +98002,15 @@
           "name": "bang_thong_bao",
           "persistentUuid": "52f01e3b-d89c-4c70-9c00-e4ff00765730",
           "width": 0,
-          "x": -1,
-          "y": -2,
+          "x": 0,
+          "y": 0,
           "zOrder": 100,
-          "numberProperties": [],
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 2
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         },
@@ -97871,8 +98024,8 @@
           "name": "khung_tren",
           "persistentUuid": "4e4ce8a6-04f1-4369-bdbd-71d2622310e0",
           "width": 521,
-          "x": 392,
-          "y": 110,
+          "x": 372,
+          "y": 790,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -97887,8 +98040,8 @@
           "name": "khung_duoi",
           "persistentUuid": "f9994fc6-1a6d-418a-89dd-8c4d30d8055d",
           "width": 0,
-          "x": 496,
-          "y": 562,
+          "x": 454,
+          "y": 620,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -97903,8 +98056,8 @@
           "name": "nut_bam_",
           "persistentUuid": "7eb94e2c-1570-496f-8e3b-235fbda7e4b4",
           "width": 0,
-          "x": 558,
-          "y": 571,
+          "x": 516,
+          "y": 629,
           "zOrder": 102,
           "numberProperties": [],
           "stringProperties": [],
@@ -97920,8 +98073,8 @@
           "name": "text_tren",
           "persistentUuid": "8c0a4e17-ef12-4be1-8643-67f5277431fb",
           "width": 470,
-          "x": 414,
-          "y": 119,
+          "x": 394,
+          "y": 799,
           "zOrder": 103,
           "numberProperties": [],
           "stringProperties": [],
@@ -97937,8 +98090,8 @@
           "name": "loi_thoai",
           "persistentUuid": "14cb20df-30c0-4c84-a4c6-5dd6242b2a89",
           "width": 600,
-          "x": 364,
-          "y": 207,
+          "x": 297,
+          "y": 377,
           "zOrder": 104,
           "numberProperties": [],
           "stringProperties": [],
@@ -97957,7 +98110,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5843784410740926,
+        "zoomFactor": 0.5290357402156846,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -97980,7 +98133,12 @@
           "x": 5,
           "y": -4,
           "zOrder": 100,
-          "numberProperties": [],
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 3
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         },
@@ -97994,8 +98152,8 @@
           "name": "khung_tren",
           "persistentUuid": "e058a323-7716-40fe-bcdb-8f66c5ce95d4",
           "width": 522,
-          "x": 382,
-          "y": 104,
+          "x": 375,
+          "y": 765,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -98010,8 +98168,8 @@
           "name": "khung_duoi",
           "persistentUuid": "6d05eeca-256d-40c2-82d0-101f2ffb7649",
           "width": 0,
-          "x": 479,
-          "y": 546,
+          "x": 542,
+          "y": 588,
           "zOrder": 103,
           "numberProperties": [],
           "stringProperties": [],
@@ -98027,8 +98185,8 @@
           "name": "text_tren",
           "persistentUuid": "33be5f75-92c2-4759-98d1-93cc54b17831",
           "width": 470,
-          "x": 408,
-          "y": 114,
+          "x": 401,
+          "y": 775,
           "zOrder": 104,
           "numberProperties": [],
           "stringProperties": [],
@@ -98044,8 +98202,8 @@
           "name": "loi_thoai",
           "persistentUuid": "a611788e-8bf9-4fcb-b2cf-f1c0672c6677",
           "width": 600,
-          "x": 344,
-          "y": 199,
+          "x": 391,
+          "y": 296,
           "zOrder": 105,
           "numberProperties": [],
           "stringProperties": [],
@@ -98061,8 +98219,8 @@
           "name": "nut_bam_",
           "persistentUuid": "2c3bd2c3-58f2-4448-b83f-5318d6b976ed",
           "width": 295,
-          "x": 489,
-          "y": 554,
+          "x": 552,
+          "y": 596,
           "zOrder": 106,
           "numberProperties": [],
           "stringProperties": [],
