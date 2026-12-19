@@ -9506,16 +9506,6 @@
       "effects": [],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
           "ShouldCheckHovering": true,
@@ -9671,16 +9661,6 @@
       ],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
           "ShouldCheckHovering": true,
@@ -9801,18 +9781,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "",
@@ -9929,16 +9898,6 @@
       ],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -10646,18 +10605,7 @@
       "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "string": "MÀN: ",
       "font": "",
       "textAlignment": "left",
@@ -10699,18 +10647,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "Return",
@@ -10933,6 +10870,7 @@
       "variables": [
         {
           "name": "Var_mucdo",
+          "persistentUuid": "bf8a9494-5fb5-4b95-b3e0-c37d586eff39",
           "type": "number",
           "value": 0
         }
@@ -10991,50 +10929,6 @@
       ]
     },
     {
-      "assetStoreId": "",
-      "bold": true,
-      "italic": false,
-      "name": "Tex_Win",
-      "persistentUuid": "4b19d9eb-32b1-4e0f-a355-0573a3fa8fc1",
-      "smoothed": true,
-      "type": "TextObject::Text",
-      "underlined": false,
-      "variables": [],
-      "effects": [],
-      "behaviors": [],
-      "string": "HOÀN THÀNH HƯỚNG DẪN",
-      "font": "",
-      "textAlignment": "center",
-      "characterSize": 30,
-      "color": {
-        "b": 255,
-        "g": 255,
-        "r": 255
-      },
-      "content": {
-        "bold": true,
-        "isOutlineEnabled": true,
-        "isShadowEnabled": false,
-        "italic": false,
-        "outlineColor": "255;255;255",
-        "outlineThickness": 5,
-        "shadowAngle": 90,
-        "shadowBlurRadius": 2,
-        "shadowColor": "0;0;0",
-        "shadowDistance": 4,
-        "shadowOpacity": 127,
-        "smoothed": true,
-        "underlined": false,
-        "text": "HOÀN THÀNH HƯỚNG DẪN",
-        "font": "",
-        "textAlignment": "center",
-        "verticalTextAlignment": "center",
-        "characterSize": 30,
-        "lineHeight": 0,
-        "color": "255;255;255"
-      }
-    },
-    {
       "adaptCollisionMaskAutomatically": false,
       "assetStoreId": "",
       "name": "chau_ngu_sac",
@@ -11063,18 +10957,7 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "bth",
@@ -11353,16 +11236,6 @@
       ],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
           "ShouldCheckHovering": true,
@@ -11451,16 +11324,6 @@
       ],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
@@ -12440,16 +12303,6 @@
       ],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
           "checkCollisionMask": true
@@ -12770,16 +12623,6 @@
       "effects": [],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
           "checkCollisionMask": true
@@ -12917,16 +12760,6 @@
       ],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
           "checkCollisionMask": true
@@ -13050,16 +12883,6 @@
       ],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
@@ -13197,16 +13020,6 @@
         }
       ],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 2,
-          "leftEdgeAnchor": 2,
-          "rightEdgeAnchor": 2,
-          "topEdgeAnchor": 2,
-          "relativeToOriginalWindowSize": true,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -13447,16 +13260,6 @@
         }
       ],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 2,
-          "leftEdgeAnchor": 1,
-          "rightEdgeAnchor": 1,
-          "topEdgeAnchor": 2,
-          "relativeToOriginalWindowSize": true,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Draggable",
           "type": "DraggableBehavior::Draggable",
@@ -13745,18 +13548,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "win (1)",
@@ -13867,18 +13659,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "khung",
@@ -13942,18 +13723,7 @@
       "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "string": "HOÀN THÀNH HƯỚNG DẪN",
       "font": "",
       "textAlignment": "center",
@@ -13997,18 +13767,7 @@
       "underlined": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "string": "Bạn đã sẵn sàng hành trình gieo trồng!",
       "font": "",
       "textAlignment": "center",
@@ -14053,16 +13812,6 @@
       "variables": [],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -14116,16 +13865,6 @@
       "variables": [],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -14206,16 +13945,6 @@
       ],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "ButtonFSM",
           "type": "ButtonStates::ButtonFSM",
@@ -14698,18 +14427,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "leftEdgeAnchor": 1,
-          "rightEdgeAnchor": 1,
-          "bottomEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "NewSprite",
@@ -15325,18 +15043,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "Sổ tay chăm hoa đáng yêu-Photoroom",
@@ -15648,18 +15355,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "leftEdgeAnchor": 1,
-          "rightEdgeAnchor": 1,
-          "bottomEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "khung lời nhân vật",
@@ -15722,16 +15418,6 @@
       "variables": [],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -16687,18 +16373,7 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "bth",
@@ -17451,18 +17126,7 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "bth",
@@ -17872,16 +17536,6 @@
       "variables": [],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -18414,16 +18068,6 @@
       "effects": [],
       "behaviors": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
-        {
           "name": "Flash",
           "type": "Flash::Flash",
           "HalfPeriodTime": 0.1,
@@ -18925,18 +18569,7 @@
           "booleanParameters": {}
         }
       ],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "bth",
@@ -19330,16 +18963,6 @@
       "variables": [],
       "effects": [],
       "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        },
         {
           "name": "Flash",
           "type": "Flash::Flash",
@@ -19960,18 +19583,7 @@
       "updateIfNotVisible": false,
       "variables": [],
       "effects": [],
-      "behaviors": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior",
-          "bottomEdgeAnchor": 4,
-          "leftEdgeAnchor": 4,
-          "relativeToOriginalWindowSize": true,
-          "rightEdgeAnchor": 4,
-          "topEdgeAnchor": 4,
-          "useLegacyBottomAndRightAnchors": false
-        }
-      ],
+      "behaviors": [],
       "animations": [
         {
           "name": "NewSprite",
@@ -20124,9 +19736,6 @@
       },
       {
         "objectName": "Text_Level"
-      },
-      {
-        "objectName": "Tex_Win"
       },
       {
         "objectName": "Return"
@@ -20417,97 +20026,97 @@
         {
           "persistentUuid": "f413d57d-5e60-43cc-a6b6-a85f345ed495",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "7bccc541-3ab9-4792-9143-f2cea86aa4dd",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "611ff565-8fb3-4408-8fba-76e129a09294",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "27410ce1-9e05-46f6-823f-3e4323cf0daa",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a59ae763-755a-48a2-abcd-05d24a37740e",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "0ea8fec6-ab18-4515-947a-69ae4ffd1d6f",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "6018dbab-1c20-4053-a960-d5451f8bbfa4",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "e9c3bf7c-5417-4c1f-a556-3020b792329b",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "4a538006-0eef-479c-9807-d6b898358a73",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "9e75fb2b-99b6-4ae8-bdc8-9e1ebf2c97dc",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "2457fa33-6044-48d4-a384-733d961cc654",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "f50e8fd8-31de-4037-bbae-5c2db01ff259",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "cebcb469-5d40-40c6-9704-3273a9ea4561",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a8632730-5ab9-4a52-b1fc-1e71966c7ffa",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "9e924d80-21ce-4544-98e5-d533975955e6",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "158cd161-f29a-4896-9ffb-ae2a09a64552",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "4662e672-287d-4d10-8f1f-b6c1238bdf85",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "a6634502-b0ce-4e92-aa3c-2675c74016f3",
           "type": "number",
-          "value": 0
+          "value": 1
         },
         {
           "persistentUuid": "2974d4dd-bfc0-4fcd-b6fb-4d10b09f13f7",
           "type": "number",
-          "value": 0
+          "value": 1
         }
       ]
     },
@@ -22918,22 +22527,6 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "lò_tut",
-          "persistentUuid": "2d73fdcb-ecbd-4685-a592-05abb1561070",
-          "width": 0,
-          "x": 893,
-          "y": 284,
-          "zOrder": 29,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
         }
       ],
       "objects": [
@@ -24387,10 +23980,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -25365,10 +24954,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -26404,10 +25989,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -27413,10 +26994,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -28586,10 +28163,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -30211,10 +29784,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -31483,10 +31052,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -32527,10 +32092,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -33623,10 +33184,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -35163,10 +34720,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -36349,10 +35902,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -37273,10 +36822,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -38717,10 +38262,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -40014,10 +39555,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -41236,10 +40773,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -43176,10 +42709,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -44533,10 +44062,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -46376,10 +45901,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -48254,10 +47775,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -50178,10 +49695,6 @@
       ],
       "behaviorsSharedData": [
         {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
-        {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
         },
@@ -51426,10 +50939,6 @@
         }
       ],
       "behaviorsSharedData": [
-        {
-          "name": "Anchor",
-          "type": "AnchorBehavior::AnchorBehavior"
-        },
         {
           "name": "Animation",
           "type": "AnimatableCapability::AnimatableBehavior"
@@ -56249,14 +55758,6 @@
                   "actions": [
                     {
                       "type": {
-                        "value": "Wait"
-                      },
-                      "parameters": [
-                        "5"
-                      ]
-                    },
-                    {
-                      "type": {
                         "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
                       },
                       "parameters": [
@@ -56573,14 +56074,6 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "Wait"
-                          },
-                          "parameters": [
-                            "7"
-                          ]
-                        },
-                        {
-                          "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
                           },
                           "parameters": [
@@ -56856,14 +56349,6 @@
                         }
                       ],
                       "actions": [
-                        {
-                          "type": {
-                            "value": "Wait"
-                          },
-                          "parameters": [
-                            "11"
-                          ]
-                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -57222,14 +56707,6 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "Wait"
-                          },
-                          "parameters": [
-                            "11.5"
-                          ]
-                        },
-                        {
-                          "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
                           },
                           "parameters": [
@@ -57574,14 +57051,6 @@
                       "actions": [
                         {
                           "type": {
-                            "value": "Wait"
-                          },
-                          "parameters": [
-                            "13"
-                          ]
-                        },
-                        {
-                          "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
                           },
                           "parameters": [
@@ -57887,14 +57356,6 @@
                         }
                       ],
                       "actions": [
-                        {
-                          "type": {
-                            "value": "Wait"
-                          },
-                          "parameters": [
-                            "15"
-                          ]
-                        },
                         {
                           "type": {
                             "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
@@ -96523,22 +95984,6 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "lò",
-          "persistentUuid": "f708444f-b133-4f8b-82b9-f89746b3432b",
-          "width": 0,
-          "x": 893,
-          "y": 284,
-          "zOrder": 11,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
           "customSize": true,
           "depth": 1,
           "height": 171,
@@ -96731,6 +96176,22 @@
           "x": 432,
           "y": 464,
           "zOrder": 37,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "lò_tut",
+          "persistentUuid": "d2e468b7-37cd-4ea8-87f7-d2ed7ec3b841",
+          "width": 0,
+          "x": 893,
+          "y": 284,
+          "zOrder": 29,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
