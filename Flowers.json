@@ -19318,8 +19318,28 @@
           "value": false
         }
       ],
-      "effects": [],
+      "effects": [
+        {
+          "effectType": "Outline",
+          "name": "Outline",
+          "doubleParameters": {
+            "padding": 0,
+            "thickness": 3
+          },
+          "stringParameters": {
+            "color": "208;2;27"
+          },
+          "booleanParameters": {}
+        }
+      ],
       "behaviors": [
+        {
+          "name": "Flash",
+          "type": "Flash::Flash",
+          "HalfPeriodTime": 0.5,
+          "IsFlashing": false,
+          "FlashDuration": 0
+        },
         {
           "name": "Tween",
           "type": "Tween::TweenBehavior"
@@ -51600,6 +51620,13 @@
           "include": {
             "includeConfig": 0
           },
+          "target": "Nhện"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
           "target": "Bọ"
         },
         {
@@ -52679,9 +52706,9 @@
                   "parameters": [
                     "huu_co",
                     "=",
-                    "chau_huong_duong.X() - 85",
+                    "chau_huong_duong.X() - 65",
                     "=",
-                    "chau_huong_duong.Y() - 110"
+                    "chau_huong_duong.Y() - 50"
                   ]
                 },
                 {
@@ -72759,7 +72786,7 @@
                     "",
                     "con_nhen",
                     "chau_hong.X() + 40",
-                    "chau_hong.Y() - 100",
+                    "chau_hong.Y() - 35",
                     ""
                   ]
                 },
