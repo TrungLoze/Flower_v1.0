@@ -10157,6 +10157,38 @@
         "name": "khung_man_1_den_20/man_1.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "sounds/win.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sounds/win.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "sounds/lose.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sounds/lose.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/win6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/win2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sounds/lose3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sounds/lose2.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -14707,6 +14739,104 @@
                 {
                   "hasCustomCollisionMask": true,
                   "image": "Object/win3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 50,
+                        "y": 74
+                      },
+                      {
+                        "x": 1232,
+                        "y": 74
+                      },
+                      {
+                        "x": 1232,
+                        "y": 614
+                      },
+                      {
+                        "x": 50,
+                        "y": 614
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "sounds/win",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "sounds/win2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 50,
+                        "y": 74
+                      },
+                      {
+                        "x": 1232,
+                        "y": 74
+                      },
+                      {
+                        "x": 1232,
+                        "y": 614
+                      },
+                      {
+                        "x": 50,
+                        "y": 614
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "sounds/lose",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "sounds/lose2.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -31156,27 +31286,9 @@
           "initialVariables": []
         }
       ],
-      "objects": [
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
-          "name": "NewSprite",
-          "persistentUuid": "2aa05a28-728d-4c3b-b597-0a00664aac9c",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": []
-        }
-      ],
+      "objects": [],
       "objectsFolderStructure": {
-        "folderName": "__ROOT",
-        "children": [
-          {
-            "objectName": "NewSprite"
-          }
-        ]
+        "folderName": "__ROOT"
       },
       "events": [
         {
@@ -98771,7 +98883,12 @@
           "x": -1,
           "y": -2,
           "zOrder": 100,
-          "numberProperties": [],
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 2
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         },
@@ -98785,8 +98902,8 @@
           "name": "khung_tren",
           "persistentUuid": "4e4ce8a6-04f1-4369-bdbd-71d2622310e0",
           "width": 521,
-          "x": 392,
-          "y": 110,
+          "x": 400,
+          "y": 781,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -98801,8 +98918,8 @@
           "name": "khung_duoi",
           "persistentUuid": "f9994fc6-1a6d-418a-89dd-8c4d30d8055d",
           "width": 0,
-          "x": 496,
-          "y": 562,
+          "x": 460,
+          "y": 619,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -98817,8 +98934,8 @@
           "name": "nut_bam_",
           "persistentUuid": "7eb94e2c-1570-496f-8e3b-235fbda7e4b4",
           "width": 0,
-          "x": 558,
-          "y": 571,
+          "x": 522,
+          "y": 628,
           "zOrder": 102,
           "numberProperties": [],
           "stringProperties": [],
@@ -98834,8 +98951,8 @@
           "name": "text_tren",
           "persistentUuid": "8c0a4e17-ef12-4be1-8643-67f5277431fb",
           "width": 470,
-          "x": 414,
-          "y": 119,
+          "x": 422,
+          "y": 790,
           "zOrder": 103,
           "numberProperties": [],
           "stringProperties": [],
@@ -98851,8 +98968,8 @@
           "name": "loi_thoai",
           "persistentUuid": "14cb20df-30c0-4c84-a4c6-5dd6242b2a89",
           "width": 600,
-          "x": 364,
-          "y": 207,
+          "x": 301,
+          "y": 346,
           "zOrder": 104,
           "numberProperties": [],
           "stringProperties": [],
@@ -98894,7 +99011,12 @@
           "x": 5,
           "y": -4,
           "zOrder": 100,
-          "numberProperties": [],
+          "numberProperties": [
+            {
+              "name": "animation",
+              "value": 3
+            }
+          ],
           "stringProperties": [],
           "initialVariables": []
         },
@@ -98908,8 +99030,8 @@
           "name": "khung_tren",
           "persistentUuid": "e058a323-7716-40fe-bcdb-8f66c5ce95d4",
           "width": 522,
-          "x": 382,
-          "y": 104,
+          "x": 421,
+          "y": 762,
           "zOrder": 101,
           "numberProperties": [],
           "stringProperties": [],
@@ -98924,8 +99046,8 @@
           "name": "khung_duoi",
           "persistentUuid": "6d05eeca-256d-40c2-82d0-101f2ffb7649",
           "width": 0,
-          "x": 479,
-          "y": 546,
+          "x": 551,
+          "y": 588,
           "zOrder": 103,
           "numberProperties": [],
           "stringProperties": [],
@@ -98941,8 +99063,8 @@
           "name": "text_tren",
           "persistentUuid": "33be5f75-92c2-4759-98d1-93cc54b17831",
           "width": 470,
-          "x": 408,
-          "y": 114,
+          "x": 447,
+          "y": 772,
           "zOrder": 104,
           "numberProperties": [],
           "stringProperties": [],
@@ -98958,8 +99080,8 @@
           "name": "loi_thoai",
           "persistentUuid": "a611788e-8bf9-4fcb-b2cf-f1c0672c6677",
           "width": 600,
-          "x": 344,
-          "y": 199,
+          "x": 397,
+          "y": 306,
           "zOrder": 105,
           "numberProperties": [],
           "stringProperties": [],
@@ -98975,8 +99097,8 @@
           "name": "nut_bam_",
           "persistentUuid": "2c3bd2c3-58f2-4448-b83f-5318d6b976ed",
           "width": 295,
-          "x": 489,
-          "y": 554,
+          "x": 561,
+          "y": 596,
           "zOrder": 106,
           "numberProperties": [],
           "stringProperties": [],
@@ -99032,8 +99154,8 @@
           "name": "Return",
           "persistentUuid": "dd088403-7201-4586-8c14-ee108d07120f",
           "width": 0,
-          "x": 5,
-          "y": 16,
+          "x": 1147,
+          "y": 0,
           "zOrder": 6,
           "numberProperties": [],
           "stringProperties": [],
@@ -99051,23 +99173,6 @@
           "x": 493,
           "y": -55,
           "zOrder": 7,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 67,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Text_Level",
-          "persistentUuid": "dcac8976-6e32-42a6-81cd-4f28df2ab80d",
-          "width": 220,
-          "x": 68,
-          "y": 27,
-          "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
