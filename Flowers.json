@@ -9875,6 +9875,288 @@
         "name": "non héo13.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "sounds/âm thanh win.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "sounds/âm thanh win.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/23.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/20.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/24.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/21.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/25.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/22.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_2_thung_la_dai_vet_duc_nho-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_2_thung_la_dai_vet_duc_nho-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_3_nu_bien_dang_thoi_nhun-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_3_nu_bien_dang_thoi_nhun-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_4_bat_dau_nghieng_co_nu-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_4_bat_dau_nghieng_co_nu-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_5_guc_co_bong_heo_ru-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_5_guc_co_bong_heo_ru-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_6_rong_ruot_kho_teo-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_6_rong_ruot_kho_teo-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_7_rung_nu_tan_lui-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_7_rung_nu_tan_lui-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 6-10/hướng dương héo trước level hoàn chỉnh/giai_doan_1_tuoi_tot-Photoroom (1)8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nụ héo14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "nụ héo14.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "back_ground_chonman.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "back_ground_chonman.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "back chon man.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "back chon man.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "khung_man_1_den_20/man_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "khung_man_1_den_20/man_1.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -10698,6 +10980,271 @@
           ]
         },
         {
+          "name": "nụ héo",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo8.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo13.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "nụ héo14.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 0
+                      },
+                      {
+                        "x": 14,
+                        "y": 15
+                      },
+                      {
+                        "x": 0,
+                        "y": 15
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "nụ k lá",
           "useMultipleDirections": false,
           "directions": [
@@ -11000,726 +11547,6 @@
                 {
                   "hasCustomCollisionMask": true,
                   "image": "héo5.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "b78d5a80924e99b",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_b78d5a80924e99b0.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (1)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (1)2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (2)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (2)2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (3)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (3)2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (4)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (4)2.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "b78d5a80924e99b",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_b78d5a80924e99b02.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (1)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (1)3.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (2)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (2)3.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (3)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (3)3.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "c1f63c6542cd2376 (4)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (4)3.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "2376 (1)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (1)6.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "2376 (2)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (2)6.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "2376 (3)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (3)6.png",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 0
-                      },
-                      {
-                        "x": 14,
-                        "y": 15
-                      },
-                      {
-                        "x": 0,
-                        "y": 15
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "2376 (4)",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "Gemini_Generated_Image_c1f63c6542cd2376 (4)6.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -12732,76 +12559,76 @@
                   "customCollisionMask": [
                     [
                       {
-                        "x": 17.5,
-                        "y": 58.5
+                        "x": 56,
+                        "y": 88
+                      },
+                      {
+                        "x": 46.5,
+                        "y": 74
+                      },
+                      {
+                        "x": 36,
+                        "y": 47
+                      },
+                      {
+                        "x": 23,
+                        "y": 32.5
+                      },
+                      {
+                        "x": 7,
+                        "y": 31
                       },
                       {
                         "x": 1,
-                        "y": 82.5
+                        "y": 19.5
                       },
                       {
-                        "x": 4,
-                        "y": 68
+                        "x": 6,
+                        "y": 9.5
                       },
                       {
-                        "x": 21,
-                        "y": 42
+                        "x": 17,
+                        "y": 8.5
                       },
                       {
-                        "x": 26.5,
-                        "y": 22
+                        "x": 23,
+                        "y": 12.5
                       },
                       {
-                        "x": 20.5,
-                        "y": 13
+                        "x": 25.5,
+                        "y": 3.5
                       },
                       {
-                        "x": 23.5,
-                        "y": 3
-                      },
-                      {
-                        "x": 32,
+                        "x": 33.5,
                         "y": 0
                       },
                       {
-                        "x": 38,
+                        "x": 43,
                         "y": 4
                       },
                       {
+                        "x": 45,
+                        "y": 14.5
+                      },
+                      {
                         "x": 38.5,
-                        "y": 14
+                        "y": 23.5
                       },
                       {
                         "x": 46,
-                        "y": 7.5
+                        "y": 42
+                      },
+                      {
+                        "x": 61.5,
+                        "y": 71
+                      },
+                      {
+                        "x": 65,
+                        "y": 88
                       },
                       {
                         "x": 55,
-                        "y": 10
-                      },
-                      {
-                        "x": 57,
-                        "y": 17.5
-                      },
-                      {
-                        "x": 55.5,
-                        "y": 25.5
-                      },
-                      {
-                        "x": 41,
-                        "y": 28
-                      },
-                      {
-                        "x": 30,
-                        "y": 43
-                      },
-                      {
-                        "x": 19,
-                        "y": 78
-                      },
-                      {
-                        "x": 11.5,
-                        "y": 87
+                        "y": 74
                       }
                     ]
                   ]
@@ -15218,7 +15045,7 @@
           "name": "Vien_lo",
           "doubleParameters": {
             "padding": 0,
-            "thickness": 2
+            "thickness": 0
           },
           "stringParameters": {
             "color": "208;2;27"
@@ -18894,7 +18721,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/15.png",
+                  "image": "level 11--15/22.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -23070,7 +22897,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "Object/backchonman.png",
+                      "image": "back chon man.jpg",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -25077,6 +24904,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -26024,6 +25863,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -27062,6 +26913,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -28064,6 +27927,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -29231,6 +29106,18 @@
                       },
                       "parameters": [
                         "2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/âm thanh win.mp3",
+                        "",
+                        "",
+                        ""
                       ]
                     },
                     {
@@ -30852,6 +30739,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -31257,9 +31156,27 @@
           "initialVariables": []
         }
       ],
-      "objects": [],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "NewSprite",
+          "persistentUuid": "2aa05a28-728d-4c3b-b597-0a00664aac9c",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": []
+        }
+      ],
       "objectsFolderStructure": {
-        "folderName": "__ROOT"
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "NewSprite"
+          }
+        ]
       },
       "events": [
         {
@@ -31765,6 +31682,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -33166,6 +33095,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -34254,6 +34195,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -35431,6 +35384,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -36973,6 +36938,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -37360,13 +37337,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 713,
+          "y": 374,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 5
             }
           ],
           "stringProperties": [],
@@ -37848,8 +37825,8 @@
                   "parameters": [
                     "",
                     "hoa_hong",
-                    "610",
-                    "503",
+                    "613",
+                    "486",
                     ""
                   ]
                 },
@@ -37890,6 +37867,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -38278,13 +38267,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "3b076749-21bb-43d8-a747-f7304f9867ca",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 713,
+          "y": 374,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 5
             }
           ],
           "stringProperties": [],
@@ -38359,7 +38348,7 @@
           "include": {
             "includeConfig": 0
           },
-          "target": "Sâu"
+          "target": "Sâulv12"
         },
         {
           "type": "BuiltinCommonInstructions::Link",
@@ -38475,8 +38464,8 @@
               "parameters": [
                 "",
                 "hoa_hong",
-                "610",
-                "503",
+                "613",
+                "486",
                 ""
               ]
             },
@@ -39329,6 +39318,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -40624,6 +40625,18 @@
                     },
                     {
                       "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "sounds/âm thanh win.mp3",
+                        "",
+                        "",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                       },
                       "parameters": [
@@ -41815,6 +41828,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -43775,6 +43800,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -44613,7 +44650,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "thắng",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -44773,6 +44809,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -46256,6 +46304,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -48137,6 +48197,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -50064,6 +50136,18 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
                   },
                   "parameters": [
@@ -50387,7 +50471,7 @@
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
-                    "vo_co",
+                    "huu_co",
                     "Animation",
                     "=",
                     "\"npk đổ\""
@@ -50398,7 +50482,7 @@
                     "value": "SetXY"
                   },
                   "parameters": [
-                    "vo_co",
+                    "huu_co",
                     "=",
                     "chau_huong_duong.X() - 85",
                     "=",
@@ -50418,7 +50502,7 @@
                     "value": "AnimatableCapability::AnimatableBehavior::SetName"
                   },
                   "parameters": [
-                    "vo_co",
+                    "huu_co",
                     "Animation",
                     "=",
                     "\"npk con cò\""
@@ -50429,7 +50513,7 @@
                     "value": "SetXY"
                   },
                   "parameters": [
-                    "vo_co",
+                    "huu_co",
                     "=",
                     "Var_VoCo_HomeX",
                     "=",
@@ -52007,6 +52091,18 @@
                   },
                   "parameters": [
                     "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/âm thanh win.mp3",
+                    "",
+                    "",
+                    ""
                   ]
                 },
                 {
@@ -58970,7 +59066,7 @@
                   "parameters": [
                     "lò",
                     "Var_muc_do",
-                    "!=",
+                    ">",
                     "Var_Win_Lo"
                   ]
                 }
@@ -58986,6 +59082,30 @@
                     "\"Vien_lo\"",
                     "\"thickness\"",
                     "(abs(sin(TimeFromStart()*12.5)))*7.5"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ResetTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"Time_Lo\""
+                      ]
+                    }
                   ]
                 }
               ]
@@ -59012,6 +59132,17 @@
                     "Var_muc_do",
                     ">",
                     "Var_Win_Lo"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Time_Lo\"",
+                    ">=",
+                    "5"
                   ]
                 },
                 {
@@ -59529,7 +59660,7 @@
                   "parameters": [
                     "Light_pic",
                     "Var_mucdo",
-                    "!=",
+                    ">",
                     "Var_Win_Den"
                   ]
                 }
@@ -59544,6 +59675,67 @@
                     "Flash",
                     "0.2",
                     ""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "BuiltinCommonInstructions::Once"
+                      },
+                      "parameters": []
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "ResetTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"Time_Den\""
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanVariable"
+                  },
+                  "parameters": [
+                    "Var_Stage_Den",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "Light_pic",
+                    "Var_mucdo",
+                    "=",
+                    "Var_Win_Den"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Time_Den\""
                   ]
                 }
               ]
@@ -59570,6 +59762,17 @@
                     "Var_mucdo",
                     ">",
                     "Var_Win_Den"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Time_Den\"",
+                    ">=",
+                    "5"
                   ]
                 },
                 {
@@ -70880,6 +71083,714 @@
           "parameters": []
         }
       ]
+    },
+    {
+      "associatedLayout": "Level10",
+      "name": "Sâulv12",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "External Event: Sâu — Chỉ áp dụng cho Cây Hướng dương (chau_phu)."
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "nhíp",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "=",
+                    "Var_Nhip_HomeX",
+                    "=",
+                    "Var_Nhip_HomeY"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Con_Sâu",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Con_Sâu",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "=",
+                    "Nhip.CenterX()",
+                    "=",
+                    "Nhip.CenterY()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Con_Sâu",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionTween2"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Tween",
+                    "\"vut\"",
+                    "Thung_rac.CenterX()",
+                    "Thung_rac.CenterY()",
+                    "\"linear\"",
+                    "0.3",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Tween",
+                    "\"rac\"",
+                    "0.3",
+                    "\"linear\"",
+                    "0.3",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation",
+                    "=",
+                    "-1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "sâu",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Sau\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Sau\"",
+                    ">=",
+                    "24"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Con_Sâu",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Sau\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Con_Sâu",
+                    "chau_huong_duong.X() + 40",
+                    "chau_huong_duong.Y() + 20",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng sâu xuất hiện.mp3",
+                    "1",
+                    "",
+                    "0",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation",
+                    "=",
+                    "\"nụ héo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation",
+                    "=",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "Thua",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Con_Sâu",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Lose\"",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.05"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "=",
+                    "600"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "nut_bam_",
+                    "Text",
+                    "=",
+                    "\"CHƠI LẠI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "text_tren",
+                    "Text",
+                    "=",
+                    "\"THUA CUỘC\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "Text",
+                    "=",
+                    "\"Sâu làm hại lá.\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
     }
   ],
   "externalEventsFolderStructure": {
@@ -70899,6 +71810,9 @@
       },
       {
         "itemName": "Sâu"
+      },
+      {
+        "itemName": "Sâulv12"
       },
       {
         "itemName": "Sâulv9"
@@ -97668,7 +98582,7 @@
           "name": "Text_Level",
           "persistentUuid": "d77360bd-9a60-43b6-81da-449587bd5c75",
           "width": 0,
-          "x": 38,
+          "x": 31,
           "y": 34,
           "zOrder": 51,
           "numberProperties": [],
@@ -97834,7 +98748,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5843784410740942,
+        "zoomFactor": 0.841642812537312,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
