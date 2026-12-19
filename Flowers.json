@@ -10215,6 +10215,558 @@
         "preloadAsSound": false,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/héo106.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo106.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo107.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo107.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo108.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo108.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo109.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo109.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo110.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo110.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo111.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo111.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo112.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo112.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo113.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo113.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo114.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo114.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo115.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo115.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo116.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo116.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo117.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo117.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo118.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo118.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo119.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo119.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo120.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo120.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cây non5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/cây non5.png\"}",
+        "name": "cây non4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cây non6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "cây non5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/26.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/23.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/27.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/24.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/28.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/25.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/29.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/26.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/30.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/27.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/31.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/28.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/32.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/29.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/level 11--15/33.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "level 11--15/30.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/héo hướng dương/giai_doan_1_tuoi_tot-Photoroom (2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/héo hướng dương/giai_doan_1_tuoi_tot-Photoroom (2).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/héo hướng dương/giai_doan_2_bat_dau_heo-Photoroom (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/héo hướng dương/giai_doan_2_bat_dau_heo-Photoroom (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/héo hướng dương/giai_doan_3_ru_canh-Photoroom (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/héo hướng dương/giai_doan_3_ru_canh-Photoroom (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/héo hướng dương/giai_doan_4_heo_vang-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/héo hướng dương/giai_doan_4_heo_vang-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "level 6-10/héo hướng dương/giai_doan_5_kho_heo-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "level 6-10/héo hướng dương/giai_doan_5_kho_heo-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo121.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo121.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo122.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo122.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo123.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo123.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo124.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo124.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo125.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo125.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo126.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo126.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo127.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo127.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo128.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo128.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo129.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo129.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo130.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo130.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo131.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo131.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo132.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo132.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo133.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo133.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo134.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo134.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/héo135.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "héo135.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/1-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/2-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/2-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/3-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/3-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/4-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/4-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/5-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/5-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/6-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/6-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "11-15/hoa_hồng_héo/7-Photoroom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "11-15/hoa_hồng_héo/7-Photoroom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom8.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom9.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom10.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom11.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom12.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom12.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom13.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom13.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom14.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom14.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/11-15/hoa_hồng_héo/1-Photoroom15.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "11-15/hoa_hồng_héo/1-Photoroom15.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt mầm4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt mầm.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt mầm5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt mầm2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/hạt mầm6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "hạt mầm3.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -11460,7 +12012,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "héo.png",
+                  "image": "héo131.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11496,7 +12048,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "héo2.png",
+                  "image": "héo132.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11532,7 +12084,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "héo3.png",
+                  "image": "héo133.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11568,7 +12120,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "héo4.png",
+                  "image": "héo134.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -11604,7 +12156,7 @@
                 },
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "héo5.png",
+                  "image": "héo135.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -18926,7 +19478,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "cây non3.png",
+                  "image": "cây non5.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -18975,7 +19527,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/16.png",
+                  "image": "level 11--15/26.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -19024,7 +19576,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": true,
-                  "image": "level 11--15/17.png",
+                  "image": "level 11--15/30.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -19074,6 +19626,271 @@
                 {
                   "hasCustomCollisionMask": true,
                   "image": "level 11--15/19.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hoa héo",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 2,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom13.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom14.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 0,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 0
+                      },
+                      {
+                        "x": 22,
+                        "y": 22
+                      },
+                      {
+                        "x": 0,
+                        "y": 22
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "11-15/hoa_hồng_héo/1-Photoroom15.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -20255,7 +21072,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "hạt mầm",
+                  "image": "hạt mầm3.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -21092,10 +21909,10 @@
         "objectName": "Background"
       },
       {
-        "objectName": "hoa_hong"
+        "objectName": "hoa_hai_duong"
       },
       {
-        "objectName": "hoa_hai_duong"
+        "objectName": "hoa_hong"
       },
       {
         "objectName": "hoa_huong_duong"
@@ -36563,7 +37380,7 @@
           "include": {
             "includeConfig": 0
           },
-          "target": "Sâu"
+          "target": "Sâulv10"
         },
         {
           "type": "BuiltinCommonInstructions::Link",
@@ -37734,8 +38551,8 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 713,
-          "y": 374,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -38664,13 +39481,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "3b076749-21bb-43d8-a747-f7304f9867ca",
           "width": 0,
-          "x": 713,
-          "y": 374,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 5
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -38745,7 +39562,7 @@
           "include": {
             "includeConfig": 0
           },
-          "target": "Sâulv12"
+          "target": "Sâu"
         },
         {
           "type": "BuiltinCommonInstructions::Link",
@@ -40026,7 +40843,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.8416428125373125,
+        "zoomFactor": 0.41943397827590756,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -40301,9 +41118,9 @@
               "parameters": [
                 "hoa_hong",
                 "=",
-                "599",
+                "578",
                 "=",
-                "494"
+                "476"
               ]
             },
             {
@@ -40346,8 +41163,8 @@
               "parameters": [
                 "",
                 "hoa_ngu_sac1",
-                "834",
-                "380",
+                "835",
+                "391",
                 ""
               ]
             },
@@ -40379,8 +41196,8 @@
               "parameters": [
                 "",
                 "hoa_huong_duong",
-                "700",
-                "375",
+                "707",
+                "377",
                 ""
               ]
             },
@@ -40889,9 +41706,9 @@
                   "parameters": [
                     "hoa_hong",
                     "=",
-                    "568",
+                    "559",
                     "=",
-                    "415"
+                    "416"
                   ]
                 },
                 {
@@ -41429,13 +42246,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "340c95e4-06f9-40d6-be4a-6d307088edf5",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -41450,13 +42267,13 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "d5275097-8e3c-4cf2-82a0-f6112f205c0f",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -41488,6 +42305,27 @@
             "includeConfig": 0
           },
           "target": "on/off lò"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Bọ"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Sâu"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "Rệp"
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -41596,8 +42434,8 @@
               "parameters": [
                 "",
                 "hoa_hong",
-                "568",
-                "415",
+                "559",
+                "416",
                 ""
               ]
             },
@@ -41656,20 +42494,6 @@
               ]
             }
           ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Link",
-          "include": {
-            "includeConfig": 0
-          },
-          "target": "Rệp"
-        },
-        {
-          "type": "BuiltinCommonInstructions::Link",
-          "include": {
-            "includeConfig": 0
-          },
-          "target": "Lá đốm đen"
         },
         {
           "colorB": 228,
@@ -42214,9 +43038,9 @@
                   "parameters": [
                     "hoa_hong",
                     "=",
-                    "569",
+                    "560",
                     "=",
-                    "385"
+                    "370"
                   ]
                 },
                 {
@@ -42327,13 +43151,6 @@
           "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Link",
-          "include": {
-            "includeConfig": 0
-          },
-          "target": "Sâu"
-        },
-        {
           "type": "BuiltinCommonInstructions::Comment",
           "color": {
             "b": 109,
@@ -42344,13 +43161,6 @@
             "textR": 0
           },
           "comment": ""
-        },
-        {
-          "type": "BuiltinCommonInstructions::Link",
-          "include": {
-            "includeConfig": 0
-          },
-          "target": "Bọ"
         }
       ],
       "layers": [
@@ -42633,13 +43443,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "0fa12126-c972-405f-83c1-b265e11c865d",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -42654,13 +43464,13 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "81af1751-ee25-4118-a942-621f586ba836",
           "width": 0,
-          "x": 831,
-          "y": 390,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 6
+              "value": 10
             }
           ],
           "stringProperties": [],
@@ -42847,8 +43657,8 @@
               "parameters": [
                 "",
                 "hoa_hong",
-                "569",
-                "385",
+                "560",
+                "370",
                 ""
               ]
             },
@@ -43869,6 +44679,154 @@
                     "lat_cat_phan",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "khung_phan_bon",
+                    "-183",
+                    "-109",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_phan_bon",
+                    "129",
+                    "81",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "Resizable",
+                    "924",
+                    "520"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "272"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetFontSize"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "26"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "Text",
+                    "=",
+                    "\"Bạn hãy bón phân vô cơ cho cây hướng dương để cây dung cấp dinh dưỡng\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "=",
+                    "200"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "201"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "10"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "khung_phan_bon"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "Text_phan_bon"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetFontSize"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "20"
+                  ]
                 }
               ]
             },
@@ -44580,8 +45538,8 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "3b7a0580-3d4e-4a5a-afda-7e276d01eb7b",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -44602,13 +45560,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -44623,8 +45581,8 @@
           "name": "hoa_hong",
           "persistentUuid": "6461a764-db41-44cc-9c9b-9ba59915e1c3",
           "width": 0,
-          "x": 560,
-          "y": 380,
+          "x": 555,
+          "y": 386,
           "zOrder": 28,
           "numberProperties": [
             {
@@ -45945,8 +46903,8 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "3b7a0580-3d4e-4a5a-afda-7e276d01eb7b",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -45967,13 +46925,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -45988,8 +46946,8 @@
           "name": "hoa_hong",
           "persistentUuid": "6461a764-db41-44cc-9c9b-9ba59915e1c3",
           "width": 0,
-          "x": 549,
-          "y": 365,
+          "x": 555,
+          "y": 386,
           "zOrder": 28,
           "numberProperties": [
             {
@@ -46181,8 +47139,8 @@
               "parameters": [
                 "",
                 "hoa_hai_duong",
-                "chau_hai_duong.X() + 8",
-                "chau_hai_duong.Y() - 119",
+                "477",
+                "501",
                 ""
               ]
             },
@@ -47302,7 +48260,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Cây cũ phân bón",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -47796,8 +48753,8 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "3b7a0580-3d4e-4a5a-afda-7e276d01eb7b",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -47818,13 +48775,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -47839,8 +48796,8 @@
           "name": "hoa_hong",
           "persistentUuid": "6461a764-db41-44cc-9c9b-9ba59915e1c3",
           "width": 0,
-          "x": 549,
-          "y": 365,
+          "x": 555,
+          "y": 386,
           "zOrder": 28,
           "numberProperties": [
             {
@@ -49681,8 +50638,8 @@
           "name": "hoa_ngu_sac1",
           "persistentUuid": "3b7a0580-3d4e-4a5a-afda-7e276d01eb7b",
           "width": 0,
-          "x": 834,
-          "y": 380,
+          "x": 835,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -49703,13 +50660,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -49724,8 +50681,8 @@
           "name": "hoa_hong",
           "persistentUuid": "6461a764-db41-44cc-9c9b-9ba59915e1c3",
           "width": 0,
-          "x": 549,
-          "y": 365,
+          "x": 555,
+          "y": 386,
           "zOrder": 28,
           "numberProperties": [
             {
@@ -51613,7 +52570,7 @@
           "persistentUuid": "3b7a0580-3d4e-4a5a-afda-7e276d01eb7b",
           "width": 0,
           "x": 834,
-          "y": 380,
+          "y": 391,
           "zOrder": 26,
           "numberProperties": [
             {
@@ -51634,13 +52591,13 @@
           "name": "hoa_huong_duong",
           "persistentUuid": "cd5cab64-eebc-471f-98da-a5cb1de96c04",
           "width": 0,
-          "x": 700,
-          "y": 375,
+          "x": 707,
+          "y": 377,
           "zOrder": 26,
           "numberProperties": [
             {
               "name": "animation",
-              "value": 7
+              "value": 9
             }
           ],
           "stringProperties": [],
@@ -51655,8 +52612,8 @@
           "name": "hoa_hong",
           "persistentUuid": "6461a764-db41-44cc-9c9b-9ba59915e1c3",
           "width": 0,
-          "x": 549,
-          "y": 365,
+          "x": 555,
+          "y": 386,
           "zOrder": 28,
           "numberProperties": [
             {
@@ -61127,6 +62084,18 @@
                 },
                 {
                   "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "=",
+                    "681",
+                    "=",
+                    "359"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
                   },
                   "parameters": [
@@ -61426,7 +62395,7 @@
                         "value": "Wait"
                       },
                       "parameters": [
-                        "35"
+                        "40"
                       ]
                     },
                     {
@@ -66700,7 +67669,6 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
-          "folded": true,
           "name": "nhíp",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -67035,6 +68003,17 @@
                     "",
                     "\"Rep_xuat_hien\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+                  },
+                  "parameters": [
+                    "hoa_hong",
+                    "Animation",
+                    "=",
+                    "-1"
+                  ]
                 }
               ]
             }
@@ -67046,7 +68025,6 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
-          "folded": true,
           "name": "rệp",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -67120,6 +68098,40 @@
                   "parameters": [
                     "",
                     "\"Rep_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "hoa_hong",
+                    "Animation",
+                    "=",
+                    "\"hoa héo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+                  },
+                  "parameters": [
+                    "hoa_hong",
+                    "Animation",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "hoa_hong",
+                    "=",
+                    "543",
+                    "=",
+                    "367"
                   ]
                 }
               ]
@@ -67222,7 +68234,6 @@
           "colorG": 0,
           "colorR": 0,
           "creationTime": 0,
-          "folded": true,
           "name": "Thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -67252,13 +68263,11 @@
                 },
                 {
                   "type": {
-                    "value": "CompareTimer"
+                    "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
                   },
                   "parameters": [
-                    "",
-                    "\"Rep_xuat_hien\"",
-                    ">=",
-                    "11"
+                    "hoa_hong",
+                    "Animation"
                   ]
                 },
                 {
@@ -67764,7 +68773,7 @@
                         "hoa_hong",
                         "Animation",
                         "=",
-                        "\"level 11--15/4\""
+                        "\"level 11--15/6 \""
                       ]
                     }
                   ]
@@ -70855,7 +71864,7 @@
                     "",
                     "\"Tao_nhen\"",
                     ">=",
-                    "8"
+                    "15"
                   ]
                 },
                 {
@@ -72502,6 +73511,726 @@
           "parameters": []
         }
       ]
+    },
+    {
+      "associatedLayout": "Level10",
+      "name": "Sâulv10",
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "External Event: Sâu — Chỉ áp dụng cho Cây Hướng dương (chau_phu)."
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "nhíp",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "=",
+                    "Var_Nhip_HomeX",
+                    "=",
+                    "Var_Nhip_HomeY"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "False",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Con_Sâu",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "False"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Con_Sâu",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "True",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DraggableBehavior::Dragged"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Draggable"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "=",
+                    "Nhip.CenterX()",
+                    "=",
+                    "Nhip.CenterY()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::ForEach",
+              "object": "Con_Sâu",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "CollisionNP"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Thung_rac",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "False"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_vut_sau",
+                    "True",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Var_Gap_sau",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetBooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "Nhip",
+                    "Var_Gap",
+                    "False",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectPositionTween2"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Tween",
+                    "\"vut\"",
+                    "Thung_rac.CenterX()",
+                    "Thung_rac.CenterY()",
+                    "\"linear\"",
+                    "0.3",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Tween::TweenBehavior::AddObjectScaleTween3"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "Tween",
+                    "\"rac\"",
+                    "0.3",
+                    "\"linear\"",
+                    "0.3",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation",
+                    "=",
+                    "-1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "StopMusicChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "sâu",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Sau\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Sau\"",
+                    ">=",
+                    "24"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Con_Sâu",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Tao_Sau\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Con_Sâu",
+                    "chau_huong_duong.X() + 40",
+                    "chau_huong_duong.Y() + 20",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Con_Sâu",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng sâu xuất hiện.mp3",
+                    "1",
+                    "",
+                    "0",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation",
+                    "=",
+                    "\"nụ héo\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "=",
+                    "703",
+                    "=",
+                    "395"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation",
+                    "=",
+                    "1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
+          "name": "Thua",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BooleanObjectVariable"
+                  },
+                  "parameters": [
+                    "chau_huong_duong",
+                    "Var_Active",
+                    "True"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::HasAnimationEnded"
+                  },
+                  "parameters": [
+                    "hoa_huong_duong",
+                    "Animation"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "Con_Sâu",
+                    ">",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Lose",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "RemoveTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Sau_xuat_hien\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinExternalLayouts::CreateObjectsFromExternalLayout"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Lose\"",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.05"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "=",
+                    "600"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "nut_bam_",
+                    "Text",
+                    "=",
+                    "\"CHƠI LẠI\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "text_tren",
+                    "Text",
+                    "=",
+                    "\"THUA CUỘC\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "loi_thoai",
+                    "Text",
+                    "=",
+                    "\"Sâu làm hại lá.\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
     }
   ],
   "externalEventsFolderStructure": {
@@ -72521,6 +74250,9 @@
       },
       {
         "itemName": "Sâu"
+      },
+      {
+        "itemName": "Sâulv10"
       },
       {
         "itemName": "Sâulv12"
