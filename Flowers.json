@@ -11223,6 +11223,14 @@
         "name": "nụ héo49.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/gđ7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "gđ1.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -21964,7 +21972,7 @@
               "sprites": [
                 {
                   "hasCustomCollisionMask": false,
-                  "image": "gđ1",
+                  "image": "gđ1.png",
                   "points": [],
                   "originPoint": {
                     "name": "origine",
@@ -27192,6 +27200,7 @@
         },
         {
           "name": "Var_tuto_book",
+          "persistentUuid": "17e1c29d-8fa9-4f9e-b2d5-be3094da60a5",
           "type": "boolean",
           "value": false
         }
@@ -33558,6 +33567,169 @@
           ]
         },
         {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Wait"
+              },
+              "parameters": [
+                "0.1"
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "khung_phan_bon",
+                "-183",
+                "-109",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "Text_phan_bon",
+                "129",
+                "81",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetSize"
+              },
+              "parameters": [
+                "khung_phan_bon",
+                "Resizable",
+                "924",
+                "520"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::SetWrapping"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "yes"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::WrappingWidth"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "=",
+                "272"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::Text::SetFontSize"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "=",
+                "26"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "Text",
+                "=",
+                "\"Hãy tiếp tục trồng cây mới và nhớ chăm lại cây cũ khi gặp vấn đề nhé\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "khung_phan_bon",
+                "=",
+                "200"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "=",
+                "201"
+              ]
+            },
+            {
+              "type": {
+                "value": "Wait"
+              },
+              "parameters": [
+                "5"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::SetWrapping"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "no"
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "khung_phan_bon",
+                "khung_phan_bon"
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "Text_phan_bon"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextObject::Text::SetFontSize"
+              },
+              "parameters": [
+                "Text_phan_bon",
+                "=",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
           "colorB": 228,
           "colorG": 176,
           "colorR": 74,
@@ -34259,6 +34431,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -37963,6 +38147,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "RemoveTimer"
                   },
                   "parameters": [
@@ -41295,6 +41491,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -45403,6 +45611,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "RemoveTimer"
                   },
                   "parameters": [
@@ -45923,6 +46143,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -46643,7 +46875,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 5
+              "value": 7
             }
           ],
           "stringProperties": [],
@@ -47189,9 +47421,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_hai_duong.X() + 8",
+                    "472",
                     "=",
-                    "chau_hai_duong.Y() - 119"
+                    "499"
                   ]
                 },
                 {
@@ -47391,6 +47623,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -48008,7 +48252,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 5
+              "value": 7
             }
           ],
           "stringProperties": [],
@@ -48684,9 +48928,9 @@
                   "parameters": [
                     "hoa_hai_duong",
                     "=",
-                    "chau_hai_duong.X() - 42",
+                    "456",
                     "=",
-                    "chau_hai_duong.Y() - 119"
+                    "485"
                   ]
                 },
                 {
@@ -48886,6 +49130,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -49400,6 +49656,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "RemoveTimer"
                   },
                   "parameters": [
@@ -49858,7 +50126,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 5
+              "value": 7
             }
           ],
           "stringProperties": [],
@@ -50935,6 +51203,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "RemoveTimer"
                   },
                   "parameters": [
@@ -51125,6 +51405,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -51743,7 +52035,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 5
+              "value": 7
             }
           ],
           "stringProperties": [],
@@ -52875,6 +53167,18 @@
               "actions": [
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tiếng đổ phân bón.mp3",
+                    "",
+                    "250",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "RemoveTimer"
                   },
                   "parameters": [
@@ -53064,6 +53368,18 @@
                 }
               ],
               "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "sounds/tieng-nuoc-do_w4sePf0u.mp3",
+                    "",
+                    "500",
+                    ""
+                  ]
+                },
                 {
                   "type": {
                     "value": "RemoveTimer"
@@ -53681,7 +53997,7 @@
           "numberProperties": [
             {
               "name": "animation",
-              "value": 5
+              "value": 7
             }
           ],
           "stringProperties": [],
@@ -56837,6 +57153,7 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
+          "folded": true,
           "name": "cào đất",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -104079,23 +104396,6 @@
           "x": 0,
           "y": 0,
           "zOrder": -2,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 52,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Tắt_sổ",
-          "persistentUuid": "a5ed15b7-a285-4654-bce1-62e399d4b358",
-          "width": 52,
-          "x": 891,
-          "y": 61,
-          "zOrder": 53,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
