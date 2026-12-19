@@ -51827,7 +51827,7 @@
                     "huu_co",
                     "Animation",
                     "=",
-                    "\"npk đổ\""
+                    "\"đổ\""
                   ]
                 },
                 {
@@ -51858,7 +51858,7 @@
                     "huu_co",
                     "Animation",
                     "=",
-                    "\"npk con cò\""
+                    "\"phân hữu cơ\""
                   ]
                 },
                 {
@@ -51868,9 +51868,9 @@
                   "parameters": [
                     "huu_co",
                     "=",
-                    "Var_VoCo_HomeX",
+                    "Var_HuuCo_HomeX",
                     "=",
-                    "Var_VoCo_HomeY"
+                    "Var_HuuCo_HomeY"
                   ]
                 },
                 {
