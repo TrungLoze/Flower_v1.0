@@ -72575,6 +72575,154 @@
                     "150",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "0.1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "khung_phan_bon",
+                    "-183",
+                    "-109",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "Text_phan_bon",
+                    "129",
+                    "81",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetSize"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "Resizable",
+                    "924",
+                    "520"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::WrappingWidth"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "272"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetFontSize"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "26"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "Text",
+                    "=",
+                    "\"Mỗi khi cây bị côn trùng tấn công, bạn hãy dùng nhíp gắp bỏ vào thùng rác\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "=",
+                    "200"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "201"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Wait"
+                  },
+                  "parameters": [
+                    "5"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::SetWrapping"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "no"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "khung_phan_bon",
+                    "khung_phan_bon"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "Text_phan_bon"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextObject::Text::SetFontSize"
+                  },
+                  "parameters": [
+                    "Text_phan_bon",
+                    "=",
+                    "20"
+                  ]
                 }
               ]
             }
@@ -74181,290 +74329,6 @@
                   "parameters": [
                     "",
                     "\"Tao_Sau\""
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "BooleanObjectVariable"
-                  },
-                  "parameters": [
-                    "chau_huong_duong",
-                    "Var_Active",
-                    "True"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "Lose",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "CompareTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Tao_Sau\"",
-                    ">=",
-                    "24"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SceneInstancesCount"
-                  },
-                  "parameters": [
-                    "",
-                    "Con_Sâu",
-                    "=",
-                    "0"
-                  ]
-                }
-              ],
-              "actions": [
-                {
-                  "type": {
-                    "value": "ResetTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Tao_Sau\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Con_Sâu",
-                    "chau_huong_duong.X() + 40",
-                    "chau_huong_duong.Y() + 20",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Con_Sâu",
-                    "=",
-                    "30"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ResetTimer"
-                  },
-                  "parameters": [
-                    "",
-                    "\"Sau_xuat_hien\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "PlayMusicOnChannel"
-                  },
-                  "parameters": [
-                    "",
-                    "sounds/tiếng sâu xuất hiện.mp3",
-                    "1",
-                    "",
-                    "0",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                  },
-                  "parameters": [
-                    "hoa_huong_duong",
-                    "Animation",
-                    "=",
-                    "\"non héo\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetXY"
-                  },
-                  "parameters": [
-                    "hoa_huong_duong",
-                    "=",
-                    "722",
-                    "=",
-                    "453"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
-                  },
-                  "parameters": [
-                    "hoa_huong_duong",
-                    "Animation",
-                    "=",
-                    "1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Wait"
-                  },
-                  "parameters": [
-                    "0.1"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "khung_phan_bon",
-                    "-183",
-                    "-109",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Create"
-                  },
-                  "parameters": [
-                    "",
-                    "Text_phan_bon",
-                    "129",
-                    "81",
-                    ""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ResizableCapability::ResizableBehavior::SetSize"
-                  },
-                  "parameters": [
-                    "khung_phan_bon",
-                    "Resizable",
-                    "924",
-                    "520"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextObject::SetWrapping"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "yes"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextObject::WrappingWidth"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "=",
-                    "272"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextObject::Text::SetFontSize"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "=",
-                    "26"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "Text",
-                    "=",
-                    "\"Mỗi khi cây bị côn trùng tấn công, bạn hãy dùng nhíp gắp bỏ vào thùng rác\""
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "khung_phan_bon",
-                    "=",
-                    "200"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetZOrder"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "=",
-                    "201"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Wait"
-                  },
-                  "parameters": [
-                    "5"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextObject::SetWrapping"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "no"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Delete"
-                  },
-                  "parameters": [
-                    "khung_phan_bon",
-                    "khung_phan_bon"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Delete"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "Text_phan_bon"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "TextObject::Text::SetFontSize"
-                  },
-                  "parameters": [
-                    "Text_phan_bon",
-                    "=",
-                    "20"
                   ]
                 }
               ]
