@@ -41785,9 +41785,9 @@
                   "parameters": [
                     "hoa_hong",
                     "=",
-                    "599",
+                    "577",
                     "=",
-                    "494"
+                    "478"
                   ]
                 },
                 {
@@ -50981,7 +50981,6 @@
           "colorG": 176,
           "colorR": 74,
           "creationTime": 0,
-          "folded": true,
           "name": "Thua",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
@@ -51106,7 +51105,7 @@
                     "loi_thoai",
                     "Text",
                     "=",
-                    "\"Cây hoa hướng dương thiếu\ndưỡng chất dẫn tới rễ bị hư hại.\""
+                    "\"Cây hoa hồng thiếu\ndưỡng chất dẫn tới rễ bị hư hại.\""
                   ]
                 }
               ]
