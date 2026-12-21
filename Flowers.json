@@ -59594,6 +59594,15 @@
                       "parameters": [
                         "Khung_Text_Book"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResetTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"tut_cao\""
+                      ]
                     }
                   ]
                 },
@@ -59608,6 +59617,17 @@
                         "Var_Tut_Cao",
                         "True",
                         "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "CompareTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"tut_cao\"",
+                        ">",
+                        "0"
                       ]
                     }
                   ],
@@ -59760,25 +59780,6 @@
                         "cao_dat",
                         "Draggable",
                         "yes"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "disabled": true,
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "EffectCapability::EffectBehavior::SetEffectDoubleParameter"
-                      },
-                      "parameters": [
-                        "cao_dat",
-                        "Effect",
-                        "\"VienCao\"",
-                        "\"thickness\"",
-                        "1 + abs(sin(TimeFromStart()*3))"
                       ]
                     }
                   ]
@@ -60019,6 +60020,15 @@
                     },
                     {
                       "type": {
+                        "value": "RemoveTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"tut_cao\""
+                      ]
+                    },
+                    {
+                      "type": {
                         "value": "SetBooleanVariable"
                       },
                       "parameters": [
@@ -60179,6 +60189,15 @@
                       "parameters": [
                         "Khung_Text_Book"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "ResetTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"tut_giong\""
+                      ]
                     }
                   ]
                 },
@@ -60193,6 +60212,17 @@
                         "Var_Tut_Giong",
                         "True",
                         "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "CompareTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"tut_giong\"",
+                        ">",
+                        "0"
                       ]
                     }
                   ],
@@ -60365,6 +60395,15 @@
                         "\"thickness\"",
                         "0"
                       ]
+                    },
+                    {
+                      "type": {
+                        "value": "RemoveTimer"
+                      },
+                      "parameters": [
+                        "",
+                        "\"tut_giong\""
+                      ]
                     }
                   ]
                 }
@@ -60507,6 +60546,15 @@
                           "parameters": [
                             "Khung_Text_Book"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResetTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_chau\""
+                          ]
                         }
                       ]
                     },
@@ -60521,6 +60569,17 @@
                             "Var_Tut_Chau",
                             "True",
                             "1"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "CompareTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_chau\"",
+                            ">",
+                            "0"
                           ]
                         }
                       ],
@@ -60618,6 +60677,15 @@
                             "\"Outline\"",
                             "\"thickness\"",
                             "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "RemoveTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_chau\""
                           ]
                         },
                         {
@@ -60784,6 +60852,15 @@
                           "parameters": [
                             "Khung_Text_Book"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResetTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_nuoc\""
+                          ]
                         }
                       ]
                     },
@@ -60798,6 +60875,17 @@
                             "Var_Tut_Nuoc",
                             "True",
                             "3"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "CompareTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_nuoc\"",
+                            ">",
+                            "0"
                           ]
                         }
                       ],
@@ -60884,6 +60972,15 @@
                             "\"VienNuoc\"",
                             "\"thickness\"",
                             "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "RemoveTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_nuoc\""
                           ]
                         },
                         {
@@ -61152,6 +61249,15 @@
                           "parameters": [
                             "Khung_Text_Book"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResetTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_den\""
+                          ]
                         }
                       ]
                     },
@@ -61166,6 +61272,17 @@
                             "Var_Tut_Den",
                             "True",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "CompareTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_den\"",
+                            ">",
+                            "0"
                           ]
                         }
                       ],
@@ -61237,6 +61354,15 @@
                             "\"Outline\"",
                             "\"thickness\"",
                             "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "RemoveTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_den\""
                           ]
                         },
                         {
@@ -61508,6 +61634,15 @@
                           "parameters": [
                             "Khung_Text_Book"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResetTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_lo\""
+                          ]
                         }
                       ]
                     },
@@ -61522,6 +61657,17 @@
                             "Var_Tut_Lo",
                             "True",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "CompareTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_lo\"",
+                            ">",
+                            "0"
                           ]
                         }
                       ],
@@ -61593,6 +61739,15 @@
                             "\"VienLo\"",
                             "\"thickness\"",
                             "0"
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "RemoveTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_lo\""
                           ]
                         },
                         {
@@ -61827,6 +61982,15 @@
                           "parameters": [
                             "Khung_Text_Book"
                           ]
+                        },
+                        {
+                          "type": {
+                            "value": "ResetTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_phan\""
+                          ]
                         }
                       ]
                     },
@@ -61841,6 +62005,17 @@
                             "Var_Tut_Phan",
                             "True",
                             ""
+                          ]
+                        },
+                        {
+                          "type": {
+                            "value": "CompareTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_phan\"",
+                            ">",
+                            "0"
                           ]
                         }
                       ],
@@ -61911,6 +62086,15 @@
                         },
                         {
                           "type": {
+                            "value": "RemoveTimer"
+                          },
+                          "parameters": [
+                            "",
+                            "\"tut_phan\""
+                          ]
+                        },
+                        {
+                          "type": {
                             "value": "SetBooleanVariable"
                           },
                           "parameters": [
@@ -61970,7 +62154,7 @@
                             "=",
                             "336",
                             "=",
-                            "235"
+                            "225"
                           ]
                         },
                         {
